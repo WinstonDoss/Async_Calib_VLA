@@ -1,0 +1,226 @@
+{
+  "env": {
+    "task": "libero_spatial",
+    "fps": 20,
+    "features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          7
+        ]
+      },
+      "pixels/agentview_image": {
+        "type": "VISUAL",
+        "shape": [
+          360,
+          360,
+          3
+        ]
+      },
+      "pixels/robot0_eye_in_hand_image": {
+        "type": "VISUAL",
+        "shape": [
+          360,
+          360,
+          3
+        ]
+      },
+      "robot_state/eef/pos": {
+        "type": "STATE",
+        "shape": [
+          3
+        ]
+      },
+      "robot_state/eef/quat": {
+        "type": "STATE",
+        "shape": [
+          4
+        ]
+      },
+      "robot_state/eef/mat": {
+        "type": "STATE",
+        "shape": [
+          3,
+          3
+        ]
+      },
+      "robot_state/gripper/qpos": {
+        "type": "STATE",
+        "shape": [
+          2
+        ]
+      },
+      "robot_state/gripper/qvel": {
+        "type": "STATE",
+        "shape": [
+          2
+        ]
+      },
+      "robot_state/joints/pos": {
+        "type": "STATE",
+        "shape": [
+          7
+        ]
+      },
+      "robot_state/joints/vel": {
+        "type": "STATE",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "features_map": {
+      "action": "action",
+      "robot_state/eef/pos": "observation.state.eef_pos",
+      "robot_state/eef/quat": "observation.state.eef_quat",
+      "robot_state/eef/mat": "observation.state.eef_mat",
+      "robot_state/gripper/qpos": "observation.state.gripper_qpos",
+      "robot_state/gripper/qvel": "observation.state.gripper_qvel",
+      "robot_state/joints/pos": "observation.state.joint_pos",
+      "robot_state/joints/vel": "observation.state.joint_vel",
+      "pixels/agentview_image": "observation.images.image",
+      "pixels/robot0_eye_in_hand_image": "observation.images.image2"
+    },
+    "max_parallel_tasks": 1,
+    "disable_env_checker": true,
+    "task_ids": [
+      0
+    ],
+    "episode_length": 280,
+    "obs_type": "pixels_agent_pos",
+    "render_mode": "rgb_array",
+    "camera_name": "agentview_image,robot0_eye_in_hand_image",
+    "init_states": true,
+    "hard_reset": true,
+    "camera_name_mapping": null,
+    "observation_height": 360,
+    "observation_width": 360,
+    "is_libero_plus": false,
+    "control_mode": "relative",
+    "visual_lag_steps": 10,
+    "history_capacity": null
+  },
+  "eval": {
+    "n_episodes": 20,
+    "batch_size": 1,
+    "use_async_envs": false,
+    "recording": false,
+    "recording_repo_id": null,
+    "recording_private": false
+  },
+  "policy": {
+    "n_obs_steps": 1,
+    "input_features": {
+      "observation.state": {
+        "type": "STATE",
+        "shape": [
+          6
+        ]
+      },
+      "observation.images.camera1": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          256,
+          256
+        ]
+      },
+      "observation.images.camera2": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          256,
+          256
+        ]
+      },
+      "observation.images.camera3": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          256,
+          256
+        ]
+      }
+    },
+    "output_features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "device": "cuda",
+    "use_amp": false,
+    "use_peft": false,
+    "push_to_hub": true,
+    "repo_id": "pepijn223/smolvla_libero",
+    "private": null,
+    "tags": null,
+    "license": null,
+    "pretrained_path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/.cache/huggingface/hub/models--lerobot--smolvla_libero/snapshots/31d453f7edd78c839a8bbc39744a292686daf0de",
+    "pretrained_revision": null,
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "normalization_mapping": {
+      "VISUAL": "IDENTITY",
+      "STATE": "MEAN_STD",
+      "ACTION": "MEAN_STD"
+    },
+    "max_state_dim": 32,
+    "max_action_dim": 32,
+    "resize_imgs_with_padding": [
+      512,
+      512
+    ],
+    "empty_cameras": 0,
+    "adapt_to_pi_aloha": false,
+    "use_delta_joint_actions_aloha": false,
+    "tokenizer_max_length": 48,
+    "num_steps": 10,
+    "use_cache": true,
+    "freeze_vision_encoder": false,
+    "train_expert_only": false,
+    "train_state_proj": true,
+    "optimizer_lr": 0.0001,
+    "optimizer_betas": [
+      0.9,
+      0.95
+    ],
+    "optimizer_eps": 1e-08,
+    "optimizer_weight_decay": 1e-10,
+    "optimizer_grad_clip_norm": 10.0,
+    "scheduler_warmup_steps": 1000,
+    "scheduler_decay_steps": 25000,
+    "scheduler_decay_lr": 2.5e-06,
+    "vlm_model_name": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "load_vlm_weights": true,
+    "add_image_special_tokens": false,
+    "attention_mode": "cross_attn",
+    "prefix_length": 0,
+    "pad_language_to": "max_length",
+    "num_expert_layers": 0,
+    "num_vlm_layers": 16,
+    "self_attn_every_n_layers": 2,
+    "expert_width_multiplier": 0.75,
+    "min_period": 0.004,
+    "max_period": 4.0,
+    "rtc_config": null,
+    "compile_model": false,
+    "compile_mode": "max-autotune"
+  },
+  "output_dir": "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T210042Z/lagged",
+  "job_name": "libero_fixed_lag_smolvla",
+  "seed": 1000,
+  "rename_map": {
+    "observation.images.image": "observation.images.camera1",
+    "observation.images.image2": "observation.images.camera2"
+  },
+  "trust_remote_code": false,
+  "runtime_types": {
+    "env_type": "libero_fixed_lag",
+    "env_class": "lerobot_env_fixed_lag.config.FixedLagLiberoEnvConfig",
+    "policy_type": "smolvla",
+    "policy_class": "lerobot.policies.smolvla.configuration_smolvla.SmolVLAConfig"
+  }
+}

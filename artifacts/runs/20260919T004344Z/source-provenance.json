@@ -1,0 +1,204 @@
+{
+  "imported_modules": {
+    "lerobot": "/home/dtc/Academics/Fall_2026/IDL_code/Project/.external/lerobot/src/lerobot/__init__.py",
+    "lerobot_env_fixed_lag": "/home/dtc/Academics/Fall_2026/IDL_code/Project/src/lerobot_env_fixed_lag/__init__.py"
+  },
+  "editable_install_metadata": {
+    "lerobot": {
+      "url": "file:///home/dtc/Academics/Fall_2026/IDL_code/Project/.external/lerobot",
+      "dir_info": {
+        "editable": true
+      }
+    },
+    "lerobot_env_fixed_lag": {
+      "url": "file:///home/dtc/Academics/Fall_2026/IDL_code/Project",
+      "dir_info": {
+        "editable": true
+      }
+    }
+  },
+  "lerobot_checkout": {
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/.external/lerobot",
+    "commit": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "clean": true
+  },
+  "project_git_status": [
+    "?? ./"
+  ],
+  "project_sources": {
+    "tree_sha256": "1473d1c62d90aa060b63be098797c68cf9c90e47792e111f1a8a2cafd2760cd7",
+    "files": [
+      {
+        "path": ".gitignore",
+        "size": 70,
+        "sha256": "9f07d045fbbbd04634773566245d652f54d7b425c45171a7e67d2ac50334b154"
+      },
+      {
+        "path": "README.md",
+        "size": 4082,
+        "sha256": "1eb355347d355050d09b646e39e3eda6731899691db4e7cc3fba9ca0f381eea3"
+      },
+      {
+        "path": "environment.yml",
+        "size": 114,
+        "sha256": "9b9120c39ab9e7630e5d49a9a0619ae131c68572e2a72ce8a629395728a8dde9"
+      },
+      {
+        "path": "pyproject.toml",
+        "size": 637,
+        "sha256": "b41fd0d3201c62193213297c720c859f9a952052bff45dd514658b24c585c86b"
+      },
+      {
+        "path": "scripts/bootstrap_environment.sh",
+        "size": 1339,
+        "sha256": "260d1e03ca44937dcf18fc2fd33f37768ce7b91524d07e83120464b1b75e4d1e"
+      },
+      {
+        "path": "scripts/capture_environment.sh",
+        "size": 1501,
+        "sha256": "5df863d8f863a9e11a18c001fe3e11d4aca8fc2f23f8e6936a39350a1d454fb2"
+      },
+      {
+        "path": "scripts/capture_source_provenance.py",
+        "size": 2894,
+        "sha256": "e215b2b6aefd51903838db99e64b8e149a4fe06eeb109cb2d6ebb808b30e696c"
+      },
+      {
+        "path": "scripts/diagnose_live.py",
+        "size": 4511,
+        "sha256": "7db021b7446c22e4a87e54cefca8c46635cef125cf808972ffdf9dcc8d3a5c85"
+      },
+      {
+        "path": "scripts/download_inputs.py",
+        "size": 3506,
+        "sha256": "a6fde74e79d887b1e3c503b60b35cbde773dcb4556ce44503ee9813fdcea1a67"
+      },
+      {
+        "path": "scripts/extract_manifest.py",
+        "size": 1277,
+        "sha256": "27313081dcebb819da3dfd783688e1e44caadd6c2113b475cd4aa3995acfd224"
+      },
+      {
+        "path": "scripts/run_smoke_test.sh",
+        "size": 5480,
+        "sha256": "e636f3bef4b84cb316d792814510a91fa7630d0e8e779edb3756028055f93b15"
+      },
+      {
+        "path": "scripts/write_libero_config.py",
+        "size": 1909,
+        "sha256": "07ededb36ebe085d40617e4d5ca24475dadade18d0251381d771f4daea4fc5a7"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/PKG-INFO",
+        "size": 288,
+        "sha256": "d2a663261fd040a3fa7a542d7fb51304567880c2dfa771c56deb0bdf17ab9d5e"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/SOURCES.txt",
+        "size": 508,
+        "sha256": "9b4e6f652fc0bfa1d34dfefb5d31b801f49b68192f243eb7576d7a974730ba3c"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/dependency_links.txt",
+        "size": 1,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/entry_points.txt",
+        "size": 71,
+        "sha256": "11b4ef21194d7e71b9b7a80ec4712b7737bd1e42453c478411ec4cf9a1699c38"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/requires.txt",
+        "size": 28,
+        "sha256": "ccd8ebab0a078721cc2e5159597ba7614552c9de13958bcfeb2cf3262a0e7764"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/top_level.txt",
+        "size": 22,
+        "sha256": "81dba0acc0f78cb4090ff12fe6a56972e34344c3e882a4ac53831a689b02d931"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/__init__.py",
+        "size": 399,
+        "sha256": "ff76dea12246a2f080428bd5fe5e8830a1448e117f36c2ea413ea5d0755e607f"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/compare.py",
+        "size": 8907,
+        "sha256": "f77515bfe99586395730f242513a3a25357a8faa097aed671c6e085b01b54124"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/config.py",
+        "size": 6581,
+        "sha256": "93df4acafbbfc1c5801b67de3421b54a0a0e556833136d038876d8b9572ae754"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/diagnostics.py",
+        "size": 3396,
+        "sha256": "5da6addb01cd324cdc4a4ae7742dd4ef3da9906132a82b832a83f6ceb3cc6ea9"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/manifest.py",
+        "size": 5085,
+        "sha256": "13926fef155c9f6fc8eadf5a10b539b75bfe469fa538f729f25b1d989e65ee19"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/protocol.py",
+        "size": 2123,
+        "sha256": "c9a485d23ffb7802ff1fcf412b9005b93183cce94af2f0eef39a83c0783bd9c0"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/provenance.py",
+        "size": 2113,
+        "sha256": "265e683dfbff073f429b75c5f377b34ff25f1cfcab4ed21a0b699e690fd30b11"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/visual_lag.py",
+        "size": 7859,
+        "sha256": "80b70f3a5869a51198e952ea276086832e59bdac0113efccb23ca9f4c7c293e2"
+      },
+      {
+        "path": "tests/test_compare.py",
+        "size": 4263,
+        "sha256": "d2645d9c10b4a67f7c5cb8f5320c4c903fee043247ec730bb7595990263d5de9"
+      },
+      {
+        "path": "tests/test_diagnostics.py",
+        "size": 2393,
+        "sha256": "a6afe625d87b9809299e55c54ae3c6095cfd9138fb997949e042e2513ec300e7"
+      },
+      {
+        "path": "tests/test_download_inputs.py",
+        "size": 1179,
+        "sha256": "6d10024395e0bdf75ac2d630b3b0291650b5b380224e08b0c163a8c41ba1d1c4"
+      },
+      {
+        "path": "tests/test_live_libero.py",
+        "size": 1655,
+        "sha256": "efaf90998e962d41b3e8a4fabc82d1077ac6c8470d7fe1ee83f6a13ee2b8fbb4"
+      },
+      {
+        "path": "tests/test_manifest.py",
+        "size": 4497,
+        "sha256": "e87ad3928b8d11503d1b9a9e6fd072cf25ff790fce3154bb0a8f5484dbf899a2"
+      },
+      {
+        "path": "tests/test_plugin.py",
+        "size": 910,
+        "sha256": "b03c0c6b4cad1f6eec66130c8b946fb241567a9c562a0a8b2285b1dd1a04725d"
+      },
+      {
+        "path": "tests/test_provenance.py",
+        "size": 1427,
+        "sha256": "be1eb4d50b6f33048c1eed20d613cf22fb63caab3031cddaa7a6c6c70d8e2efb"
+      },
+      {
+        "path": "tests/test_visual_lag.py",
+        "size": 7676,
+        "sha256": "6a6f3241d733a6bd122e5613a16a3aefca325431ebbc34792a4256efc0feb2fd"
+      }
+    ]
+  },
+  "source_snapshot": "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T004344Z/source-snapshot"
+}

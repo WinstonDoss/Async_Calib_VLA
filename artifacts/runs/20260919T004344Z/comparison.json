@@ -1,0 +1,93 @@
+{
+  "protocol": {
+    "task_suite": "libero_spatial",
+    "task_id": 0,
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "episode_count": 20,
+    "seed_start": 1000,
+    "checkpoint": "lerobot/smolvla_libero",
+    "checkpoint_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+    "base_model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "base_model_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "lerobot_commit": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "assets": "lerobot/libero-assets",
+    "assets_revision": "0b3ea86be5fe169d0fd036ae63d1070ec09e90f6",
+    "dataset_reference_only": "lerobot/libero@a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+    "fps": 20,
+    "episode_length": 280,
+    "hard_reset": true,
+    "init_states": true,
+    "batch_size": 1,
+    "use_async_envs": false,
+    "control_mode": "relative",
+    "obs_type": "pixels_agent_pos",
+    "n_action_steps": 50,
+    "observation_height": 360,
+    "observation_width": 360,
+    "camera_names": [
+      "agentview_image",
+      "robot0_eye_in_hand_image"
+    ],
+    "rename_map": {
+      "observation.images.image": "observation.images.camera1",
+      "observation.images.image2": "observation.images.camera2"
+    },
+    "clean_visual_lag_steps": 0,
+    "lagged_visual_lag_steps": 10,
+    "clean_visual_lag_seconds": 0.0,
+    "lagged_visual_lag_seconds": 0.5
+  },
+  "clean": {
+    "success_count": 18,
+    "episode_count": 20,
+    "success_rate": 0.9,
+    "success_rate_percent": 90.0,
+    "wilson_95": [
+      0.6989663547715128,
+      0.9721335187862319
+    ],
+    "wilson_95_percent": [
+      69.89663547715128,
+      97.21335187862319
+    ]
+  },
+  "lagged": {
+    "success_count": 12,
+    "episode_count": 20,
+    "success_rate": 0.6,
+    "success_rate_percent": 60.0,
+    "wilson_95": [
+      0.3865815007622531,
+      0.781193467627183
+    ],
+    "wilson_95_percent": [
+      38.65815007622531,
+      78.1193467627183
+    ]
+  },
+  "absolute_change": -0.30000000000000004,
+  "absolute_change_percentage_points": -30.000000000000004,
+  "paired": {
+    "clean_only_success_seeds": [
+      1000,
+      1004,
+      1007,
+      1010,
+      1014,
+      1018,
+      1019
+    ],
+    "lagged_only_success_seeds": [
+      1012
+    ],
+    "both_success_count": 11,
+    "both_failure_count": 1
+  },
+  "clean_gate": {
+    "required_successes": 10
+  },
+  "clean_gate_met": true,
+  "degradation_threshold": 0.1,
+  "degradation_threshold_met": true,
+  "statistical_significance_claimed": false
+}

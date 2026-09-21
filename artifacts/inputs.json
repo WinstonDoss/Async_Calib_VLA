@@ -1,0 +1,30 @@
+{
+  "lerobot_commit": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+  "checkpoint": {
+    "repo_id": "lerobot/smolvla_libero",
+    "repo_type": "model",
+    "requested_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+    "resolved_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/.cache/huggingface/hub/models--lerobot--smolvla_libero/snapshots/31d453f7edd78c839a8bbc39744a292686daf0de",
+    "main_ref_verified": false
+  },
+  "base_model": {
+    "repo_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "repo_type": "model",
+    "requested_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "resolved_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "main_ref_verified": true
+  },
+  "assets": {
+    "repo_id": "lerobot/libero-assets",
+    "repo_type": "dataset",
+    "requested_revision": "0b3ea86be5fe169d0fd036ae63d1070ec09e90f6",
+    "resolved_revision": "0b3ea86be5fe169d0fd036ae63d1070ec09e90f6",
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/.cache/huggingface/hub/datasets--lerobot--libero-assets/snapshots/0b3ea86be5fe169d0fd036ae63d1070ec09e90f6",
+    "main_ref_verified": false
+  },
+  "dataset_reference_only": "lerobot/libero@a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+  "dataset_downloaded": false,
+  "checkpoint_training_dataset_revision_claimed": false
+}

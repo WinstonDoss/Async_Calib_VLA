@@ -1,0 +1,148 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_spatial",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "video_paths": [
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_0.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_1.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_2.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_3.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_4.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_5.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_6.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_7.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_8.mp4",
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 20,
+      "n_success": 12,
+      "pc_success": 60.0,
+      "pc_success_ci95": [
+        38.65815007622532,
+        78.1193467627183
+      ]
+    }
+  ],
+  "per_group": {
+    "libero_spatial": {
+      "avg_sum_reward": 0.6,
+      "avg_max_reward": 0.6,
+      "pc_success": 60.0,
+      "n_episodes": 20,
+      "n_success": 12,
+      "pc_success_ci95": [
+        38.65815007622532,
+        78.1193467627183
+      ],
+      "video_paths": [
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_0.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_1.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_2.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_3.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_4.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_5.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_6.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_7.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_8.mp4",
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_9.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 0.6,
+    "avg_max_reward": 0.6,
+    "pc_success": 60.0,
+    "n_episodes": 20,
+    "n_success": 12,
+    "pc_success_ci95": [
+      38.65815007622532,
+      78.1193467627183
+    ],
+    "eval_s": 110.21652293205261,
+    "eval_ep_s": 5.5108261704444885,
+    "video_paths": [
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_0.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_1.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_2.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_3.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_4.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_5.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_6.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_7.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_8.mp4",
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/artifacts/runs/20260919T002035Z/lagged/videos/libero_spatial_0/eval_episode_9.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

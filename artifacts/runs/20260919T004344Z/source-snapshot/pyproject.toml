@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_env_fixed_lag"
+version = "0.1.0"
+description = "Fixed visual-lag LIBERO environment plugin for LeRobot"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "Apache-2.0"
+dependencies = [
+    "gymnasium>=1.1.1",
+    "numpy>=2.0",
+]
+
+[project.scripts]
+idl-vla-compare = "lerobot_env_fixed_lag.compare:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+markers = [
+    "live: requires the pinned LIBERO stack, downloaded assets, EGL, and a GPU",
+]

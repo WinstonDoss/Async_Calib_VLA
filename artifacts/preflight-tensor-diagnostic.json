@@ -1,0 +1,56 @@
+{
+  "valid": true,
+  "actual_state_shape": [
+    1,
+    8
+  ],
+  "actual_camera_keys": [
+    "observation.images.image",
+    "observation.images.image2"
+  ],
+  "actual_camera_shapes": {
+    "observation.images.image": [
+      1,
+      3,
+      360,
+      360
+    ],
+    "observation.images.image2": [
+      1,
+      3,
+      360,
+      360
+    ]
+  },
+  "normalizer_state_shape": [
+    8
+  ],
+  "metadata_warnings": [
+    "checkpoint config metadata declares a stale state shape; live state and normalizer are 8D",
+    "checkpoint config metadata declares a stale camera set; live LIBERO input uses image and image2"
+  ],
+  "weights_modified": false,
+  "policy_class": "SmolVLAPolicy",
+  "policy_device": "cuda",
+  "policy_action_shape": [
+    1,
+    7
+  ],
+  "policy_preprocessor_accepted_actual_state": true,
+  "raw_wrapper_info": {
+    "visual_lag_steps_requested": [
+      0
+    ],
+    "visual_lag_steps_effective": [
+      0
+    ],
+    "visual_step_index": [
+      0
+    ],
+    "proprio_step_index": [
+      0
+    ]
+  },
+  "checkpoint_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+  "base_model_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467"
+}

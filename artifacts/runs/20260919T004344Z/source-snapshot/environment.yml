@@ -1,0 +1,8 @@
+name: idl-vla
+channels:
+  - defaults
+dependencies:
+  - python=3.12.13
+  - pip=26.2.1
+  - pip:
+      - uv==0.11.26
