@@ -51,7 +51,10 @@ def test_validate_model_inputs_accepts_each_camera_contract(
     assert audit.raw_state_shape == (1, 4)
     assert audit.prepared_state_shape == (1, 32)
     assert len(audit.image_hashes) == expected_total
-    assert audit.to_dict()["contract_valid"] is True
+    serialized = audit.to_dict()
+    assert serialized["contract_valid"] is True
+    assert serialized["image_mask_values"][0] == [True]
+    assert serialized["image_ranges"][1:] == [[-1.0, -1.0]] * empty_cameras
 
 
 def test_validate_model_inputs_rejects_camera_or_state_drift() -> None:

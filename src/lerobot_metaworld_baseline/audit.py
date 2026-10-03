@@ -64,6 +64,8 @@ class ModelInputAudit:
     prepared_state_shape: tuple[int, ...]
     image_shapes: tuple[tuple[int, ...], ...]
     image_hashes: tuple[str, ...]
+    image_ranges: tuple[tuple[float, float], ...]
+    image_mask_values: tuple[tuple[bool, ...], ...]
     raw_state_hash: str
     prepared_state_hash: str
 
@@ -84,6 +86,8 @@ class ModelInputAudit:
             "prepared_state_shape": list(self.prepared_state_shape),
             "image_shapes": [list(shape) for shape in self.image_shapes],
             "image_hashes": list(self.image_hashes),
+            "image_ranges": [list(value_range) for value_range in self.image_ranges],
+            "image_mask_values": [list(values) for values in self.image_mask_values],
             "raw_state_hash": self.raw_state_hash,
             "prepared_state_hash": self.prepared_state_hash,
         }
@@ -149,6 +153,12 @@ def validate_model_inputs(
         prepared_state_shape=tuple(prepared.shape),
         image_shapes=tuple(tuple(array.shape) for array in arrays),
         image_hashes=tuple(hash_array(array) for array in arrays),
+        image_ranges=tuple(
+            (float(np.min(array)), float(np.max(array))) for array in arrays
+        ),
+        image_mask_values=tuple(
+            tuple(bool(value) for value in mask.reshape(-1)) for mask in masks
+        ),
         raw_state_hash=hash_array(raw),
         prepared_state_hash=hash_array(prepared),
     )
