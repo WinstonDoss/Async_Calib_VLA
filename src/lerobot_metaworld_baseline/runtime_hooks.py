@@ -41,12 +41,14 @@ def classify_model_batch(batch: Mapping[str, Any]) -> dict[str, Any]:
 
 
 def _model_devices(policy: Any, batch: Mapping[str, Any]) -> dict[str, Any]:
-    policy_device = None
+    policy_devices: list[str] = []
     parameters = getattr(policy, "parameters", None)
     if callable(parameters):
         try:
-            policy_device = str(next(iter(parameters())).device)
-        except (StopIteration, AttributeError, TypeError):
+            policy_devices = sorted(
+                {str(parameter.device) for parameter in parameters()}
+            )
+        except (AttributeError, TypeError):
             pass
     input_devices = {
         str(key): str(value.device)
@@ -59,7 +61,8 @@ def _model_devices(policy: Any, batch: Mapping[str, Any]) -> dict[str, Any]:
         and getattr(value, "device", None) is not None
     }
     return {
-        "policy_parameter": policy_device,
+        "policy_parameter": policy_devices[0] if policy_devices else None,
+        "policy_parameter_devices": policy_devices,
         "model_inputs": input_devices,
     }
 
@@ -84,7 +87,10 @@ class AuditRecorder:
         self.errors: list[dict[str, str]] = []
         self.audit_errors: list[str] = []
         self.prompt: dict[str, Any] | None = None
-        self.runtime: dict[str, Any] | None = None
+        self.runtime: dict[str, Any] = {
+            "cuda_available": False,
+            "cuda_device_name": None,
+        }
         self._active_call: dict[str, Any] | None = None
 
     def record_runtime(

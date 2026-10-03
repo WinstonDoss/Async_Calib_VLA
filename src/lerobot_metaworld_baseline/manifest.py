@@ -93,9 +93,15 @@ def _validate_audit(
         devices = call.get("devices")
         if not isinstance(devices, Mapping):
             raise ValueError(f"model call {index} has no device evidence")
-        policy_device = devices.get("policy_parameter")
-        if isinstance(policy_device, str):
-            policy_devices.add(policy_device)
+        recorded_policy_devices = devices.get("policy_parameter_devices")
+        if isinstance(recorded_policy_devices, list) and recorded_policy_devices:
+            if any(not isinstance(value, str) for value in recorded_policy_devices):
+                raise ValueError(f"model call {index} has invalid policy devices")
+            policy_devices.update(recorded_policy_devices)
+        else:
+            policy_device = devices.get("policy_parameter")
+            if isinstance(policy_device, str):
+                policy_devices.add(policy_device)
         model_inputs = devices.get("model_inputs")
         if not isinstance(model_inputs, Mapping) or not model_inputs:
             raise ValueError(f"model call {index} has no model-input devices")

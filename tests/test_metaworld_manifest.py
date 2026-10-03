@@ -34,6 +34,7 @@ def _audit(condition: str, seed: int) -> dict:
                 "latency_ms": 12.5,
                 "devices": {
                     "policy_parameter": "cuda:0",
+                    "policy_parameter_devices": ["cuda:0"],
                     "model_inputs": {
                         "observation.images.camera1": "cuda:0",
                         "observation.state": "cuda:0",
@@ -50,6 +51,7 @@ def _audit(condition: str, seed: int) -> dict:
                 "latency_ms": 7.5,
                 "devices": {
                     "policy_parameter": "cuda:0",
+                    "policy_parameter_devices": ["cuda:0"],
                     "model_inputs": {
                         "observation.images.camera1": "cuda:0",
                         "observation.state": "cuda:0",

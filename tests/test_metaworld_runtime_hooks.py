@@ -35,10 +35,12 @@ class FakePolicy:
         self.events = events
         self.result = torch.tensor([[[0.25, -0.5]]])
         self.weight = torch.nn.Parameter(torch.ones(1))
+        self.meta_weight = torch.nn.Parameter(torch.empty(1, device="meta"))
         self.config = SimpleNamespace(robot_state_feature=SimpleNamespace(shape=(6,)))
 
     def parameters(self):
         yield self.weight
+        yield self.meta_weight
 
     def prepare_images(self, batch):
         real = batch["observation.images.camera1"]
@@ -123,6 +125,7 @@ def test_hooks_are_transparent_filter_unseeded_resets_and_classify_model_calls()
         "observation.language.tokens",
     ]
     assert call["devices"]["policy_parameter"] == "cpu"
+    assert call["devices"]["policy_parameter_devices"] == ["cpu", "meta"]
     assert call["devices"]["model_inputs"] == {
         "observation.images.camera1": "cpu",
         "observation.language.attention_mask": "cpu",
@@ -134,6 +137,13 @@ def test_hooks_are_transparent_filter_unseeded_resets_and_classify_model_calls()
         "cuda_device_name": "Test CUDA Device",
     }
     assert any("declares 6D state" in warning for warning in audit["warnings"])
+
+
+def test_recorder_has_failure_safe_runtime_evidence_before_imports() -> None:
+    assert AuditRecorder("no_padding", 1000).to_dict()["runtime"] == {
+        "cuda_available": False,
+        "cuda_device_name": None,
+    }
 
 
 def test_invalid_runtime_contract_is_recorded_without_changing_model_return() -> None:

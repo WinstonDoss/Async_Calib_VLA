@@ -38,9 +38,6 @@ def main() -> None:
     recorder = AuditRecorder(condition, seed)
     try:
         import torch
-        from lerobot.envs.metaworld import MetaworldEnv
-        from lerobot.policies.smolvla.modeling_smolvla import SmolVLAPolicy
-        from lerobot.scripts.lerobot_eval import eval_main
 
         cuda_available = torch.cuda.is_available()
         recorder.record_runtime(
@@ -49,6 +46,10 @@ def main() -> None:
         )
         if not cuda_available:
             raise RuntimeError("CUDA is required for scored MetaWorld evaluation")
+
+        from lerobot.envs.metaworld import MetaworldEnv
+        from lerobot.policies.smolvla.modeling_smolvla import SmolVLAPolicy
+        from lerobot.scripts.lerobot_eval import eval_main
 
         def synchronize() -> None:
             torch.cuda.synchronize()
