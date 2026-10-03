@@ -1,0 +1,92 @@
+{
+  "condition_empty_cameras": 2,
+  "declared_state_shape": [
+    6
+  ],
+  "environment": {
+    "effective_horizon": 500,
+    "initial_image_sha256": "81c02538e2ebaf3d3e17129258f2f377f4883c0bf09061d2274883b72d48b317",
+    "initial_image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+    "initial_state_shape": [
+      4
+    ],
+    "next_state_shape": [
+      4
+    ],
+    "seed": 1000,
+    "task_description": "Push the puck to a goal",
+    "zero_action_step": {
+      "reset_info": {
+        "is_success": false
+      },
+      "reward": 0.05272108176245268,
+      "step_info": {
+        "done": false,
+        "grasp_reward": 0.02636054088122634,
+        "grasp_success": 0.0,
+        "in_place_reward": 0.1517639368046358,
+        "is_success": false,
+        "near_object": 0.0,
+        "obj_to_target": 0.23590511998919872,
+        "success": 0.0,
+        "task": "push-v3",
+        "unscaled_reward": 0.05272108176245268
+      },
+      "terminated": false,
+      "truncated": false
+    }
+  },
+  "language_sensitivity": {
+    "actions": {
+      "blank": {
+        "differs_from_correct": true,
+        "max_abs_delta_from_correct": 1.1352463960647583,
+        "sha256": "50c1af103b7d65485e5300e9ca0675dba48edc81721d3e680992f3e56c39b39e",
+        "shape": [
+          1,
+          50,
+          4
+        ]
+      },
+      "correct": {
+        "differs_from_correct": false,
+        "max_abs_delta_from_correct": 0.0,
+        "sha256": "83857db040ca9626e97983a83432456e9ab4060d3179c2d1124e35faef3271c6",
+        "shape": [
+          1,
+          50,
+          4
+        ]
+      },
+      "wrong": {
+        "differs_from_correct": true,
+        "max_abs_delta_from_correct": 0.9056710004806519,
+        "sha256": "32d57aa8dbcf2eeba244837632042aa25a0d83e647dee319b3925cb05bbe3a72",
+        "shape": [
+          1,
+          50,
+          4
+        ]
+      }
+    },
+    "noise_reused": true,
+    "noise_sha256": "4ef4c63f9b84006fa120856b3e6b846469415367023550eea0fbe061194af08a",
+    "observation_hashes": {
+      "observation.images.camera1": "8ef7b863263220120e867d100d84c0310d33cc42f45605e5e1f68025686d3238",
+      "observation.state": "88660dff1f53bf3af5c9a5fc14c8c033fa10f981125bc7e227a2c387342419e3"
+    },
+    "observation_hashes_match": true,
+    "schema_version": 1
+  },
+  "max_state_dim": 32,
+  "prompts": {
+    "blank": "",
+    "correct": "Push the puck to a goal",
+    "wrong": "Open the drawer"
+  }
+}

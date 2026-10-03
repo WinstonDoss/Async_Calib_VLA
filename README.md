@@ -85,3 +85,12 @@ weights, and requires a `(1, 7)` action.
 
 No fine-tuning, estimator, correction model, task switching, delay sweep, or
 later milestone work is included.
+
+## Meta-World single-camera baseline
+
+The isolated Meta-World validation is documented in
+[`results/single_camera_metaworld/report.md`](results/single_camera_metaworld/report.md).
+It compares the official two-placeholder configuration with genuine one-camera
+SmolVLA inference over ten strictly paired `metaworld-push-v3` seeds. Bootstrap
+and execution use `scripts/bootstrap_metaworld_environment.sh` and
+`scripts/run_metaworld_baseline.sh`; they do not alter the LIBERO environment.

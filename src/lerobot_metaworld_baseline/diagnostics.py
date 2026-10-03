@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import copy
 from collections.abc import Mapping
 from typing import Any
 
@@ -15,7 +16,11 @@ _PROMPT_VARIANTS = ("correct", "blank", "wrong")
 
 def _clone(value: Any) -> Any:
     clone = getattr(value, "clone", None)
-    return clone() if callable(clone) else np.array(value, copy=True)
+    if callable(clone):
+        return clone()
+    if isinstance(value, np.ndarray):
+        return np.array(value, copy=True)
+    return copy.deepcopy(value)
 
 
 def _to_numpy(value: Any) -> np.ndarray:
@@ -34,7 +39,7 @@ def _observation_hashes(batch: Mapping[str, Any]) -> dict[str, str]:
     return {
         key: hash_array(value)
         for key, value in sorted(batch.items())
-        if "language" not in key and key != "task"
+        if key == "observation.state" or key.startswith("observation.images.")
     }
 
 
@@ -84,4 +89,3 @@ def fixed_noise_language_diagnostic(
         "noise_reused": len(set(noise_hashes)) == 1,
         "actions": action_records,
     }
-

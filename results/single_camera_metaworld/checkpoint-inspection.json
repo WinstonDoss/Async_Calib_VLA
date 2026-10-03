@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "checkpoint_config": {
+    "declared_state_shape": [6],
+    "declared_image_features": {
+      "observation.images.camera1": [3, 256, 256],
+      "observation.images.camera2": [3, 256, 256],
+      "observation.images.camera3": [3, 256, 256]
+    },
+    "declared_action_shape": [4],
+    "max_state_dim": 32,
+    "max_action_dim": 32,
+    "resize_imgs_with_padding": [512, 512],
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "num_flow_steps": 10,
+    "normalization": {
+      "state": "MEAN_STD",
+      "action": "MEAN_STD",
+      "visual": "IDENTITY"
+    }
+  },
+  "saved_state_normalizer": {
+    "shape": [4],
+    "mean": [0.01398225873708725, 0.6404044032096863, 0.16219910979270935, 0.6139075756072998],
+    "std": [0.1122371107339859, 0.1032642275094986, 0.08734314888715744, 0.2997685372829437],
+    "min": [-0.5055355429649353, 0.3866003155708313, 0.043383073061704636, 0.2562655508518219],
+    "max": [0.4868811070919037, 0.9038298726081848, 0.5081701874732971, 1.0]
+  },
+  "training_config": {
+    "environment_agent_pos_shape": [4],
+    "dataset_repo_id": "lerobot/metaworld_mt50",
+    "dataset_revision": null,
+    "rename_map": {
+      "observation.image": "observation.images.camera1"
+    }
+  },
+  "live_path": {
+    "raw_state_shape": [1, 4],
+    "prepared_state_shape": [1, 32],
+    "state_definition": [
+      "end_effector_x",
+      "end_effector_y",
+      "end_effector_z",
+      "normalized_gripper_finger_separation"
+    ],
+    "padded_2_image_masks": [true, false, false],
+    "no_padding_image_masks": [true]
+  },
+  "official_integration_test": {
+    "source": ".github/workflows/benchmark_tests.yml at the pinned LeRobot commit",
+    "checkpoint": "lerobot/smolvla_metaworld",
+    "task": "metaworld-push-v3",
+    "episodes": 1,
+    "batch_size": 1,
+    "use_async_envs": false,
+    "device": "cuda",
+    "rename_map": {
+      "observation.image": "observation.images.camera1"
+    },
+    "empty_cameras": 2
+  }
+}

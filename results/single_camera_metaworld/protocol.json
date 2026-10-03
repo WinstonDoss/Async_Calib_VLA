@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "task": "metaworld-push-v3",
+  "task_description": "Push the puck to a goal",
+  "seeds": [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009],
+  "episodes_per_condition": 10,
+  "process_isolation": "one independent upstream evaluation process per seed and condition",
+  "conditions": {
+    "padded_2": {
+      "policy.empty_cameras": 2,
+      "expected_model_images": 3,
+      "expected_real_images": 1,
+      "expected_masked_placeholders": 2
+    },
+    "no_padding": {
+      "policy.empty_cameras": 0,
+      "expected_model_images": 1,
+      "expected_real_images": 1,
+      "expected_masked_placeholders": 0
+    }
+  },
+  "shared_arguments": {
+    "eval.batch_size": 1,
+    "eval.n_episodes": 1,
+    "eval.use_async_envs": false,
+    "policy.device": "cuda",
+    "rename_map": {
+      "observation.image": "observation.images.camera1"
+    }
+  },
+  "pins": {
+    "lerobot_commit": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "checkpoint": "lerobot/smolvla_metaworld@cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+    "vlm": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct@7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "metaworld": "3.0.0",
+    "dataset_metadata_provenance_only": "lerobot/metaworld_mt50@b46a1c185a2368660650a82ac5a5083a56722f48"
+  },
+  "checkpoint_training_dataset_revision": null,
+  "checkpoint_training_dataset_revision_claimed": false,
+  "selection_rule": "A scored pair must have exact matching initial image and state SHA-256 hashes. Rejected attempts are retained; retries are selected only when they match the independently reproducible canonical seeded reset."
+}

@@ -1,0 +1,70 @@
+{
+  "actual_visual_inputs": {
+    "masked_placeholders": 2,
+    "real": 1,
+    "total": 3
+  },
+  "condition": "padded_2",
+  "errors": [],
+  "execution_succeeded": true,
+  "inference_latency_ms": {
+    "cold_first_ms": 649.5319809764624,
+    "count": 2,
+    "mean_ms": 429.6224780846387,
+    "median_ms": 429.6224780846387,
+    "p95_ms": 627.54103068728,
+    "steady_state_mean_ms": 209.71297519281507
+  },
+  "initial_observation": {
+    "image_sha256": "e2449285cf71a43bebbdb7976b05aeba9e49f3934edf1db8f1c317ba6aba2362",
+    "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+  },
+  "metrics_available": true,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push the puck to a goal"
+  },
+  "protocol": {
+    "batch_size": 1,
+    "checkpoint": {
+      "repo_id": "lerobot/smolvla_metaworld",
+      "revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c"
+    },
+    "condition": "padded_2",
+    "current_dataset_provenance": {
+      "repo_id": "lerobot/metaworld_mt50",
+      "revision": "b46a1c185a2368660650a82ac5a5083a56722f48"
+    },
+    "device": "cuda",
+    "empty_cameras": 2,
+    "expected_visual_inputs": {
+      "masked_placeholders": 2,
+      "real": 1,
+      "total": 3
+    },
+    "lerobot_revision": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "metaworld_version": "3.0.0",
+    "n_episodes": 1,
+    "rename_map": {
+      "observation.image": "observation.images.camera1"
+    },
+    "schema_version": 1,
+    "seed": 1002,
+    "task": "metaworld-push-v3",
+    "task_description": "Push the puck to a goal",
+    "use_async_envs": false,
+    "vlm": {
+      "repo_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+      "revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467"
+    }
+  },
+  "return": 195.6267383483442,
+  "schema_version": 1,
+  "seed": 1002,
+  "success": true,
+  "video_path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/runs/20261003Tsinglecam03/episodes/padded_2/1002/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

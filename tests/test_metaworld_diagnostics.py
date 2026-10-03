@@ -28,6 +28,7 @@ def _batches() -> dict[str, dict[str, torch.Tensor]]:
             "observation.images.camera1": image.clone(),
             "observation.state": state.clone(),
             "observation.language.tokens": torch.tensor([[token]]),
+            "processor.metadata": {"source": "not a model observation tensor"},
         }
         for name, token in (("correct", 1), ("blank", 0), ("wrong", 2))
     }
@@ -56,4 +57,3 @@ def test_language_diagnostic_rejects_observation_drift() -> None:
         fixed_noise_language_diagnostic(
             LanguageSensitivePolicy(), batches, torch.zeros(1, 1, 2)
         )
-
