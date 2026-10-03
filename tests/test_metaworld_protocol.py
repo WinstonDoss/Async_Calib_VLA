@@ -83,4 +83,3 @@ def test_protocol_serialization_preserves_declared_and_derived_inputs() -> None:
     }
     assert serialized["checkpoint"] == asdict(CHECKPOINT)
     assert serialized["vlm"] == asdict(VLM)
-

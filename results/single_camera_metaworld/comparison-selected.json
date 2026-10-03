@@ -1,0 +1,393 @@
+{
+  "comparison_valid": true,
+  "conditions": {
+    "no_padding": {
+      "actual_visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      },
+      "completed_episodes": 10,
+      "episode_count": 10,
+      "errors": [],
+      "execution_succeeded": true,
+      "failed_episodes": 0,
+      "mean_cold_inference_latency_ms": 687.9481291864067,
+      "mean_inference_latency_ms": 342.20937913050875,
+      "mean_return": 200.0539280434912,
+      "mean_steady_state_inference_latency_ms": 209.2329368013172,
+      "metrics_available": true,
+      "success_count": 8,
+      "success_rate": 0.8,
+      "warnings": [
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1000
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1001
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1002
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1003
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1004
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1005
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1006
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1007
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1008
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1009
+        }
+      ],
+      "wilson_95": [
+        0.49016247153664183,
+        0.9433178485456247
+      ]
+    },
+    "padded_2": {
+      "actual_visual_inputs": {
+        "masked_placeholders": 2,
+        "real": 1,
+        "total": 3
+      },
+      "completed_episodes": 10,
+      "episode_count": 10,
+      "errors": [],
+      "execution_succeeded": true,
+      "failed_episodes": 0,
+      "mean_cold_inference_latency_ms": 644.4253577850759,
+      "mean_inference_latency_ms": 311.0090196873485,
+      "mean_return": 205.66715443913034,
+      "mean_steady_state_inference_latency_ms": 212.9453908350757,
+      "metrics_available": true,
+      "success_count": 7,
+      "success_rate": 0.7,
+      "warnings": [
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1000
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1001
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1002
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1003
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1004
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1005
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1006
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1007
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1008
+        },
+        {
+          "message": "checkpoint metadata declares 6D state; live/model-normalized state is 4D",
+          "seed": 1009
+        }
+      ],
+      "wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ]
+    }
+  },
+  "intervention": {
+    "field": "policy.empty_cameras",
+    "no_padding": 0,
+    "padded_2": 2
+  },
+  "no_padding_minus_padded_2": {
+    "mean_cold_inference_latency_ms": 43.52277140133083,
+    "mean_inference_latency_ms": 31.200359443160266,
+    "mean_return": -5.6132263956391455,
+    "mean_steady_state_inference_latency_ms": -3.7124540337584904,
+    "success_rate": 0.10000000000000009
+  },
+  "paired_episodes": [
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "81c02538e2ebaf3d3e17129258f2f377f4883c0bf09061d2274883b72d48b317",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 238.44599071890116,
+        "return": 260.49616552262427,
+        "success": false,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1000/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 260.86188626941293,
+        "return": 231.72549540025614,
+        "success": false,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1000/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1000
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "8534bdfe9cfb3455264c087a30b1db896e474f66e8a7a181d32506487feb07c0",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 258.11552244704217,
+        "return": 260.2039355069704,
+        "success": false,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1001/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 254.1788461850956,
+        "return": 303.0655375517344,
+        "success": false,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1001/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1001
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "e2449285cf71a43bebbdb7976b05aeba9e49f3934edf1db8f1c317ba6aba2362",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 463.4019910590723,
+        "return": 213.1263029547115,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1002/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 423.1922625331208,
+        "return": 195.63694527027045,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1002/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1002
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "1ac959b3f2515b13aaa3c66fb981344e15dd643d3df91b7d4b1831169394e7c5",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 439.5931063918397,
+        "return": 137.40485376975343,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1003/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 419.6892969775945,
+        "return": 136.05713649728716,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1003/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1003
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "d1eefda56500b9d25268eb4ee4d50a4520d60029e72d888c7b3a519fddfeaa34",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 435.4074855800718,
+        "return": 196.19516005449634,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1004/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 427.1469658706337,
+        "return": 196.58531075044533,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1004/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1004
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "11997a993995631d70a35fa2e7a40a6a9a06f0435abe23a50a87d8df7dedfeb5",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 442.76694499421865,
+        "return": 206.67695133322326,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1005/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 417.5851020263508,
+        "return": 196.2215669303822,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1005/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1005
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "c0722278871089a114ced73f1983058ff493ed99d72136660b8f53d529d95f33",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 468.94816495478153,
+        "return": 202.87538609583825,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1006/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 425.9081380441785,
+        "return": 202.23408106120024,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/retries/1006/attempt2/padded_2/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1006
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "63d29aea052592da5f9a1769e4102a4d11cee910df0fda93dd50be739d2f5c5a",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 473.0281775118783,
+        "return": 250.28288888758829,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1007/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 424.50765846297145,
+        "return": 248.4130679692567,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1007/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1007
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "ee8f2378835d33c1b03503b6c7854506993c830fb416830520988d0b6d45c146",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 509.43861750420183,
+        "return": 32.07838662427469,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1008/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 259.96153245214373,
+        "return": 106.90154930684784,
+        "success": false,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/padded_2/1008/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1008
+    },
+    {
+      "initial_hashes_match": true,
+      "initial_observation": {
+        "image_sha256": "fcaf8666f29dc270ab481373cc449cb81254aad4e0b5d3267b0c8f7ef49452d3",
+        "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+      },
+      "no_padding": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 444.37677052337676,
+        "return": 241.1992496854314,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1009/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "padded_2": {
+        "execution_succeeded": true,
+        "mean_inference_latency_ms": 429.1576846735552,
+        "return": 239.8308536536233,
+        "success": true,
+        "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/retries/1009/attempt2/padded_2/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      },
+      "pairing_available": true,
+      "seed": 1009
+    }
+  ],
+  "schema_version": 1,
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009
+  ],
+  "statistical_significance_claimed": false
+}

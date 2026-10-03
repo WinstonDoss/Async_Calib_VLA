@@ -1,0 +1,98 @@
+{
+  "actual_visual_inputs": {
+    "masked_placeholders": 0,
+    "real": 1,
+    "total": 1
+  },
+  "condition": "no_padding",
+  "device_evidence": {
+    "all_model_inputs_cuda": true,
+    "all_policy_parameters_cuda": true,
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3090 Ti",
+    "model_input_devices": [
+      "cuda:0"
+    ],
+    "policy_parameter_devices": [
+      "cuda:0"
+    ]
+  },
+  "errors": [],
+  "execution_succeeded": true,
+  "inference_latency_ms": {
+    "cold_first_ms": 732.3161580134183,
+    "count": 2,
+    "mean_ms": 473.0281775118783,
+    "median_ms": 473.0281775118783,
+    "p95_ms": 706.3873599632643,
+    "steady_state_mean_ms": 213.7401970103383
+  },
+  "initial_observation": {
+    "image_sha256": "63d29aea052592da5f9a1769e4102a4d11cee910df0fda93dd50be739d2f5c5a",
+    "state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571"
+  },
+  "metrics_available": true,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push the puck to a goal"
+  },
+  "protocol": {
+    "batch_size": 1,
+    "checkpoint": {
+      "repo_id": "lerobot/smolvla_metaworld",
+      "revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c"
+    },
+    "condition": "no_padding",
+    "current_dataset_provenance": {
+      "repo_id": "lerobot/metaworld_mt50",
+      "revision": "b46a1c185a2368660650a82ac5a5083a56722f48"
+    },
+    "device": "cuda",
+    "empty_cameras": 0,
+    "expected_visual_inputs": {
+      "masked_placeholders": 0,
+      "real": 1,
+      "total": 1
+    },
+    "lerobot_revision": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "metaworld_version": "3.0.0",
+    "n_episodes": 1,
+    "rename_map": {
+      "observation.image": "observation.images.camera1"
+    },
+    "schema_version": 1,
+    "seed": 1007,
+    "task": "metaworld-push-v3",
+    "task_description": "Push the puck to a goal",
+    "use_async_envs": false,
+    "vlm": {
+      "repo_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+      "revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467"
+    }
+  },
+  "return": 250.28288888758829,
+  "schema_version": 1,
+  "seed": 1007,
+  "source_evidence": {
+    "audit_bundle_path": "selected-sources/no_padding/1007/audit.json",
+    "audit_path": "artifacts/metaworld/runs/20261003Tsinglecam04/selected-sources/no_padding/1007/audit.json",
+    "audit_sha256": "61df3b13e7d95bb8aa5c88590be06021d6cea0d1f6c0ee955c375be6975739e9",
+    "eval_info_bundle_path": "selected-sources/no_padding/1007/eval_info.json",
+    "eval_info_path": "artifacts/metaworld/runs/20261003Tsinglecam04/selected-sources/no_padding/1007/eval_info.json",
+    "eval_info_sha256": "ebcb6b2e1072c402612256b9e6727cf8ae1ed1e753d0d48768bae3f70a98da8b",
+    "manifest_bundle_path": "selected-sources/no_padding/1007/manifest.json",
+    "manifest_path": "artifacts/metaworld/runs/20261003Tsinglecam04/selected-sources/no_padding/1007/manifest.json",
+    "manifest_sha256": "0ff976f1478053a8c6e06612afcd31d013eb138dbb7b55eaedf493b33a61dbcc"
+  },
+  "success": true,
+  "video_evidence": {
+    "path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1007/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4",
+    "sha256": "82a5c7965a5ffc5a0d7debd8985d8df35e0aa5274650bc51491c170649b9ac19",
+    "size_bytes": 62558
+  },
+  "video_path": "artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1007/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

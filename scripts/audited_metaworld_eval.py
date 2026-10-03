@@ -42,9 +42,16 @@ def main() -> None:
         from lerobot.policies.smolvla.modeling_smolvla import SmolVLAPolicy
         from lerobot.scripts.lerobot_eval import eval_main
 
+        cuda_available = torch.cuda.is_available()
+        recorder.record_runtime(
+            cuda_available=cuda_available,
+            cuda_device_name=torch.cuda.get_device_name(0) if cuda_available else None,
+        )
+        if not cuda_available:
+            raise RuntimeError("CUDA is required for scored MetaWorld evaluation")
+
         def synchronize() -> None:
-            if torch.cuda.is_available():
-                torch.cuda.synchronize()
+            torch.cuda.synchronize()
 
         with install_runtime_hooks(
             MetaworldEnv, SmolVLAPolicy, recorder, synchronize=synchronize
@@ -60,4 +67,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

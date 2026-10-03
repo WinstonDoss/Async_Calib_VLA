@@ -1,0 +1,38 @@
+{
+  "effective_horizon": 500,
+  "initial_image_sha256": "c0722278871089a114ced73f1983058ff493ed99d72136660b8f53d529d95f33",
+  "initial_image_shape": [
+    480,
+    480,
+    3
+  ],
+  "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+  "initial_state_shape": [
+    4
+  ],
+  "next_state_shape": [
+    4
+  ],
+  "seed": 1006,
+  "task_description": "Push the puck to a goal",
+  "zero_action_step": {
+    "reset_info": {
+      "is_success": false
+    },
+    "reward": 0.05262206984758373,
+    "step_info": {
+      "done": false,
+      "grasp_reward": 0.026311034923791866,
+      "grasp_success": 0.0,
+      "in_place_reward": 0.14762975343105286,
+      "is_success": false,
+      "near_object": 0.0,
+      "obj_to_target": 0.25119804466544665,
+      "success": 0.0,
+      "task": "push-v3",
+      "unscaled_reward": 0.05262206984758373
+    },
+    "terminated": false,
+    "truncated": false
+  }
+}

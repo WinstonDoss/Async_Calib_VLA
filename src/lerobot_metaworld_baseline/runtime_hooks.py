@@ -40,6 +40,30 @@ def classify_model_batch(batch: Mapping[str, Any]) -> dict[str, Any]:
     }
 
 
+def _model_devices(policy: Any, batch: Mapping[str, Any]) -> dict[str, Any]:
+    policy_device = None
+    parameters = getattr(policy, "parameters", None)
+    if callable(parameters):
+        try:
+            policy_device = str(next(iter(parameters())).device)
+        except (StopIteration, AttributeError, TypeError):
+            pass
+    input_devices = {
+        str(key): str(value.device)
+        for key, value in sorted(batch.items())
+        if (
+            str(key) == "observation.state"
+            or str(key).startswith("observation.images.")
+            or str(key).startswith("observation.language.")
+        )
+        and getattr(value, "device", None) is not None
+    }
+    return {
+        "policy_parameter": policy_device,
+        "model_inputs": input_devices,
+    }
+
+
 class AuditRecorder:
     """Collect JSON-safe evidence while leaving wrapped results untouched."""
 
@@ -60,7 +84,16 @@ class AuditRecorder:
         self.errors: list[dict[str, str]] = []
         self.audit_errors: list[str] = []
         self.prompt: dict[str, Any] | None = None
+        self.runtime: dict[str, Any] | None = None
         self._active_call: dict[str, Any] | None = None
+
+    def record_runtime(
+        self, *, cuda_available: bool, cuda_device_name: str | None
+    ) -> None:
+        self.runtime = {
+            "cuda_available": bool(cuda_available),
+            "cuda_device_name": cuda_device_name,
+        }
 
     def record_reset(self, instance: Any, seed: int, result: Any) -> None:
         observation = result[0]
@@ -97,6 +130,7 @@ class AuditRecorder:
             "masks": None,
             "raw_state": None,
             "prepared_state": None,
+            "devices": _model_devices(policy, batch),
         }
         if self.prompt is not None:
             self.prompt["task_id_passed_to_model"] = classification[
@@ -151,6 +185,7 @@ class AuditRecorder:
                 | {
                     "latency_ms": latency_ms,
                     "model_batch": active["model_batch"],
+                    "devices": active["devices"],
                 }
             )
         except Exception as exc:  # Audit failures must not alter upstream returns.
@@ -160,6 +195,7 @@ class AuditRecorder:
                     "audit_error": str(exc),
                     "latency_ms": latency_ms,
                     "model_batch": active["model_batch"],
+                    "devices": active["devices"],
                 }
             )
             self.audit_errors.append(str(exc))
@@ -178,6 +214,7 @@ class AuditRecorder:
             "schema_version": 1,
             "condition": self.condition.value,
             "seed": self.seed,
+            "runtime": self.runtime,
             "reset_events": list(self.reset_events),
             "model_calls": list(self.model_calls),
             "prompt": self.prompt,

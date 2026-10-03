@@ -114,6 +114,8 @@ def _condition_summary(
             "wilson_95": None,
             "mean_return": None,
             "mean_inference_latency_ms": None,
+            "mean_cold_inference_latency_ms": None,
+            "mean_steady_state_inference_latency_ms": None,
         }
 
     successes = [manifest.get("success") for manifest in ordered]
@@ -130,12 +132,17 @@ def _condition_summary(
 
     weighted_latency = 0.0
     latency_count = 0
+    cold_latencies: list[float] = []
+    weighted_steady_latency = 0.0
+    steady_latency_count = 0
     for manifest in ordered:
         summary = manifest.get("inference_latency_ms")
         if not isinstance(summary, Mapping):
             raise ValueError(f"{condition.value} is missing a latency summary")
         count = summary.get("count")
         mean = summary.get("mean_ms")
+        cold = summary.get("cold_first_ms")
+        steady = summary.get("steady_state_mean_ms")
         if (
             isinstance(count, bool)
             or not isinstance(count, int)
@@ -143,10 +150,25 @@ def _condition_summary(
             or isinstance(mean, bool)
             or not isinstance(mean, (int, float))
             or not math.isfinite(float(mean))
+            or isinstance(cold, bool)
+            or not isinstance(cold, (int, float))
+            or not math.isfinite(float(cold))
+            or (
+                count > 1
+                and (
+                    isinstance(steady, bool)
+                    or not isinstance(steady, (int, float))
+                    or not math.isfinite(float(steady))
+                )
+            )
         ):
             raise ValueError(f"{condition.value} has an invalid latency summary")
         weighted_latency += count * float(mean)
         latency_count += count
+        cold_latencies.append(float(cold))
+        if count > 1:
+            weighted_steady_latency += (count - 1) * float(steady)
+            steady_latency_count += count - 1
 
     success_count = sum(successes)
     low, high = wilson_interval(success_count, len(successes))
@@ -157,6 +179,12 @@ def _condition_summary(
         "wilson_95": [low, high],
         "mean_return": statistics.fmean(float(value) for value in returns),
         "mean_inference_latency_ms": weighted_latency / latency_count,
+        "mean_cold_inference_latency_ms": statistics.fmean(cold_latencies),
+        "mean_steady_state_inference_latency_ms": (
+            weighted_steady_latency / steady_latency_count
+            if steady_latency_count
+            else None
+        ),
     }
 
 
@@ -182,19 +210,29 @@ def compare_conditions(
 
         padded_initial = padded_manifest.get("initial_observation")
         unpadded_initial = unpadded_manifest.get("initial_observation")
-        if padded_initial != unpadded_initial:
-            raise ValueError(f"initial observation hashes differ for seed {seed}")
-        if not isinstance(padded_initial, Mapping) or set(padded_initial) != {
-            "image_sha256",
-            "state_sha256",
-        }:
+        pairing_available = isinstance(padded_initial, Mapping) and isinstance(
+            unpadded_initial, Mapping
+        )
+        hashes_match: bool | None = None
+        paired_initial: dict[str, Any] | None = None
+        if pairing_available:
+            if padded_initial != unpadded_initial:
+                raise ValueError(f"initial observation hashes differ for seed {seed}")
+            if set(padded_initial) != {"image_sha256", "state_sha256"}:
+                raise ValueError(f"invalid initial observation hashes for seed {seed}")
+            hashes_match = True
+            paired_initial = dict(padded_initial)
+        elif padded_manifest.get("execution_succeeded") and unpadded_manifest.get(
+            "execution_succeeded"
+        ):
             raise ValueError(f"invalid initial observation hashes for seed {seed}")
 
         paired.append(
             {
                 "seed": seed,
-                "initial_hashes_match": True,
-                "initial_observation": dict(padded_initial),
+                "pairing_available": pairing_available,
+                "initial_hashes_match": hashes_match,
+                "initial_observation": paired_initial,
                 "padded_2": {
                     "execution_succeeded": padded_manifest.get("execution_succeeded"),
                     "success": padded_manifest.get("success"),
@@ -225,6 +263,8 @@ def compare_conditions(
         "success_rate": None,
         "mean_return": None,
         "mean_inference_latency_ms": None,
+        "mean_cold_inference_latency_ms": None,
+        "mean_steady_state_inference_latency_ms": None,
     }
     if metrics_available:
         for field in differences:
@@ -257,7 +297,9 @@ def _condition_markdown(name: str, summary: Mapping[str, Any]) -> list[str]:
         f"({100 * summary['success_rate']:.1f}%; Wilson 95% CI "
         f"{100 * low:.1f}%–{100 * high:.1f}%), mean return "
         f"{summary['mean_return']:.3f}, mean inference latency "
-        f"{summary['mean_inference_latency_ms']:.3f} ms",
+        f"{summary['mean_inference_latency_ms']:.3f} ms "
+        f"(cold {summary['mean_cold_inference_latency_ms']:.3f} ms, "
+        f"steady {summary['mean_steady_state_inference_latency_ms']:.3f} ms)",
     ]
 
 

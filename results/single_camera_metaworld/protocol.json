@@ -37,5 +37,7 @@
   },
   "checkpoint_training_dataset_revision": null,
   "checkpoint_training_dataset_revision_claimed": false,
-  "selection_rule": "A scored pair must have exact matching initial image and state SHA-256 hashes. Rejected attempts are retained; retries are selected only when they match the independently reproducible canonical seeded reset."
+  "selection_rule": "Before scoring, record one canonical seeded reset per seed. For each condition, select the first of at most five attempts whose initial image and state SHA-256 hashes exactly match that record; preserve a failure before reset immediately. Do not use success or return for selection.",
+  "maximum_attempts_per_condition_seed": 5,
+  "selection_uses_outcomes": false
 }

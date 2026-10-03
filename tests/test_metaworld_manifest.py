@@ -12,6 +12,10 @@ def _audit(condition: str, seed: int) -> dict:
         "schema_version": 1,
         "condition": condition,
         "seed": seed,
+        "runtime": {
+            "cuda_available": True,
+            "cuda_device_name": "Test CUDA Device",
+        },
         "reset_events": [
             {
                 "seed": seed,
@@ -28,6 +32,13 @@ def _audit(condition: str, seed: int) -> dict:
                     "total": 1 + placeholders,
                 },
                 "latency_ms": 12.5,
+                "devices": {
+                    "policy_parameter": "cuda:0",
+                    "model_inputs": {
+                        "observation.images.camera1": "cuda:0",
+                        "observation.state": "cuda:0",
+                    },
+                },
             },
             {
                 "contract_valid": True,
@@ -37,6 +48,13 @@ def _audit(condition: str, seed: int) -> dict:
                     "total": 1 + placeholders,
                 },
                 "latency_ms": 7.5,
+                "devices": {
+                    "policy_parameter": "cuda:0",
+                    "model_inputs": {
+                        "observation.images.camera1": "cuda:0",
+                        "observation.state": "cuda:0",
+                    },
+                },
             },
         ],
         "prompt": {"text": "Push the puck to a goal", "source": "task_description"},
@@ -94,6 +112,14 @@ def test_build_successful_manifest_from_upstream_and_audit() -> None:
         "steady_state_mean_ms": 7.5,
     }
     assert manifest["video_path"] == "videos/episode_0.mp4"
+    assert manifest["device_evidence"] == {
+        "all_model_inputs_cuda": True,
+        "all_policy_parameters_cuda": True,
+        "cuda_available": True,
+        "cuda_device_name": "Test CUDA Device",
+        "model_input_devices": ["cuda:0"],
+        "policy_parameter_devices": ["cuda:0"],
+    }
     assert manifest["errors"] == []
 
 
@@ -138,3 +164,47 @@ def test_manifest_requires_exactly_one_explicit_seeded_reset() -> None:
             audit=audit,
         )
 
+
+def test_pre_reset_failure_preserves_error_with_unavailable_evidence() -> None:
+    audit = {
+        "schema_version": 1,
+        "condition": "no_padding",
+        "seed": 1001,
+        "runtime": {"cuda_available": False, "cuda_device_name": None},
+        "reset_events": [],
+        "model_calls": [],
+        "prompt": None,
+        "warnings": [],
+        "errors": [],
+        "audit_errors": [],
+    }
+    error = {
+        "type": "RuntimeError",
+        "message": "CUDA is required for scored MetaWorld evaluation",
+        "traceback": "exact traceback",
+    }
+
+    manifest = build_episode_manifest(
+        episode_protocol("no_padding", 1001),
+        eval_info=None,
+        audit=audit,
+        error=error,
+    )
+
+    assert manifest["execution_succeeded"] is False
+    assert manifest["initial_observation"] is None
+    assert manifest["actual_visual_inputs"] is None
+    assert manifest["prompt"] is None
+    assert manifest["device_evidence"]["cuda_available"] is False
+    assert manifest["errors"] == [error]
+
+
+def test_successful_manifest_rejects_cpu_execution_evidence() -> None:
+    audit = _audit("padded_2", 1000)
+    audit["runtime"]["cuda_available"] = False
+    with pytest.raises(ValueError, match="successful execution requires CUDA"):
+        build_episode_manifest(
+            episode_protocol("padded_2", 1000),
+            eval_info=_eval_info(1000),
+            audit=audit,
+        )

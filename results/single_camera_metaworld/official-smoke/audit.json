@@ -6,8 +6,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "fffdef4c6a6445a6348fe2d2a33b1811910df993d91743920a35d7ad403d4aaa",
+        "6f4f9928f9057d6cb8274b71e3415b2a454c1898dd059dff18ac345354684d3f",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -56,7 +65,7 @@
           512
         ]
       ],
-      "latency_ms": 647.3811909090728,
+      "latency_ms": 622.8765829000622,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -98,8 +107,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "49460ca1e8584775c7244ddd505ec98dd432cc0ccaabcda99d3b7b43328444a6",
+        "0ee6f401636358603d4ab80bd395896537931806cdecb84f531e2e42f594e421",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -148,7 +166,7 @@
           512
         ]
       ],
-      "latency_ms": 199.7450680937618,
+      "latency_ms": 208.46751402132213,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -171,12 +189,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "ea36909366341f76bf49b57fa4bf828e34154e34f2fef5908770d42b5d7a9d12",
+      "prepared_state_hash": "d9a32b5253f46ff233d072785069d464ef35100a8e73da14188c9d8783185914",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "9c99a81b897c08a2af9ebc14181214c331c2209782deb2248ea975a52c4cda09",
+      "raw_state_hash": "bcff2908985fdb57b92ed4731b79a7c92eed94a6f89b54f43eb604fea4627ebb",
       "raw_state_shape": [
         1,
         4
@@ -190,8 +208,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "d22ac6b5b7c62836d99f2a26ddae6f92029363819e1c4d69505427004842aa15",
+        "996be445fd02af322db630719fc06fefa4e8287a5801869f78b063004e5e2158",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -240,7 +267,7 @@
           512
         ]
       ],
-      "latency_ms": 206.83420705609024,
+      "latency_ms": 216.2705990485847,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -263,12 +290,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "bc706eb718265297f1376188442f3393f2414062f7a1822cc6567dcc5da06d03",
+      "prepared_state_hash": "bfe1fe35e96ac5739f2584e712c21a29d31752dab360a1dac4c9ba3b967db34e",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "5732db2f0c6b89b6c2d9ba6cd83bb31a325c5a561fc6bc3a0e751383acfd99b9",
+      "raw_state_hash": "358373fa90a6db90b4b64a05de9a6d00b2ddc5a75fdc01468ce9bcdbbc90eb8f",
       "raw_state_shape": [
         1,
         4
@@ -282,8 +309,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "e1eeac1be28b03f8f3a6f9953cf02cfa750c975189765387e4f6343bb0b1a5ce",
+        "2baf56b70aaa6ce2b5c64a55694cc56732f7d76d76bfef3fa4c0fbbdf8e604bf",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -332,7 +368,7 @@
           512
         ]
       ],
-      "latency_ms": 219.48853810317814,
+      "latency_ms": 217.27587515488267,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -355,12 +391,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "e446a2de8c04c8bacfaf5012670194fe103e8df2c46e0a7ceea96fcb185de2f3",
+      "prepared_state_hash": "0cb02e8cc37821798968a069f7aef519191b9108afb0f693eb404de21b532631",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "c5681242396740c3dced0ff0c7200f55147fe7e3666d235ee14afefc157c7287",
+      "raw_state_hash": "e6bff4d065bdb4c38b1a2794d9bcaf85cd67bc183f9f53d69c82529950863e28",
       "raw_state_shape": [
         1,
         4
@@ -374,8 +410,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "f13ae73c3393ea4515f8bf2d6ca8f69aff6c7bc13778b1b987f1218195c25b4d",
+        "af4edb4b0f85e8b9b9a284197deb8de4db9380f9a7a2f3c9f636593b4dd9ff1f",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -424,7 +469,7 @@
           512
         ]
       ],
-      "latency_ms": 218.2262318674475,
+      "latency_ms": 209.4482290558517,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -447,12 +492,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "4748e2db8dd5f7f368b13e81ff5e707a53a04f4ad3ffbc6c472257479582559a",
+      "prepared_state_hash": "e0454dcda73fdda0435c23e3730c46a7fcd2900dae0ab4a9936859254cb4d11b",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "1d9d6d1b6ef68d194c6055082c449bd89324f2f714e5d584c7cbb0649225ac40",
+      "raw_state_hash": "1d0cbc369588c1012517382088c18345d9fbd6ce4a9edeaa85a895588f1718e2",
       "raw_state_shape": [
         1,
         4
@@ -466,8 +511,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "e97354ebad2006b821c3d24a6261273851db63a385a08aae096fdb538c91866a",
+        "f708404a8ec5b0992212ee5609c9ba6b210db8f62da13ba81fe932be2e96ae65",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -516,7 +570,7 @@
           512
         ]
       ],
-      "latency_ms": 215.90588800609112,
+      "latency_ms": 212.1771068777889,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -539,12 +593,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "181576b5d28b01ecf740a76f4807754dac72ee1df93006bf62fbfc3b9f274a30",
+      "prepared_state_hash": "72aefe7e14fdf365525c65f3d08c741c77794b9312c0411ff0ef6ca2d86c7fd6",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "b406b6123a1d7b6b5b5390ea3c0a7f1d57ef83f32a54e41ca2a60df133cd8775",
+      "raw_state_hash": "8c5f90bcff207c80c7c9b6bd74ba302a19dda1aa2b96df724745966140025a4b",
       "raw_state_shape": [
         1,
         4
@@ -558,8 +612,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "8f8e9785eb037cb5ead78015b60ebdeb4ecd16be0dcc982e547d174b2a95e91e",
+        "07e60074c09f6bf1f6149acd834d60ab96be5f886ba329d769fe432d66766c7a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -608,7 +671,7 @@
           512
         ]
       ],
-      "latency_ms": 213.21185701526701,
+      "latency_ms": 203.74653511680663,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -631,12 +694,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "efca034a2325876665604e0bd224bba1d35a008191bd29ac96800e44cd661101",
+      "prepared_state_hash": "a31b3b588fb69a43cdbf8e0ea1f025117f25189c769806811b32b4486540a44e",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "a077b2c50b219ecaa8313f0f432a7cea1308614963d6192af8546a5f3185b28c",
+      "raw_state_hash": "e2a146bf54c23825f15df09812da5a3c080c6306257106b84933accb7a9990c2",
       "raw_state_shape": [
         1,
         4
@@ -650,8 +713,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "73af97b1cf322141fad54971e1de055564e319da6f524ea46a68bd8088ef30a0",
+        "bf75d830f2ac5519743ef27a5314460792616dd9cbf9fb178275575c0e20d530",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -700,7 +772,7 @@
           512
         ]
       ],
-      "latency_ms": 212.38067909143865,
+      "latency_ms": 215.04902513697743,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -723,12 +795,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "e364e3ab508f9a682bff2b4d9e8f45c5dd9134e8a39482a8207f8798b1cd9414",
+      "prepared_state_hash": "99b3b82d69130809d0f886347530f5d4b371391fbce1b1b274214d90ebabc748",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "06e24fc3b13ccada8c1deba7d55c5e576e665a717970edc92b68e9adc7ce6db2",
+      "raw_state_hash": "ab868f9664ef6cc1ef5e4eff060bee36bcc1e15025ed8ed4dc250a795148d4fe",
       "raw_state_shape": [
         1,
         4
@@ -742,8 +814,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "236034af3f8178ee42fbd91e0f9d1230b852f97dad0646936488b861d5c6df8c",
+        "fd4b03aa1909d25b42e6093a111d4c04ee71798161f08725495cbbc53a6abbf0",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -792,7 +873,7 @@
           512
         ]
       ],
-      "latency_ms": 208.96980888210237,
+      "latency_ms": 204.57545202225447,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -815,12 +896,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "4da34b5aca149c3ac1d39edcf2d3cfa47553250c42f52c4ef306cea1bc5398b6",
+      "prepared_state_hash": "b5e35a8929e9d08dcd1235c5e2d6aa554f70963ca905ba2abb9984e75d5d7f85",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "03410218e2374a72797b56af320721b9be8e9e56047aa450316fd57709b2e553",
+      "raw_state_hash": "ad56e62dc625f941ec8872cbb9272a97d78c498c0d6f10da389da4a1ff05878f",
       "raw_state_shape": [
         1,
         4
@@ -834,8 +915,17 @@
     {
       "condition": "padded_2",
       "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0"
+      },
       "image_hashes": [
-        "e1237deffd8cb158e4ce0c93ae2f2229e5a3b0411fc5d86c63e21b1e9e03d816",
+        "f6df170acb57d8668ed6dfd30c479ba7d60e37df88054d3a2674aba9cd903205",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a",
         "0b7217ee5bd5482babd46424ca1c5f0a2f350769b4000bfd09085e226fd94b3a"
       ],
@@ -884,7 +974,7 @@
           512
         ]
       ],
-      "latency_ms": 207.5324929319322,
+      "latency_ms": 209.4373998697847,
       "model_batch": {
         "image_keys": [
           "observation.images.camera1"
@@ -907,12 +997,12 @@
         ],
         "task_id_input_present": false
       },
-      "prepared_state_hash": "ae0aded85f4912c05ec9d58fad2e3d86f1fecc6acbda936803910cb12e134811",
+      "prepared_state_hash": "6861ba43ebde2573b84e5986e97513b546b03d3988163fe2ab4edff46ac1dd4c",
       "prepared_state_shape": [
         1,
         32
       ],
-      "raw_state_hash": "1c3b999bcd8f83e5200057e535f184e45c93676f43a264cd595c5ae01f3a9d1e",
+      "raw_state_hash": "591b17abd5d6f7a435e4f114c5f927065434a2ef3ceceff5e55e9ccf0800fa2f",
       "raw_state_shape": [
         1,
         4
@@ -937,7 +1027,7 @@
         480,
         3
       ],
-      "initial_image_sha256": "ea921b0801f6f9b42ac94f76b05b817d98ddb8e16f4ab5a53a91567b71b3ad07",
+      "initial_image_sha256": "81c02538e2ebaf3d3e17129258f2f377f4883c0bf09061d2274883b72d48b317",
       "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
       "seed": 1000,
       "state_shape": [
@@ -945,6 +1035,10 @@
       ]
     }
   ],
+  "runtime": {
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3090 Ti"
+  },
   "schema_version": 1,
   "seed": 1000,
   "warnings": [

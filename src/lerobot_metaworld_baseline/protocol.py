@@ -101,4 +101,3 @@ def episode_protocol(condition: Condition | str, seed: int) -> EpisodeProtocol:
     if seed not in SCORING_SEEDS:
         raise ValueError("scoring seed must be 1000 through 1009 inclusive")
     return EpisodeProtocol(condition=normalized_condition, seed=seed)
-

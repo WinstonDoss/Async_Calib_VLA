@@ -27,6 +27,10 @@ def _manifest(
         "schema_version": 1,
         "condition": condition,
         "seed": seed,
+        "runtime": {
+            "cuda_available": True,
+            "cuda_device_name": "Test CUDA Device",
+        },
         "reset_events": [
             {
                 "seed": seed,
@@ -42,8 +46,25 @@ def _manifest(
                     "masked_placeholders": placeholders,
                     "total": 1 + placeholders,
                 },
-                "latency_ms": latency_ms,
-            }
+                "latency_ms": latency_ms + 2.0,
+                "devices": {
+                    "policy_parameter": "cuda:0",
+                    "model_inputs": {"observation.state": "cuda:0"},
+                },
+            },
+            {
+                "contract_valid": True,
+                "visual_inputs": {
+                    "real": 1,
+                    "masked_placeholders": placeholders,
+                    "total": 1 + placeholders,
+                },
+                "latency_ms": latency_ms - 2.0,
+                "devices": {
+                    "policy_parameter": "cuda:0",
+                    "model_inputs": {"observation.state": "cuda:0"},
+                },
+            },
         ],
         "prompt": {"text": "Push the puck to a goal"},
         "warnings": [],
@@ -125,11 +146,15 @@ def test_compare_aggregates_success_return_latency_and_pairs() -> None:
     assert padded_summary["success_rate"] == 0.5
     assert padded_summary["mean_return"] == 4.5
     assert padded_summary["mean_inference_latency_ms"] == 14.5
+    assert padded_summary["mean_cold_inference_latency_ms"] == 16.5
+    assert padded_summary["mean_steady_state_inference_latency_ms"] == 12.5
 
     unpadded_summary = result["conditions"]["no_padding"]
     assert unpadded_summary["success_count"] == 10
     assert unpadded_summary["mean_return"] == 14.5
     assert unpadded_summary["mean_inference_latency_ms"] == 9.5
+    assert unpadded_summary["mean_cold_inference_latency_ms"] == 11.5
+    assert unpadded_summary["mean_steady_state_inference_latency_ms"] == 7.5
     assert len(result["paired_episodes"]) == 10
     assert all(row["initial_hashes_match"] for row in result["paired_episodes"])
     assert result["statistical_significance_claimed"] is False
@@ -169,6 +194,30 @@ def test_failed_condition_metrics_are_unavailable_not_partial_averages() -> None
     assert summary["wilson_95"] is None
     assert summary["mean_return"] is None
     assert summary["mean_inference_latency_ms"] is None
+    assert summary["mean_cold_inference_latency_ms"] is None
+    assert summary["mean_steady_state_inference_latency_ms"] is None
     assert summary["errors"][0]["seed"] == 1004
     assert math.isfinite(result["conditions"]["padded_2"]["mean_return"])
     assert "unavailable" in render_markdown(result).lower()
+
+
+def test_pre_reset_failure_makes_pairing_unavailable_instead_of_crashing() -> None:
+    padded, unpadded = _runs()
+    failed = _manifest(
+        "no_padding",
+        1004,
+        success=False,
+        episode_return=0.0,
+        latency_ms=8.0,
+        failed=True,
+    )
+    failed["initial_observation"] = None
+    failed["prompt"] = None
+    unpadded[4] = failed
+
+    result = compare_conditions(padded, unpadded)
+
+    pair = result["paired_episodes"][4]
+    assert pair["pairing_available"] is False
+    assert pair["initial_hashes_match"] is None
+    assert pair["initial_observation"] is None

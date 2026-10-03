@@ -34,7 +34,11 @@ class FakePolicy:
     def __init__(self, events: list[str]) -> None:
         self.events = events
         self.result = torch.tensor([[[0.25, -0.5]]])
+        self.weight = torch.nn.Parameter(torch.ones(1))
         self.config = SimpleNamespace(robot_state_feature=SimpleNamespace(shape=(6,)))
+
+    def parameters(self):
+        yield self.weight
 
     def prepare_images(self, batch):
         real = batch["observation.images.camera1"]
@@ -64,6 +68,7 @@ def test_hooks_are_transparent_filter_unseeded_resets_and_classify_model_calls()
     events: list[str] = []
     times = iter([20.0, 20.05])
     recorder = AuditRecorder("padded_2", 1000, clock=lambda: next(times))
+    recorder.record_runtime(cuda_available=True, cuda_device_name="Test CUDA Device")
     env = FakeEnv()
     policy = FakePolicy(events)
     batch = {
@@ -117,6 +122,17 @@ def test_hooks_are_transparent_filter_unseeded_resets_and_classify_model_calls()
         "observation.language.attention_mask",
         "observation.language.tokens",
     ]
+    assert call["devices"]["policy_parameter"] == "cpu"
+    assert call["devices"]["model_inputs"] == {
+        "observation.images.camera1": "cpu",
+        "observation.language.attention_mask": "cpu",
+        "observation.language.tokens": "cpu",
+        "observation.state": "cpu",
+    }
+    assert audit["runtime"] == {
+        "cuda_available": True,
+        "cuda_device_name": "Test CUDA Device",
+    }
     assert any("declares 6D state" in warning for warning in audit["warnings"])
 
 
