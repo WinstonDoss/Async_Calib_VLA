@@ -34,7 +34,7 @@ class FakePolicy:
     def __init__(self, events: list[str]) -> None:
         self.events = events
         self.result = torch.tensor([[[0.25, -0.5]]])
-        self.config = SimpleNamespace(state_feature=SimpleNamespace(shape=(6,)))
+        self.config = SimpleNamespace(robot_state_feature=SimpleNamespace(shape=(6,)))
 
     def prepare_images(self, batch):
         real = batch["observation.images.camera1"]
@@ -148,4 +148,3 @@ def test_capture_error_preserves_type_message_and_traceback() -> None:
     assert captured["message"] == "camera count mismatch"
     assert "raise RuntimeError(\"camera count mismatch\")" in captured["traceback"]
     assert captured["traceback"].endswith("RuntimeError: camera count mismatch\n")
-

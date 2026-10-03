@@ -102,7 +102,12 @@ class AuditRecorder:
             self.prompt["task_id_passed_to_model"] = classification[
                 "task_id_input_present"
             ]
-        state_feature = getattr(getattr(policy, "config", None), "state_feature", None)
+        config = getattr(policy, "config", None)
+        state_feature = getattr(
+            config,
+            "robot_state_feature",
+            getattr(config, "state_feature", None),
+        )
         declared_shape = getattr(state_feature, "shape", None)
         if declared_shape and tuple(declared_shape) == (6,):
             warning = (
@@ -250,4 +255,3 @@ def install_runtime_hooks(
         policy_class.prepare_images = original_prepare_images
         policy_class.prepare_state = original_prepare_state
         policy_class._get_action_chunk = original_get_action_chunk
-

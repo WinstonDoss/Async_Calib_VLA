@@ -98,7 +98,7 @@ def _model_diagnostic(
         "language_sensitivity": fixed_noise_language_diagnostic(
             policy, batches, noise
         ),
-        "declared_state_shape": list(policy.config.state_feature.shape),
+        "declared_state_shape": list(policy.config.robot_state_feature.shape),
         "max_state_dim": policy.config.max_state_dim,
     }
 
