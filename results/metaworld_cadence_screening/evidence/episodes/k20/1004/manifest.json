@@ -1,0 +1,76 @@
+{
+  "cadence_contract_valid": true,
+  "camera_contract_valid": true,
+  "controller_wall_seconds": 2.020793013041839,
+  "episode_length": 81,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0022119709756225348,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.9008470429762735,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.0630084683707655,
+      "success": 1.0,
+      "unscaled_reward": 10.0
+    },
+    "reward": 10.0,
+    "step": 81,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "c8b58a23ad2a72b5402604c8bf920d1a138214ab11cdac003df86573d6002218",
+    "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+    "seed": 1004,
+    "state_shape": [
+      4
+    ]
+  },
+  "k": 20,
+  "latency_ms": [
+    628.2352081034333,
+    188.36418283171952,
+    189.79527708142996,
+    189.30327892303467,
+    188.1178249605
+  ],
+  "mean_latency_ms": 276.7631543800235,
+  "model_calls": 5,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and close a drawer"
+  },
+  "query_steps": [
+    0,
+    20,
+    40,
+    60,
+    80
+  ],
+  "return": 11.761089333743202,
+  "seed": 1004,
+  "sources": {
+    "audit.json": "10c612226064e26a1e531bad83d17fc3d8b02ceb18313427ad290e22afff609c",
+    "cadence.json": "9f9776f0b62bc9eeb4d818b673a49a40e441161509e8868ae8af2b3459cf57bf",
+    "steps.json": "42a84db7a22ba1943ac34eac4d90d67c98583705f4615df6e89120bad510654d",
+    "upstream/eval_info.json": "73565ee9680129ce93ff1130a0b8ab0b0127b6cb6cea3a4f0937563b1e93e530"
+  },
+  "success": true,
+  "total_inference_seconds": 1.3838157719001174,
+  "video_path": "artifacts/metaworld/cadence-screening/20261004Tcadence01/episodes/k20/1004/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+  "video_sha256": "91493f293681a977fe6f550f9e821cc97886a21def78dcfba0e8f8d43e56f1ac",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

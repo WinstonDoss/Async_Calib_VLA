@@ -1,0 +1,74 @@
+{
+  "cadence_contract_valid": true,
+  "camera_contract_valid": true,
+  "controller_wall_seconds": 1.80564422509633,
+  "episode_length": 76,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0778258815407753,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.8822975655851206,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.06432135271322537,
+      "success": 1.0,
+      "unscaled_reward": 10.0
+    },
+    "reward": 10.0,
+    "step": 76,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "d614c1f108fe76a4873ab372c7128d38f8e84389bc48f63ea0e6ee7e5c8fc226",
+    "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+    "seed": 1001,
+    "state_shape": [
+      4
+    ]
+  },
+  "k": 20,
+  "latency_ms": [
+    629.281893838197,
+    187.16081883758307,
+    185.87028398178518,
+    188.30026406794786
+  ],
+  "mean_latency_ms": 297.6533151813783,
+  "model_calls": 4,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and close a drawer"
+  },
+  "query_steps": [
+    0,
+    20,
+    40,
+    60
+  ],
+  "return": 24.246847941211477,
+  "seed": 1001,
+  "sources": {
+    "audit.json": "80c1b87bf59afdb07f9a545d018feb67be552c675931934ad7f4640e563b9246",
+    "cadence.json": "27cad193c1234a58cdaf24e5f5f466dfb860d7f03caba5d08e16f613c79bd0f9",
+    "steps.json": "2578551a8d2f5991b38d56be59fc8228df9e64e07771beb0b8635802aa5f49b6",
+    "upstream/eval_info.json": "0e1ee59ceecc758f72f5f02445bc4b00e6aa5fb6ae0813c23b4a12f8a853d942"
+  },
+  "success": true,
+  "total_inference_seconds": 1.190613260725513,
+  "video_path": "artifacts/metaworld/cadence-screening/20261004Tcadence01/episodes/k20/1001/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+  "video_sha256": "199bbc2b6932a256206ec45a9e734cc1da574db1c11d0102900955b34ec82fa5",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

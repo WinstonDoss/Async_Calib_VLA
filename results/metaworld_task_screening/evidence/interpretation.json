@@ -1,0 +1,25 @@
+{
+  "run_id": "20261003Ttask-screen01",
+  "recommendation": [
+    "Use drawer-close-v3 as the primary synchronized baseline: 10/10 successes, with lengths tightly clustered at 77–84 steps. Its visible drawer displacement and sliding contact make it a plausible candidate for studying camera–proprioception timing. This timing sensitivity is a task-structure hypothesis, not a measured delay result.",
+    "Use button-press-topdown-v3 as a complementary task: 10/10 successes in 61–76 steps, with a visually simple approach-and-press sequence. It provides a compact contact event distinct from the drawer’s sliding motion. Neither task was selected by reward: drawer-close has the lowest mean return in this screen but perfect observed success.",
+    "Both recommendations meet the requested ≥90% observed-success criterion. However, 10/10 has a Wilson 95% interval of approximately 72.2–100%; it does not establish a population success probability of ≥90%. This was exploratory selection over six tasks. Confirm on fresh held-out seeds before interpreting later delay effects.",
+    "Preserve the checkpoint’s existing 50-step action-chunk cadence in later comparisons. Every recommended-task rollout used exactly two model calls (at steps 0 and 50), so there are few opportunities to expose the controller to stale observations. This limits sensitivity and should be stated when designing the separate delay experiment. No delay injection, retraining, fine-tuning, or cadence change was performed here.",
+    "All 60 first-attempt episodes passed validation, with zero execution errors. All 251 model calls had exactly one real image and no placeholder images. Checkpoint/input hashes matched before and after, and the existing push-v3 results tree was byte-for-byte unchanged. Per-seed lengths, raw success flags, runtime warnings, and all 60 rollout videos are included."
+  ],
+  "task_notes": {
+    "reach-v3": "Target misses despite substantial reward",
+    "drawer-open-v3": "Three failures leave drawer shut",
+    "drawer-close-v3": "Primary recommendation; 77–84 steps",
+    "button-press-topdown-v3": "Complementary recommendation; 61–76 steps",
+    "door-open-v3": "Two partial-opening failures",
+    "window-open-v3": "Two missed-contact failures"
+  },
+  "failure_analysis": [
+    "reach-v3: nine failures reach the 500-step horizon. Their final recorded hand-to-target distances range from about 0.102 to 0.393 m, versus about 0.049 m for the successful seed. Sampled video frames show an offset/stalled reach in seed 1000. The high accumulated reward is not reliable task completion.",
+    "drawer-open-v3: seeds 1003, 1005, and 1008 time out at 500 steps, each with final obj_to_target ≈0.190 m. Sampled frames of seed 1003 show the gripper moving away while the drawer remains shut. This suggests unsuccessful handle engagement; it is not an execution or camera-contract error.",
+    "door-open-v3: seeds 1000 and 1007 time out at 500 steps. Sampled frames show partial opening followed by the gripper remaining away from the handle; the environment never flags success. Do not interpret this task’s obj_to_target=0 field as success: the installed door environment hard-codes that diagnostic field to zero.",
+    "window-open-v3: seeds 1004 and 1009 time out at 500 steps, both with final obj_to_target=0.240 m. Sampled frames of seed 1004 show the arm moving right without opening the window, consistent with a missed handle/contact. These task-level observations are diagnostic hypotheses, not a proven causal attribution to the checkpoint or single-camera configuration.",
+    "The old push-v3 8/10 row is copied for context, not rerun. Its mean episode length is inferred from its saved video frame counts. Unlike that earlier paired camera experiment’s canonical-reset checks, this single-condition task screen records initial hashes and counts every first attempt, without reset-hash retry or outcome filtering. Cross-task comparison is descriptive, not a paired causal test."
+  ]
+}

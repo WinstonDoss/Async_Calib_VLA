@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import time
 import traceback
-from collections.abc import Callable, Mapping
+from collections.abc import Callable, Mapping, Sequence
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Any, TypeVar
@@ -76,10 +76,21 @@ class AuditRecorder:
         seed: int,
         *,
         clock: Callable[[], float] = time.perf_counter,
+        allowed_seeds: Sequence[int] | None = None,
     ) -> None:
-        protocol = episode_protocol(condition, seed)
-        self.condition = protocol.condition
-        self.seed = protocol.seed
+        self.allowed_seeds = tuple(allowed_seeds) if allowed_seeds is not None else None
+        if self.allowed_seeds is None:
+            protocol = episode_protocol(condition, seed)
+            self.condition = protocol.condition
+            self.seed = protocol.seed
+        else:
+            if (not self.allowed_seeds or len(set(self.allowed_seeds)) != len(self.allowed_seeds)
+                or any(type(value) is not int or value < 0 for value in self.allowed_seeds)):
+                raise ValueError("allowed_seeds must be a nonempty list of unique nonnegative integers")
+            if type(seed) is not int or seed not in self.allowed_seeds:
+                raise ValueError("seed is not in the explicitly declared allowed_seeds")
+            self.condition = Condition(condition)
+            self.seed = seed
         self.clock = clock
         self.reset_events: list[dict[str, Any]] = []
         self.model_calls: list[dict[str, Any]] = []
@@ -227,7 +238,7 @@ class AuditRecorder:
             "warnings": list(self.warnings),
             "errors": list(self.errors),
             "audit_errors": list(self.audit_errors),
-        }
+        } | ({"allowed_seeds": list(self.allowed_seeds)} if self.allowed_seeds is not None else {})
 
     def write(self, path: Path) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)

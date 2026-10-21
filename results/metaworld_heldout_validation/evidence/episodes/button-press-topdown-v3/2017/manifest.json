@@ -1,0 +1,70 @@
+{
+  "cadence_contract_valid": true,
+  "camera_contract_valid": true,
+  "controller_wall_seconds": 1.5131259569898248,
+  "episode_length": 61,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.8975030960925775,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.7809862388755419,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.02150457058449301,
+      "success": 1.0,
+      "unscaled_reward": 3.2548624230733325
+    },
+    "reward": 3.2548624230733325,
+    "step": 61,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "d2db4257fff6a999e229a20a5310dfb95a87dd85715a5d61a17ce3e55c6b5290",
+    "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+    "seed": 2017,
+    "state_shape": [
+      4
+    ]
+  },
+  "k": 50,
+  "latency_ms": [
+    702.0036510657519,
+    208.5713711567223
+  ],
+  "model_calls": 2,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Press a button from the top"
+  },
+  "query_steps": [
+    0,
+    50
+  ],
+  "return": 118.98390749669484,
+  "seed": 2017,
+  "sources": {
+    "audit.json": "13744758313460732160189901bca52f8d50b1ab7feef46e84f30543857b671c",
+    "cadence.json": "10d7dfedf8265aaa3242105defa8c7641d9fb5398be87368c4fa5f15c48c7e62",
+    "steps.json": "71ae632107b8778769ce1f9f60f96a802c6e34461ab000e8bb9dbfa7165cf149",
+    "upstream/eval_info.json": "919d11652eaa5aaf15435bab2045fe61e67589e4adb2666018f8d2c5014e6b48"
+  },
+  "success": true,
+  "task": "button-press-topdown-v3",
+  "total_inference_seconds": 0.9105750222224742,
+  "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2017/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+  "video_sha256": "7ef9eefb5b4ec7026687ed3140b36fa7e4f9cf89f595669a5cc4a234b184346d",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

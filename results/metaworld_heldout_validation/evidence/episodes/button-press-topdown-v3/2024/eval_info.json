@@ -1,0 +1,64 @@
+{
+  "per_task": [
+    {
+      "task_group": "metaworld-button-press-topdown-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          146.66728618401373
+        ],
+        "max_rewards": [
+          3.4548883463508555
+        ],
+        "successes": [
+          true
+        ],
+        "video_paths": [
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2024/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 1,
+      "n_success": 1,
+      "pc_success": 100.0,
+      "pc_success_ci95": [
+        20.654931437723747,
+        100.0
+      ]
+    }
+  ],
+  "per_group": {
+    "metaworld-button-press-topdown-v3": {
+      "avg_sum_reward": 146.66728618401373,
+      "avg_max_reward": 3.4548883463508555,
+      "pc_success": 100.0,
+      "n_episodes": 1,
+      "n_success": 1,
+      "pc_success_ci95": [
+        20.654931437723747,
+        100.0
+      ],
+      "video_paths": [
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2024/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 146.66728618401373,
+    "avg_max_reward": 3.4548883463508555,
+    "pc_success": 100.0,
+    "n_episodes": 1,
+    "n_success": 1,
+    "pc_success_ci95": [
+      20.654931437723747,
+      100.0
+    ],
+    "eval_s": 2.414182662963867,
+    "eval_ep_s": 2.4141836166381836,
+    "video_paths": [
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2024/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

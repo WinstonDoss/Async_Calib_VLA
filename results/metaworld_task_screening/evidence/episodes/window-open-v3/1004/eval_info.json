@@ -1,0 +1,64 @@
+{
+  "per_task": [
+    {
+      "task_group": "metaworld-window-open-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          129.14164972204173
+        ],
+        "max_rewards": [
+          0.5938639926354722
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1004/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    }
+  ],
+  "per_group": {
+    "metaworld-window-open-v3": {
+      "avg_sum_reward": 129.14164972204173,
+      "avg_max_reward": 0.5938639926354722,
+      "pc_success": 0.0,
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ],
+      "video_paths": [
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1004/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 129.14164972204173,
+    "avg_max_reward": 0.5938639926354722,
+    "pc_success": 0.0,
+    "n_episodes": 1,
+    "n_success": 0,
+    "pc_success_ci95": [
+      0.0,
+      79.34506856227625
+    ],
+    "eval_s": 8.763023853302002,
+    "eval_ep_s": 8.76302456855774,
+    "video_paths": [
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1004/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

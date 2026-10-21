@@ -1,0 +1,14 @@
+{
+  "test_command": "PYTHONPATH=src /home/dtc/miniconda3/envs/idl-vla-metaworld/bin/python -m pytest -q -m 'not live'",
+  "test_result": {"passed": 101, "deselected_live": 2, "subtests_passed": 7, "failures": 0},
+  "headless_chrome_render": "passed; screenshot saved in browser-preview.png",
+  "video_inspection": "All six first/mid/last contact sheets inspected; representative five-frame samples on seeds 2000 and 2015 inspected earlier. All 4517 encoded frames decoded programmatically. Not a continuous visual review of every video.",
+  "independent_review": "heldout_final_review: no Critical, Important, or Minor findings in held-out-specific scope",
+  "review_scope_rulings": [
+    "Parent verified full-frame decoding and full test suite; these were assigned to the parent rather than the reviewer.",
+    "Unrelated older task-screening implementation is outside this held-out change; its results were hash-verified unchanged.",
+    "Hypothetical malformed upstream outputs or optimized Python execution are not claimed supported by this completed non-optimized run. All actual episode evidence was independently inspected."
+  ],
+  "temporal_delay_injected": false,
+  "prior_results_modified": false
+}

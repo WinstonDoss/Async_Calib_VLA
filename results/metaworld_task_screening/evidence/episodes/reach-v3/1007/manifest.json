@@ -1,0 +1,57 @@
+{
+  "camera_contract_valid": true,
+  "episode_length": 500,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.22587206436320897,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.2412392409880721,
+      "is_success": 0.0,
+      "near_object": 0.22587206436320897,
+      "obj_to_target": 0.22587206436320897,
+      "success": 0.0,
+      "unscaled_reward": 2.412392409880721
+    },
+    "reward": 2.412392409880721,
+    "step": 500,
+    "terminated": false,
+    "truncated": true
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "7a334ca3cfbeb45e74ff2a712321a7c16d100a4a8ecef9eff7b6a1bb9b19ea2e",
+    "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+    "seed": 1007,
+    "state_shape": [
+      4
+    ]
+  },
+  "model_calls": 10,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Reach a goal position"
+  },
+  "return": 2370.8308281735162,
+  "seed": 1007,
+  "sources": {
+    "audit.json": "7d2c40bc6ca9a53a2673c5508e49a45a6eace35f664bd99f50c7223d9c766774",
+    "steps.json": "74030a719146a91742c77a438de27edec2095c9a05d406e75030051d916744ba",
+    "upstream/eval_info.json": "d965f02ad49cbacdb834c568eb44247e6025f406979dc4d5da20ce09f8b14af2"
+  },
+  "success": false,
+  "task": "reach-v3",
+  "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1007/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+  "video_sha256": "6f58a08b2c21d0d0f31b1fc614540d8fee67243d3fdb8531983663d2ffdf8066",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

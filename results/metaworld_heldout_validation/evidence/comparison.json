@@ -1,0 +1,4742 @@
+{
+  "complementary_confirmed": true,
+  "min_successes": 28,
+  "outcome_retries": false,
+  "primary_configuration": {
+    "k": 10,
+    "task": "drawer-close-v3"
+  },
+  "primary_locked": true,
+  "run_id": "20261004Theldout01",
+  "selection_data_pooled": false,
+  "tasks": [
+    {
+      "episode_count": 30,
+      "episode_lengths": [
+        84,
+        79,
+        83,
+        78,
+        82,
+        80,
+        87,
+        82,
+        87,
+        82,
+        87,
+        85,
+        86,
+        81,
+        88,
+        81,
+        84,
+        80,
+        80,
+        81,
+        83,
+        85,
+        84,
+        84,
+        80,
+        83,
+        85,
+        85,
+        76,
+        84
+      ],
+      "episodes": [
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.1730830809101462,
+          "episode_length": 84,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 2.051417195836347e-11,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8909135737694669,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06372038910043422,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 84,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "dade7e470f798f48f21ab1f06438ce508c4a029d7b35bbede587137b98d50d35",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2000,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            806.3836358487606,
+            203.23744998313487,
+            199.89738310687244,
+            203.0059201642871,
+            198.19716992788017,
+            203.99821689352393,
+            206.09669806435704,
+            204.9372319597751,
+            201.28727704286575
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 10.861495034069256,
+          "seed": 2000,
+          "sources": {
+            "audit.json": "1464c0fb048bfb33ff617611ed90ed2297e6ddec2cea2b491c10a05b78bfcc92",
+            "cadence.json": "cc4336ef36e4ef7ad1bc0707d62ef1655ac4688312c6fb02a79f210b78814f0e",
+            "steps.json": "24676a67dd8bb4bcaa51358926e9566b96f5bf7dec561d125af4f829a072756c",
+            "upstream/eval_info.json": "95f4ddebb4cdeabd3c1ec82832a0b7cc8436d2b61b408636b5897bf6f3189ade"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.427040982991457,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2000/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "700d8e7065c33bad090db1c01f08a82d0535b5ade94021181f53f9b0f9d944d4",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.769572543911636,
+          "episode_length": 79,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.4307084381580353,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.919049593642081,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.061636942853083666,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 79,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "8c48587b5d9cb648b2c7628a8f5ab5f83241cd9a12a2b165d215f8d6a2b7840f",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2001,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            650.2968880813569,
+            205.6971238926053,
+            201.29461190663278,
+            205.50684398040175,
+            204.33633006177843,
+            211.49945096112788,
+            203.98160093463957,
+            201.57137094065547
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 67.2035985366448,
+          "seed": 2001,
+          "sources": {
+            "audit.json": "84e0d76a0102b281d8c6273b7103974d22db21833e0f753f56df6566aa53c9ea",
+            "cadence.json": "1ebb37e3a56e9cc18a60aab26313ef5fb277c360c96ee3f6669b9c02de207f5c",
+            "steps.json": "0a2235f1afc6eb189b82633923f2f53de4967e51ea1a1d699f8bd37943d4ed28",
+            "upstream/eval_info.json": "5841dcef209f679b0a567ac151ff76c0034b12a048f42c2db284df6140c98d10"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.084184220759198,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2001/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "c76d2be5f3a41ed62fbc2818001cc3d7f5cb4d9d70b878c3c2e1bc43e3910cb9",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9780937989708036,
+          "episode_length": 83,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.3478887379169464,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.910232129176643,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.062313548926389614,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 83,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "5f2abeff477c16396025feea83de890afb93a99a058c098a6bed4f24e74c30aa",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2002,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            651.3710471335799,
+            199.6958740055561,
+            193.12337087467313,
+            203.07991001755,
+            203.876435989514,
+            204.46958392858505,
+            194.91177215240896,
+            199.1337959188968,
+            198.47660814411938
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 43.43010010321184,
+          "seed": 2002,
+          "sources": {
+            "audit.json": "736255657f059e6168589a8dffcad7502143af79f0e1fb0dd5b823d4f8917bd1",
+            "cadence.json": "97004f995a3f0cc31d95bb34a964c1573e46fdd8a8b33b1a8d7ce21b5d707a58",
+            "steps.json": "df2e90c997e4dab23ac76b08effdb69dc509144e4fc114b60aa562395f50180a",
+            "upstream/eval_info.json": "77c5416f0d371843a6204c06efceab1c38a013cbbd535bf4bb71ceb2ea2e09f0"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.2481383981648833,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2002/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "1f9c556da76613b6043be41913a63dc0d9c25493ef7b0c39ea8bd831835183c9",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.8402341559994966,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.40131843090057373,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9225264169169829,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06136282384964303,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "16e80986122c1ac2f91e2faa9cb0f9379b031e556154b64f1025a475f1a6e460",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2003,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            654.5378060545772,
+            210.73555201292038,
+            204.33569909073412,
+            216.2063899450004,
+            205.42861404828727,
+            223.36598997935653,
+            207.1523570921272,
+            207.2793268598616
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 61.29621386331911,
+          "seed": 2003,
+          "sources": {
+            "audit.json": "d4b62fdebfa6ab64b32f4630593d62e66dd09521bf5bb1abbd80f41f7e057444",
+            "cadence.json": "fcd04c320b2df48742e5e02b039eb4450d7629ac28a79cf8ce2acb81fb58e29f",
+            "steps.json": "d3f78b371f181c9dd481cb2aed2b2e6b624d07ee787306ce21d1fddaaea0dd6d",
+            "upstream/eval_info.json": "c0b08d08d23a6c3a8940857b6c3a861fef5c87affbcccc6aeb6c58872ee877a4"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.1290417350828648,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2003/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "f7176fd0a3aca1c1ea156fe53ef9e0e0eac56dc9914a96fb2409069b27382327",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9711512769572437,
+          "episode_length": 82,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.0007806760258972645,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9082110681213379,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.062465239339795794,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 82,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "fbefbc1a04536f0d38fef003d5e61328b995276881485c49d2139c17ec576177",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2004,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            640.4671079944819,
+            190.49845193512738,
+            209.03166406787932,
+            192.26553407497704,
+            215.83350584842265,
+            210.72597685270011,
+            204.63857194408774,
+            203.4311678726226,
+            188.5587489232421
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 11.776404532942065,
+          "seed": 2004,
+          "sources": {
+            "audit.json": "e85b6d67fe0ef861282b8a490364ea3adf3dfeac254819acb8f470ff2febc25e",
+            "cadence.json": "25956da539d7f24767da77b0217bda57c0555b7f9be653633fb5fff7cce0a51c",
+            "steps.json": "ffad6c1452eb9617449a051a82954868206a45a88aedc651542ced052543a159",
+            "upstream/eval_info.json": "33708d4daf2205e39700970d5345962b709319224514e4c161abb5e3524b1463"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.255450729513541,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2004/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5fe9c79d7e0cc2aafbd032a3a5267fb9e51b36d519807c235c2bafa336a5aeae",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.7798341889865696,
+          "episode_length": 80,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.24716712534427643,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8726419094626731,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06497938885632795,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 80,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "78fc7e1ebe9872298f5410fe4f6756b8ee30fec235389a423b0d8feb04f3015b",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2005,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            659.4283250160515,
+            197.86073709838092,
+            194.32514114305377,
+            206.22962107881904,
+            202.61464710347354,
+            194.345410913229,
+            193.70676390826702,
+            210.29741503298283
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 37.09590728500103,
+          "seed": 2005,
+          "sources": {
+            "audit.json": "c2b5d9fedd8b01d5900ffb2c8a7e796909343b5e15bbefcc37498b6cad9e28c3",
+            "cadence.json": "f97adb0755e23a158b1433c31e4588268fec89535d191bec3624d54ff4e1fc8a",
+            "steps.json": "f282032a41ef2246cb16b960ac18754f3a6690a9cb5e39249abcc0c7cc43c33d",
+            "upstream/eval_info.json": "ca0ff3dddf5fdbd269cd5f6a6166d6131225fc0dad0ddc59b99921c0665af1d3"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.0588080612942576,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2005/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "9d640b02d1685271ea1edf3765d36ebb48359b3d2c7dcc5054733c627cfcf394",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9923880519345403,
+          "episode_length": 87,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.023698098957538605,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9114465938472277,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.062221819933781716,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 87,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "4e0d521ce88b07ad9aecc05a4676f6b752251563ce775098e352d623c0d5fc4a",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2006,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            632.3338260408491,
+            201.6547960229218,
+            196.30640908144414,
+            206.59499592147768,
+            201.89081504940987,
+            194.61315614171326,
+            192.58593418635428,
+            191.720507806167,
+            204.94327181950212
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 12.71050327618537,
+          "seed": 2006,
+          "sources": {
+            "audit.json": "a27114cc30210786886d299b5fa280dd788009453ec862b3fe11032c66fee6c2",
+            "cadence.json": "0f38a08cd64965b5443a42755038969e425527c371d1bb65c53622f04d5b87d2",
+            "steps.json": "f1db79af2df021cc1711775a234d1b02f4384382171964ecedcf22c66dba62d4",
+            "upstream/eval_info.json": "ec5719bf11ec4d2b47c9db18a3e7e6f2bf14389f2c1c7ddf6ce30a975e46938f"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.2226437120698392,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2006/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7504eea9e7c3c2442110731a33dcd60cd53815851418af84c5aacc96b866d7f5",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.2915109139867127,
+          "episode_length": 82,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.0002177245623897761,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8810495531071068,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06440727115764577,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 82,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "339ab3b2cbb83a2e56f38ce37890c3bfe69f9254259d42cb496419c431eee39b",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2007,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            750.2879467792809,
+            217.77841495350003,
+            227.1349250804633,
+            199.51714086346328,
+            203.87392304837704,
+            221.94826696068048,
+            214.11770000122488,
+            221.86139691621065,
+            215.44249402359128
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 11.583209282580391,
+          "seed": 2007,
+          "sources": {
+            "audit.json": "67c5427bc29fbfc9c996f242fa8828885a88f5b21e3b5afa0a62b9d4abbb998e",
+            "cadence.json": "3e1b77971c8d52397fd5e6df1c0d1ea96f8bd8918e89f5f95452a774461300bd",
+            "steps.json": "048c6186f68843527d389575b38df9138b68f8e0b9c6a062ad94d0917e5af5d6",
+            "upstream/eval_info.json": "6f79c87cd5f9d17f13c5c44b187d5f3c3fc6b91a6b419f1a47635d554089e5ba"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.471962208626792,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2007/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "fd92245aadf66c04f04a36d290a92b72c5183743abd96ec1880005267ebf6696",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.945828069932759,
+          "episode_length": 87,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.23372478783130646,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9040125831399669,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06277670222232527,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 87,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "a218b04c7645b158c895534827ceb9edb362f6ee04a0b8da33154b76e693ae7b",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2008,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            653.7964101880789,
+            196.8160590622574,
+            195.26446610689163,
+            192.3895280342549,
+            194.12477989681065,
+            191.86260015703738,
+            192.83068482764065,
+            193.62125196494162,
+            195.06229599937797
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 44.931549187959305,
+          "seed": 2008,
+          "sources": {
+            "audit.json": "a740ce22dec66ec2ad9d9baf8ad7d8ba26e03c75770498723b7e5ea6cfb1dcf6",
+            "cadence.json": "835357d27bfc1609ca3a5172f5e6ac768fc9d9e2a612772d9ed24a01f29c6ead",
+            "steps.json": "a76faa8f5fb4aca848db3b2c6dea00e9737c4292ba19804927dff053bd1774c4",
+            "upstream/eval_info.json": "2412547ca2d4ab5a12300256c42bd9555ad38d832193cd23c2ce6cb208a1ff19"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.205768076237291,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2008/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "454364141994e1dfcf97e5bc9cff6d4c0574d18ecb6731ba16cbd920eab09b53",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9279341748915613,
+          "episode_length": 82,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.00020548039174173027,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8774535849889189,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06465335555915055,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 82,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "14005aed7f2bdbec971ea3afd2e70f73c3a312a5886fd19f38dade2cb2016058",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2009,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            651.7803869210184,
+            191.18031905964017,
+            194.2940060980618,
+            199.06287593767047,
+            196.07099890708923,
+            189.27890714257956,
+            204.01098486036062,
+            187.15251586399972,
+            194.353616097942
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 11.269493613634202,
+          "seed": 2009,
+          "sources": {
+            "audit.json": "811adbaf25ad6a5416bad5b64f7888ac90b21d2d3fea538d1700b5ef1cd3b6f5",
+            "cadence.json": "362ec987b33769263768c261761e12383c464a8d1f7d02c4e325cfd9b10138e6",
+            "steps.json": "6e6e1739722cc48b4d7df4b7f28bbd9938b073a753ca7ca653f773670d6bfca2",
+            "upstream/eval_info.json": "a467b62d113c47acc2aeb9efcd42c09569847bb051f575455b27489c7d3903c8"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.207184610888362,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2009/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7c3ab98c8020d11e78317e22a695ff7941987bc832b1af7c19707b4a32e93919",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9670962791424245,
+          "episode_length": 87,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.1172172948718071,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8890730425347969,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06384996539042942,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 87,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "0b380f277b557b4ed7e09f5e7914ee3c277c2620d391a8a3b6b5569fb5d9443e",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2010,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            627.5647790171206,
+            206.00590389221907,
+            197.09162111394107,
+            199.1879208944738,
+            194.01094294153154,
+            190.74440677650273,
+            196.5094229672104,
+            199.9910189770162,
+            199.3977609090507
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 17.00120850770167,
+          "seed": 2010,
+          "sources": {
+            "audit.json": "b8783cf4d6665787e374a493a55a74ae65762d417050a0fc8ea611bdd9f4b0a5",
+            "cadence.json": "eadceab54f434abfbab3627dad181e5258a06179b852c16d327bec3486b820a1",
+            "steps.json": "b6e4477658f84e676d31e2ba2b1f6d63734b7883cd25b46937c297f5f01077f2",
+            "upstream/eval_info.json": "b89f962f33ffb4bf93db71ff83bc9de605e34bb48fbc0dda3015be7869552e34"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.210503777489066,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2010/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "71d316b0863f741a79c9e33ea2732366c6de247402fb665f390a9d7c254da5c4",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9686967660672963,
+          "episode_length": 85,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.1111283004283905,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8867369769803363,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06401346469259482,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 85,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "1e4fdc4d92d1674e5512376e1af377b9fea92f1b780829ed6c853cbef181be87",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2011,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            658.2645480521023,
+            195.46361500397325,
+            201.10945007763803,
+            196.09101209789515,
+            194.66687785461545,
+            198.07787402532995,
+            209.18454695492983,
+            198.06175399571657,
+            196.75652915611863
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 19.69853692446747,
+          "seed": 2011,
+          "sources": {
+            "audit.json": "87193985578d8b431134085a8bca471fb95938609b0633b821186d6b6d49dc92",
+            "cadence.json": "b675e78cb2dc55b40d76044a76f3f08520159e398fd6a47693a1a259bf87d2d1",
+            "steps.json": "3fe8a634f3efb0a2f4358379674365901c9a802154d7757317d55db244d52096",
+            "upstream/eval_info.json": "5dd6bb145d7dea7c32f67d633d82ffdf129b7cbe8b0f143afd88f8b600f95a54"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.247676207218319,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2011/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "8baee6f71623b3d5c81654052cd06ba9f1ae65c073414fe347c8f9f0f2866df9",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9661925830878317,
+          "episode_length": 86,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.0652889832854271,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8799353988180219,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06448374784527375,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 86,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "bf3446d570131ca32b48b0b599aa302bdd32e53b3cc31590c521b22c82b5c8e8",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2012,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            619.6942529641092,
+            202.3669620975852,
+            198.14728992059827,
+            200.0726021360606,
+            196.450358023867,
+            194.70441481098533,
+            192.9451918695122,
+            207.26929092779756,
+            197.63749302364886
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 16.331590586976805,
+          "seed": 2012,
+          "sources": {
+            "audit.json": "fe21369f34030eff7569d976b05c66b1a65ad97a047c972e07499a4926dd7a2b",
+            "cadence.json": "695f5de6f00d9e8d6f2c4c611d5fde5049b9006996449b4b08f9d00341b0f59e",
+            "steps.json": "7ff31beafbf276a4ed1afb4412e0e4f3f649791b4298a46471bd4b0451184e5b",
+            "upstream/eval_info.json": "2b8864792d13c2ed0a31ef9cd49257d933068b642e13de5eb3e54a1f569a0f7d"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.209287855774164,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2012/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "3e164b6ecdae098c82cbf9d76fae94cb9df42d9c5a57f4a77052db4c63383648",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.8636064718011767,
+          "episode_length": 81,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.2530681788921356,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9197448722290331,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06158248019610156,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 81,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "15c5b673a713d5c42ce777bf19d7824da5f50330cbec2f009f4c01ecd9b10e7f",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2013,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            618.4473398607224,
+            194.88378101959825,
+            200.1919080503285,
+            193.7325361650437,
+            199.5237721130252,
+            194.26106405444443,
+            191.49982603266835,
+            189.9950730148703,
+            191.1265980452299
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 49.664719258637916,
+          "seed": 2013,
+          "sources": {
+            "audit.json": "8b665bc62303708edf91f9831436212997b59eb125cde27dc97bc0e57bdb017e",
+            "cadence.json": "f2574dbddfd192ed313d36f6d8d768f0057767dd9e668c58299337b9ee46573a",
+            "steps.json": "5bc29ad999f0b558306b1cdddf61604c03f4efc078b828954b4ff960cc123215",
+            "upstream/eval_info.json": "8c9d937070d7eda22dc592b477645e46ca6356a7b01dd48bf7765ff1a692201a"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.173661898355931,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2013/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "b08d75a6d8d834695f9693f6c5dade80a56cb88736ca85158fdf7933bccf0a64",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.963856232119724,
+          "episode_length": 88,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 4.169044276469691e-11,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9091391071873509,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.062395732307260275,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 88,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "cca0c229e7baf3d4dc7e484fef452109de0e6ff4dde87708922581bdb240aa82",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2014,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            655.50646209158,
+            191.48302404209971,
+            194.49385115876794,
+            199.47085995227098,
+            189.43730206228793,
+            195.55323594249785,
+            193.36029584519565,
+            194.27533191628754,
+            193.8059839885682
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 10.912197507167054,
+          "seed": 2014,
+          "sources": {
+            "audit.json": "8d937413e2bfb06309dc60689180ab22ef6d05d19c7f630c9effe161564f0c3a",
+            "cadence.json": "c4d143080ce35d68addbc549c8ca45b51fe58ac7516af9f05395660cb9625d73",
+            "steps.json": "30d140fb6e6bd9003f17bdbac21ac5f3b42ab3c417205a81a9653d879702136d",
+            "upstream/eval_info.json": "d03124455d6fe9528101de79ad004cf64072e3f9d5b97dcc963cc821daa462ca"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.207386346999556,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2014/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "761e673a3ea6e25de37bfa1b37a92d461d75bbafe38f41d6a164a32e34244fc5",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.891825695987791,
+          "episode_length": 81,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.40420037508010864,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9067221526847985,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06257624539213251,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 81,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "f8b58624b9f93630ba4bc9e1c1a472dcb734d7517f681943f94d5c62528b0717",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2015,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            658.6076698731631,
+            198.17269197665155,
+            193.94881115294993,
+            192.55714700557292,
+            192.9021649993956,
+            192.86674517206848,
+            192.26829800754786,
+            191.18393305689096,
+            191.91766995936632
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 62.76353713254469,
+          "seed": 2015,
+          "sources": {
+            "audit.json": "135c2696fd60ea493afb8b32f0db8fdd68c02bb28b85d5d5c16ed4699a401c9d",
+            "cadence.json": "78b9b759c9f5228cece686df98a2afda329fb383017fc62b5709baa67a6f1f1b",
+            "steps.json": "09a29fd93173be8285898c8426e12c6c54167d9d6a0f30ad3fdb3aa3608ec63f",
+            "upstream/eval_info.json": "b317346b3c461d82248875bed1d4ed6f893fb2c400695f5e689843a94611fff8"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.2044251312036067,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2015/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "6427625f09ca19b8bfb7e1b2e42e0f78b12822d8c38eb06437a88221756aae2e",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.31764631299302,
+          "episode_length": 84,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.0005061877891421318,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9234304725503901,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06129080069118328,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 84,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "ffcaa7e8a234d26dc9dba6a1dfa07ce7f7083dbf67fc8069c24349b24a25e1c4",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2016,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            679.9345300532877,
+            227.129785111174,
+            229.22475496307015,
+            227.66893217340112,
+            244.40569896250963,
+            235.56086793541908,
+            218.53643213398755,
+            210.24851687252522,
+            213.5404630098492
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 11.446828437862372,
+          "seed": 2016,
+          "sources": {
+            "audit.json": "a956fb69ec0f128544afb937e0282afcda1e7ebd2a043658b22fc7eefeab4ea1",
+            "cadence.json": "bb6de96de953ae7d44a3444d3159c46de838c375bad0a302b58cffffa80c7032",
+            "steps.json": "536630c5574d6487e724a09512eb1d1f8856043f40adcb617d8a228e7e7c077d",
+            "upstream/eval_info.json": "941154eeda1d721c169b2753a481caa7711112e5dc3e785cfb50f6c17d91d176"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.4862499812152237,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2016/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "db871ac9fc466cd045dc021c5cff92eddec6bd6ce5d4f3c9f07879b7db45c8dd",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.8804074469953775,
+          "episode_length": 80,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 3.696230487548746e-05,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8954342169705449,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06339913653996845,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 80,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "4047fde08b4efb816805e986d83e5ec57b8cdfe82011de449b91f31d6e88e90b",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2017,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            689.8678878787905,
+            216.23787889257073,
+            210.4265750385821,
+            212.15625596232712,
+            206.74900989979506,
+            210.05178499035537,
+            213.42310099862516,
+            214.78755492717028
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 11.168025489488505,
+          "seed": 2017,
+          "sources": {
+            "audit.json": "f6627a63512948e74842ece2168ea1f938280efda2449aa228c636737e6e2b1f",
+            "cadence.json": "1e138d733dc0f1cbc29550e371e224f4ba4e6f2f91e38ff0fbc30cbbf2765a75",
+            "steps.json": "93d82dbac27cc4489da9eef097873971ee09fd18a50648b641e794b5b8c55b37",
+            "upstream/eval_info.json": "21eee95434b107bd98337b1b91c67009c690c9753d2e742bfcd0d62c92722ea2"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.1737000485882163,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2017/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7efe3dbb7c8cf88d9291cfc28f8e6ad94d5ee693ab69e91a061d2c12e2fad611",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.0972068870905787,
+          "episode_length": 80,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.5383851528167725,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9003852478110154,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06304206927617785,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 80,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "2a78413f81949efef22944edea5544ee2acdba6626d51a8cd13223a386f748a3",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2018,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            716.5065431036055,
+            221.72398190014064,
+            196.77284196950495,
+            204.51957802288234,
+            230.70013290271163,
+            224.0197928622365,
+            214.11592606455088,
+            262.14756607078016
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 75.58782051886706,
+          "seed": 2018,
+          "sources": {
+            "audit.json": "c88a8e111042ff85aec9b10afbc29ef7b4b8d678f565d02b4dde62571028168c",
+            "cadence.json": "09188519a25d7a39c8dd496fc0e9b1b36815513c6e7ed61e60e9b3b5791b67da",
+            "steps.json": "1f8080a4cf8c246fd57d11d40bc0fc728f5629de4058eade32b4df3b14962b33",
+            "upstream/eval_info.json": "aa88556c1b82dea98e8dbd29cb62e9db83f26584823c3391b0c45209476e2009"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.2705063628964126,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2018/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "ada461df51a5fa0d7fda3b8cde344c37072c9e2269f4af9d9a6e011a9ffb7656",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.1990869781002402,
+          "episode_length": 81,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.45945557951927185,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8836229177878543,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06422981012899687,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 81,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "74a42263dd1187ee512b96cf1847dd58ba938a17f6f720324642b65bfdf674fb",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2019,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            687.717922963202,
+            210.06668102927506,
+            212.57321001030505,
+            219.20121111907065,
+            232.55999200046062,
+            215.7590959686786,
+            190.9446248319,
+            203.70727987028658,
+            217.14114001952112
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 64.25464037102628,
+          "seed": 2019,
+          "sources": {
+            "audit.json": "313df991e524674fef793f8688f409d5e6967f0168564c24d9071dda242244cc",
+            "cadence.json": "fbaf379b32ab26a60a3b8ff5905c4994f82cd21bedab39ba4d3b697ca12d25c8",
+            "steps.json": "f5d09e92dd8e100591afb08cc86cb8a5bcc006a15bc5292b03df93be9e2952b3",
+            "upstream/eval_info.json": "e1e5b9918ff2ae012b92efc9b9ef47167e564739f7ca632251661632bc8433ea"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.3896711578126997,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2019/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5142bca3cd2b441984178fc92692e00146cff6fe37993c7ab6c60ea5e9538990",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.4032635900657624,
+          "episode_length": 83,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.004134464543312788,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8860317724841411,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06406261567451386,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 83,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "cfb17854c64f26d50815cbf11823cef3ab0ab39897dd6a8624aeb313b2257457",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2020,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            715.0536659173667,
+            205.4797390010208,
+            212.5322378706187,
+            208.28193798661232,
+            214.40387004986405,
+            240.39546609856188,
+            207.02832215465605,
+            259.5946721266955,
+            215.85333300754428
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 12.323674012013942,
+          "seed": 2020,
+          "sources": {
+            "audit.json": "b4c0b21d9474832f7665bfcf9633686b328cc1bd18505f16a27222483c3b4268",
+            "cadence.json": "5952e99050b93dd50665838b52ce973935ce84a88da436abb75f940c125e8ee2",
+            "steps.json": "b95a80df5f0eb4b3e8ae1a22d9ef482e73fcba7e86f1be6c32d77a93ffd7bb94",
+            "upstream/eval_info.json": "f0523d8e886d090c35f44395ad50a498f6967c296974aff26b0a4009ea99bc7c"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.4786232442129403,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2020/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "2fcd8efeaf8077d3a71878629ece028790a5367fe60edbd83d11704027dad201",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.2624338171444833,
+          "episode_length": 85,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.020763378590345383,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8969096032399507,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06329332513844119,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 85,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "c6d1fb0d1400df8ffb46b6647005503ea0dbf36e2f10169233eeb30204fb1333",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2021,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            714.0378628391773,
+            218.2857810985297,
+            209.47668002918363,
+            215.10987496003509,
+            216.76974813453853,
+            232.20236995257437,
+            239.3817480187863,
+            212.03128807246685,
+            206.7597007844597
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 12.685691868617674,
+          "seed": 2021,
+          "sources": {
+            "audit.json": "4d34ddce4585262a081c0d48174989096663ece853985aa149f605770cf53208",
+            "cadence.json": "35b7dc6fe96bae6120c1d5bc504fb9212d00d76f08e03b79cc202edeee68ff31",
+            "steps.json": "88accb38391e5f75bc2e9659196df06b453b32c1c335ac257795ac25dccd798b",
+            "upstream/eval_info.json": "f6bea0c89038e7558e7739d7f3b43c4afff7f3b7b1205b6ed528f1d2bf2ab5f1"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.4640550538897514,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2021/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "47d2bec9ec7e83efbd065130173fa8e1a7cf900fb96bffd521f207cb52fa38ad",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.956164655974135,
+          "episode_length": 84,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.4139835834503174,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8969364756386601,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06329139334037757,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 84,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "436f3b6023ce6dbe95bbb1dc24bb5769b8167d1f5315400e4a3b6dcba1b787b4",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2022,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            639.3932048231363,
+            200.41641918942332,
+            203.15945614129305,
+            198.07089888490736,
+            197.38594186492264,
+            194.77232196368277,
+            195.55665901862085,
+            197.01501284725964,
+            197.38943106494844
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 57.91795368353557,
+          "seed": 2022,
+          "sources": {
+            "audit.json": "fff16ee636dc5d8560d84dab27f0a75351b314409e00a10dcf7fab7a45a2e8b3",
+            "cadence.json": "f5ade123ba1456133c13346256dd14b8aa0bab7c545d0db5d57b814793facc63",
+            "steps.json": "7be17261ad34b74b80f6339ff3178accb2e4d19492dead56cbe3348c777289f9",
+            "upstream/eval_info.json": "f51c4a7865643a73cdd763879377865a8fef9cebd83435a481112035c722bb08"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.2231593457981944,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2022/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "a50c27366075a7e3fc13a57f279f8ef0ae18ebe7f48a13b9f4fadd9adcf4e4ed",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9408228821121156,
+          "episode_length": 84,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.00014911158359609544,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9056044579191386,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06265917271621203,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 84,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "d2d5d49ad5a139fc01879a6c4b59dcbe181213d7fc8baa4435eae5fbaf847e66",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2023,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            630.3109109867364,
+            193.79362603649497,
+            190.13324100524187,
+            192.72450008429587,
+            196.93387113511562,
+            195.14191895723343,
+            193.8995651435107,
+            194.6946708485484,
+            194.99533995985985
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 11.192910276164309,
+          "seed": 2023,
+          "sources": {
+            "audit.json": "6ddce973eefee0b65e15ab526e87ef3bf22fa666a4589d846f389310e2307840",
+            "cadence.json": "31747b819867dca675245881ef9b5a651387689dce7076a21c83ebb9c4c127bf",
+            "steps.json": "b13ccccde29cb1a567730f906116c71e1dd9650ba62c8db4e8ffa7733994fe8b",
+            "upstream/eval_info.json": "f1564319b049859759442d205fd7a1cf88249cf7b511e9f96c100a0b55dc512b"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.182627644157037,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2023/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "945f1f0b467d69db53b660ba29dcf91989b9a317e2df53f6e1ff5f4aa53b6208",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.7876972060184926,
+          "episode_length": 80,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.10422935336828232,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8881728337170325,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06391309581379846,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 80,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "f8663f7fe5df2f109a605509dff7861314c35dde84c13e27c3ee91189891656c",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2024,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            660.0632439367473,
+            214.56020302139223,
+            200.74763288721442,
+            197.81352602876723,
+            205.41744213551283,
+            204.44272691383958,
+            206.7156471312046,
+            208.71145790442824
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 27.781769228038023,
+          "seed": 2024,
+          "sources": {
+            "audit.json": "49267031a7560b3a8f0fc276f59a7422f0cedaee87921756ccd4d63a39175850",
+            "cadence.json": "87cc4a4e9c18787b7e782fc9ee250e713b9417ed7b253ba989a93f0718cca0c8",
+            "steps.json": "b8c1905cd896e2fbcae9694af9e4b0eec5cabbaca9eb4b16cc08eccf18ebe5a9",
+            "upstream/eval_info.json": "f2aaf8732e06a9c0fb4d0de23357ab56ed101d55964102c31fa2b9663655f0d2"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.0984718799591064,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2024/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "ef7089887d9da59925449d2277ae97d785d7945da578b8ef6615f17449fb5762",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.958157811081037,
+          "episode_length": 83,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.3675695061683655,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8883938518307722,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06389761083797572,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 83,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3688042acde0da4cdd3db783f568c32701aebda0955d34d616d8d92c9302bd0d",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2025,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            654.3977849651128,
+            210.7899070251733,
+            194.29360004141927,
+            193.66697291843593,
+            191.14655395969748,
+            199.63301601819694,
+            196.77752000279725,
+            195.91815280728042,
+            192.637997912243
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 46.343695286580186,
+          "seed": 2025,
+          "sources": {
+            "audit.json": "35c852a795753e765b97b16eb8965c2c8997bd2180a3de83be7a98adc2dcceb1",
+            "cadence.json": "e3662d03d80d1aff6ea53233bb16b1e54fa40f994652fbc6f4a260a17a90bc41",
+            "steps.json": "346e1d6bc85155c9896e20d2388f758cac9105a94c953eeb3d68a657db683e51",
+            "upstream/eval_info.json": "7355651c7237d0028a591967d3e098b7f37f9ef8045e810e54cdbc697ade51bd"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.2292615056503564,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2025/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "b3159e8cf122249094ca9b62a0404c3b4003906331ec306cfab4027ea9c49a1a",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.9556200429797173,
+          "episode_length": 85,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.001145163201726973,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.882059185817265,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06433778474198591,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 85,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "863d4a550d8e39459f70797e8700dbbcd9dadf3de3ca7539c0c1d67ee7dc816e",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2026,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            652.166609885171,
+            196.0506411269307,
+            206.952532986179,
+            189.84623905271292,
+            188.56635387055576,
+            195.54069312289357,
+            187.94568697921932,
+            189.8504290729761,
+            192.2352579422295
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 11.618467468477137,
+          "seed": 2026,
+          "sources": {
+            "audit.json": "9041c2ded81c583aac7b3ebdf8004234d175d57f3adb9655b7c8abab24446d83",
+            "cadence.json": "421c5842e4acafa0e0f41802415b5050d5207e24bab547753f24f294f71a36a6",
+            "steps.json": "cbe648506b13276ebbcebf6f0ec8912813e6188cd4f1e6c402f70734e3b4647a",
+            "upstream/eval_info.json": "9bf19188b66af3d6924869ac8dd380524a829e97b5ebb6b290a7fd3a941ed3f4"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.199154444038868,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2026/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5209a4196367bbf14df7431a8ce18899c79bc6d3195e36eeef4bc193fc97abf5",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.928336523938924,
+          "episode_length": 85,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 3.272162985012983e-06,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8899949524694357,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.0637851467383591,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 85,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "4534ee382ad8538d6b65498e5a3222f3012831d2bd5b755d447604d1e3651bfd",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2027,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            633.0404609907418,
+            194.6859359741211,
+            195.51423308439553,
+            194.3682678975165,
+            200.01146313734353,
+            202.64850021339953,
+            191.19781092740595,
+            189.27782005630434,
+            191.96608779020607
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 10.917527664149898,
+          "seed": 2027,
+          "sources": {
+            "audit.json": "42d562bcf32b42344409b8598cfbcd158c52616a7c3b417e8cfff1576b13fa67",
+            "cadence.json": "2efe9a9df255cc14bca9547f2d01df5826463922b2818be7cdbbe9655cbc9b6f",
+            "steps.json": "d290f29524fdeb55b459cdd3c9d038a7616fdb1b4cb50b3cf4eccafcb3c1ba85",
+            "upstream/eval_info.json": "f9a02cdcc7bb9621a22e48fee6d9791284a25727c40fa0179547c844afc20711"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.1927105800714344,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2027/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "cf26c760f627772d3b93c2b9b5326e1804db4a0e6b2587ce80a3f24006c3a632",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 2.665559944929555,
+          "episode_length": 76,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.4460819959640503,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8931412670750922,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06356262615012118,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 76,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3092b1252ddb6d4692e357e33f68ebd73685756212a9a9422bdf2a4c90f083ba",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2028,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            626.4533470384777,
+            208.1456750165671,
+            202.4287600070238,
+            192.60633504018188,
+            197.36395287327468,
+            194.0964178647846,
+            192.53226509317756,
+            196.2790780235082
+          ],
+          "model_calls": 8,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "return": 66.75363365372263,
+          "seed": 2028,
+          "sources": {
+            "audit.json": "3563cfa1ad8de48ab4b1bece07391e6fe97ff4522d0a76c029192e61a144cd32",
+            "cadence.json": "c345f242d79204386fbb3e966b534b591053d2dc853953f9ca9d2ac30bee18b1",
+            "steps.json": "2e5583ae3b414fee4ac1b35542c5fabf87861aede0557ecadbbe0025a272d674",
+            "upstream/eval_info.json": "5fb58e53b229661d6918377efdabe4b7377aad34fd39f35af9d33e366935d414"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.0099058309569955,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2028/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "bcacd954cbdf57751a1e7d0b3834b120553e224b6b773efe8a9ec59192e15500",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 3.0186147089116275,
+          "episode_length": 84,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.045414913445711136,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9210182417732186,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06148228021933499,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 84,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "9b385c474ae13b8962abf7d67cad76ce7ce52645f44dccd0b4af1112ca970022",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 2029,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 10,
+          "latency_ms": [
+            650.6184560712427,
+            205.98770398646593,
+            198.34527815692127,
+            194.31389519013464,
+            200.79893711954355,
+            197.62173085473478,
+            190.4643219895661,
+            190.70417084731162,
+            191.0337400622666
+          ],
+          "model_calls": 9,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "query_steps": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "return": 15.508944634392016,
+          "seed": 2029,
+          "sources": {
+            "audit.json": "154a6ff34c7976cc47985434117ae4d53b3a9d7dc7a7beab6b389b59f8cb0eeb",
+            "cadence.json": "4c913c487a9e29331e9102661f4f2376efcbf00a6f2d43870b83ee7dfc8877ef",
+            "steps.json": "976d41eb5b83e6c4eabb53d3f26788c34f07e06af2548fd6979e00f0d1012388",
+            "upstream/eval_info.json": "b249e94a0c4d8cffcca6d8d0b01455518c8a3769223f08e034d6f7d829c27099"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "total_inference_seconds": 2.219888234278187,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2029/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "af56505d1c6c2feed748eab2c3d76a4710a764840b3270801bbf0ed773ecf0ff",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "error_seeds": [],
+      "execution_errors": 0,
+      "failure_seeds": [],
+      "k": 10,
+      "mean_cold_latency_ms": 664.6110287789876,
+      "mean_controller_wall_seconds": 2.988730769767426,
+      "mean_episode_length": 82.86666666666666,
+      "mean_inference_seconds": 2.239371642206485,
+      "mean_latency_ms": 255.44163219085382,
+      "mean_model_calls": 8.766666666666667,
+      "mean_return": 30.801061574199288,
+      "mean_steady_latency_ms": 202.75887726534302,
+      "metrics_available": true,
+      "observed_success_count": 30,
+      "success_count": 30,
+      "success_rate": 1.0,
+      "task": "drawer-close-v3",
+      "total_model_calls": 263,
+      "valid_episode_count": 30,
+      "verdict": "confirmed",
+      "wilson_95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ]
+    },
+    {
+      "episode_count": 30,
+      "episode_lengths": [
+        66,
+        66,
+        82,
+        75,
+        66,
+        62,
+        63,
+        65,
+        66,
+        63,
+        79,
+        71,
+        76,
+        69,
+        66,
+        63,
+        68,
+        61,
+        59,
+        63,
+        63,
+        66,
+        73,
+        66,
+        73,
+        76,
+        64,
+        68,
+        67,
+        66
+      ],
+      "episodes": [
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.461775879142806,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9824997935209584,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7431201325088042,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023324230202340313,
+              "success": 1.0,
+              "unscaled_reward": 3.4728847116494093
+            },
+            "reward": 3.4728847116494093,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "4045da5694e8da3298d105587b570b995a2272a4b186511b426b1d2e42d5f50d",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2000,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            668.5717820655555,
+            195.50051889382303
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 143.64070925688975,
+          "seed": 2000,
+          "sources": {
+            "audit.json": "de69f3800003e04ddb6eb5dc2fd14d2848675cdc318fa207425cbc585404c84c",
+            "cadence.json": "937e6cfd4bf5824f0d95c7255082f9453ab66f3238621f084ccd4f8a38e8acae",
+            "steps.json": "75d655b9a901394469ada4410c2e22b7212887747637fc02e3678dd493d62f39",
+            "upstream/eval_info.json": "75b3b9b843cf834e249219990150fcf1c5927747bd9034671a23ec3460f54a3e"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8640723009593785,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2000/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "f38d6b53cbdf769c5905fa56b02326d65e0f08dba9b4efb421e991b459857ecb",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4280348380561918,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9456954598863894,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7546098367889117,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022772869911969723,
+              "success": 1.0,
+              "unscaled_reward": 3.3798599053099165
+            },
+            "reward": 3.3798599053099165,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "bf4dd919a6b82860b6ee02b1c92f84aaf14e1cdbd8ff15b188e75b2d830449d6",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2001,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            651.3979539740831,
+            205.19919297657907
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 134.71201948301555,
+          "seed": 2001,
+          "sources": {
+            "audit.json": "95abeabd00abb70b4f7eeccb7af226f404f7f12fbe984d89fff6fc7ac610f0d2",
+            "cadence.json": "e8d4f41fdcda713e3b26079178b6fa5766d8e98e58d1f0c9d151d5f766fefbc9",
+            "steps.json": "bf3cceef1c6fa52a5a80abf5b4abf4261c4b51feda8968d43a95bfdf54b6093d",
+            "upstream/eval_info.json": "6e68863066e0284724dce4f761d16b6574f22d5f908a807a9cfe26e2f9664f53"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8565971469506621,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2001/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "046482a33a240968848ef987e6c7c52f2c8d6d53fc0e5da2dbecf425d70989da",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.6384680250193924,
+          "episode_length": 82,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9339464096033678,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.758928005072731,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.022565612983330152,
+              "success": 1.0,
+              "unscaled_reward": 3.349887559127958
+            },
+            "reward": 3.349887559127958,
+            "step": 82,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "e3a944768778f19cf9694f770b67792124261d1bacd046f5c9b0dc4746beb28f",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2002,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            705.195965943858,
+            203.77777400426567
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 172.3004024577604,
+          "seed": 2002,
+          "sources": {
+            "audit.json": "8a4cd0c10ca6c7ce4b62f6bc86ef28cbe5393071d2c599099d673e26f147a621",
+            "cadence.json": "10266f643bcce40eed37103f85269ca229150f64f798f7ceac4767749ca19e79",
+            "steps.json": "0cb74808ca6894795cc32fc37f972da9d9af0f20d6601f3b4e903c9abccd8eee",
+            "upstream/eval_info.json": "4be1fa3bddb1f848796656a69d91f2cd2784e6ce63f7e90735a292f8bf2d041b"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.9089737399481237,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2002/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "40f4003e3860494d39cd108abb32c044bfc494dccec430829baa8b02ca0ee891",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.5258225300349295,
+          "episode_length": 75,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 1.0,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7574493031911309,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022636593152701806,
+              "success": 1.0,
+              "unscaled_reward": 7.303805754812654
+            },
+            "reward": 7.303805754812654,
+            "step": 75,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "d8394927d792410d9eeae3798541d3cca0cbf38b1e0735e4015c30263eaeb889",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2003,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            667.862752918154,
+            195.74698200449347
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 175.34150339468343,
+          "seed": 2003,
+          "sources": {
+            "audit.json": "930f45729304356f7c0062af945260f2be5c6e91fd6b921212e973d27663eb50",
+            "cadence.json": "4da5140d4972f842bc64d4432b850d072a8e25b354a6e4c765de4b5ba97f238f",
+            "steps.json": "322c07a6c2fd5233f26d38c20bfd8f27c10289552e374cdad1e752887b782eac",
+            "upstream/eval_info.json": "07bcf687c5934413f883b0cd624fbac1d46a3895b25427f89aea449b9fc47a85"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8636097349226475,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2003/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5799cf8ae0df1ba8fae52dd8cc2d60f1e8cb1afc3b576389dd6d02a8dfa84eed",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.423758899094537,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9640950229704752,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7507893301887487,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02295620225910283,
+              "success": 1.0,
+              "unscaled_reward": 3.4265352780718352
+            },
+            "reward": 3.4265352780718352,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "c9ce5131c2ffacf78d0dfc14a4177dc02e152d4d4940cb202c580b4f44c01dd0",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2004,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            661.7038031108677,
+            194.30671399459243
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 134.0538014045311,
+          "seed": 2004,
+          "sources": {
+            "audit.json": "4c0384e4e4e1fb3a6d31fd4b68cb92af57a4be2e5b81e68eb2d46c17b7a8e668",
+            "cadence.json": "9a9aa0cdd6c7fb8c0875222a55027ba75c396fca46b193b5c6deac7662c5ce5c",
+            "steps.json": "b48f8b1c21ad0da39d8078eec94788106573a159fe1507b982de4ceebbf96daa",
+            "upstream/eval_info.json": "2f2e8a71ebbffbba43311ee3e371b0d5791d29845e7a688a55c66e99016aec00"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8560105171054602,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2004/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "c2688e83c798b8f07db9fbc79e3ca3ca3ffc8ad2c7ba4428c213a99c25fa0da3",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3688304480165243,
+          "episode_length": 62,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9088328412351965,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7528767293999298,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.022856038066221107,
+              "success": 1.0,
+              "unscaled_reward": 3.284428535297499
+            },
+            "reward": 3.284428535297499,
+            "step": 62,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "c694e649df0347dc46862a373711f2de7ca303068ec97a9fcc59e39342659e69",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2005,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            637.3527999967337,
+            195.79822290688753
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 127.81323347211861,
+          "seed": 2005,
+          "sources": {
+            "audit.json": "b373a86b9d24260b3ab70eb24f12269f91d9edb36a1176860385c05435e47f56",
+            "cadence.json": "eb4f77f8562b67834245076ea7a3c2ce06b75916dfde41cb3337e9c7a3ffc1a0",
+            "steps.json": "068540e9930b559f8a0927e487d48bbd949301726734b9d4e5ffefc8510f900a",
+            "upstream/eval_info.json": "0a6cbb598d534af9668d93b705d4a787472ff157af50f2f4db1dae76b3e05c78"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8331510229036212,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2005/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "c2278e0f76bfc7c15060322c50d68e432ecd69df84f7233095a74333852ebb37",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3755391219165176,
+          "episode_length": 63,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9499324924147449,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7620538958624611,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022415529124852174,
+              "success": 1.0,
+              "unscaled_reward": 3.3907293478368974
+            },
+            "reward": 3.3907293478368974,
+            "step": 63,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "15ff89d7555590f614ea5099a53af0d2a2be57da104d3529da547126e7689d7a",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2006,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            627.2068398538977,
+            203.4909960348159
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 125.2140023209621,
+          "seed": 2006,
+          "sources": {
+            "audit.json": "6f4eeeb7addfd284f90cd34c112cc53116ea66c4dd894f4cfa1a29ddba5da181",
+            "cadence.json": "4bdae980a0ab567b6e931e7dc6f5d6000ac3223bbcaa8b59c94953f833047e19",
+            "steps.json": "1933f18e1fe63bec52eb4fcc87e7741b8ff561ecdda0002c213bc1d2b47f84f3",
+            "upstream/eval_info.json": "6253941673a3e0e492a198d1b69d89f1f003b52ab2a49241e9d207e709bed18e"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8306978358887136,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2006/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "71e025cd02953b26066589f45ffd3ea10bd22036047d2efef3f9880bca628038",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4162240331061184,
+          "episode_length": 65,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9487101724130398,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7654589828411875,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022251968583371445,
+              "success": 1.0,
+              "unscaled_reward": 3.387405003567081
+            },
+            "reward": 3.387405003567081,
+            "step": 65,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "b7125aab11be5c5a545ead3d5835b8ec8bf5c91ba317c190ee5999886637130d",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2007,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            668.4103941079229,
+            199.55803896300495
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 135.34421876497242,
+          "seed": 2007,
+          "sources": {
+            "audit.json": "d26ce5c0b8e16fe83d87d96806160f9686ddb80470215e98a26d2fea4311ab37",
+            "cadence.json": "b5e8474a645c99930de54cb0b576f2e2dc4f6799df66454ca9171a406d3fbfea",
+            "steps.json": "c84d7bfadd4b3519ab217be47ceddfacd95c33f4a14572e5e471d3e094bda885",
+            "upstream/eval_info.json": "99632e2e8fd7137b990652c1377882c63060f4a2821d84ff68c77630ab2daeba"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8679684330709279,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2007/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "27f99452cdaa5f020dac4a9da3d81c1c555fe2c5b5a5c96ce7c32957f1a0b675",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3815068339463323,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9248557046775275,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7428280386285065,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.023338249741599204,
+              "success": 1.0,
+              "unscaled_reward": 3.3261206969561155
+            },
+            "reward": 3.3261206969561155,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "267e0d601cf07be327ddce7e3234ccc3638e8be20409646707002752a9319753",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2008,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            631.4708681311458,
+            196.95923710241914
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 136.72642196175332,
+          "seed": 2008,
+          "sources": {
+            "audit.json": "be8be3f9b0b32c1ecd6ac1d9360a684feea13c2d10d32d05a596e0c8b2e038e6",
+            "cadence.json": "8b2f921bc6204691e21fe034c12ec99f36fcca839e4bc89ea6d5ed50f5275f49",
+            "steps.json": "ba33ffd957d551ca2d0909fcaf52bb76a1ce855adc064c6c0608d6c532a9845a",
+            "upstream/eval_info.json": "8f713b769bbe4c5df391dd33d5dddf0650dde27d8340c56c41e03513f5fd74e4"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.828430105233565,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2008/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "f3c154844eef307f06b027fdb51701d900d71fb382a7eaffaacdf1c2fc9960a8",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3563136470038444,
+          "episode_length": 63,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9748170419364754,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.775674522689769,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0217606074711596,
+              "success": 1.0,
+              "unscaled_reward": 3.453610978653484
+            },
+            "reward": 3.453610978653484,
+            "step": 63,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "16d65203d90d5f219b89e12ff37045b46a852f86b8ed2c8b285dfc8cbe212831",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2009,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            628.3972198143601,
+            196.2795949075371
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 130.2650315152318,
+          "seed": 2009,
+          "sources": {
+            "audit.json": "c838b7118dc75dbd29ce7e6b26a0eaf5153d5988a7ef8190ee42977af847fcb5",
+            "cadence.json": "14445a8ce123278ba64df1438809cb4eccf8e3fbed1823eccbe9dbeab6b4ca18",
+            "steps.json": "312b91eb2b5499db6df1e1e26bb89af18dd80ddee77e980a4ce7b346f7abafde",
+            "upstream/eval_info.json": "33a783f4360958f9fddf92332705490e6709ad63cc2d446e7ceb7245860585e5"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8246768147218972,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2009/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "cf36fa5189f5e0228f11e2190d5ce7aa48e1ee8e3975a8ee0ddfeb211850cf44",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4827956361696124,
+          "episode_length": 79,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9743610612411289,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7482622910186604,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023077460718721354,
+              "success": 1.0,
+              "unscaled_reward": 3.45265429503649
+            },
+            "reward": 3.45265429503649,
+            "step": 79,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "44a47e942f3fd5754a6ad3ce206cf5e65f60b3141516bb6d7cbb5e85415c7439",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2010,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            629.5892051421106,
+            196.56471209600568
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 167.73486983155794,
+          "seed": 2010,
+          "sources": {
+            "audit.json": "fee97c564d56e7764d6d35b202d6d07e151ea47328ff339dadc591b7f9567ab5",
+            "cadence.json": "d3901e01770a3580f88f281eba23c45a9ed441d28ac5e10435c49cac9b10330d",
+            "steps.json": "f7fa08a4a1e4f596bb16f1c42a0a951399ded8aab519b058268da9b5f3f62c60",
+            "upstream/eval_info.json": "accf4d0965dc10cbccca45fe2da316ed3312bd79a6d314eea3d0c570c63debb6"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8261539172381163,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2010/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7d5af8c034de9af93f94c66dd96c07502c28d3e18b8c00cfd7e1574167271f49",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4060935121960938,
+          "episode_length": 71,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9688035213679757,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7762572910221058,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02173253793560767,
+              "success": 1.0,
+              "unscaled_reward": 3.4385097348603493
+            },
+            "reward": 3.4385097348603493,
+            "step": 71,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "0f23670b51436439b12f797209dd5e5fc6cabe443ac603ffc4f56e9c20e9179c",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2011,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            642.7830490283668,
+            190.2800949756056
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 151.2903267060902,
+          "seed": 2011,
+          "sources": {
+            "audit.json": "c2f255f0a4bcce0082c0d45a2530d749a729c28bd4b35b0ab29b40aa0b791b8f",
+            "cadence.json": "cfffd317380b8db9e1528d8dde791063d856e7d1697c0fec56faaf67f7d576cb",
+            "steps.json": "ca950b5da54694473ab3407360782ca248f4be709d4d66f47e014e03777720f6",
+            "upstream/eval_info.json": "55af9ff785600dd3ac062a306879cfae0d989532ec34992466f8f24821944556"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8330631440039724,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2011/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "3acdae3b46d250456faebb8779b429c616adf1e4c70d97b8e91e0846c1bfaccd",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.5084186210297048,
+          "episode_length": 76,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9924954138767482,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7504174218703353,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02297404802068584,
+              "success": 1.0,
+              "unscaled_reward": 7.24996434752968
+            },
+            "reward": 7.24996434752968,
+            "step": 76,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "a93677d03b2b3dd3e60d15e27d6bc3e521dc336217fa286d35807fe819202d9e",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2012,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            662.6500939019024,
+            200.3675689920783
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 177.41221126323788,
+          "seed": 2012,
+          "sources": {
+            "audit.json": "edc5c0b1d9543149c96254f5d15d05acc81154304fc0464fd9f0358816de5023",
+            "cadence.json": "9c4bb699947ec262c21d143d02ed4bb64b93b6cbd31b64e26fc16422c1fd2285",
+            "steps.json": "bef000648770b94ff6108638b0e2ccfe5142ca853ad3549e93f6b7e7efa638f9",
+            "upstream/eval_info.json": "da343d1112c4ce6b5315855b07bf2b5463b3cbe5cc305265076e5bdcbd685c14"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8630176628939807,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2012/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "d3719c07fa770f03bc7f7d6fa2b703de56892b54ab9c4480002136e95dd60ed6",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.43527048593387,
+          "episode_length": 69,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9723947040691336,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7517230969412526,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02291139580637941,
+              "success": 1.0,
+              "unscaled_reward": 3.4474883186338463
+            },
+            "reward": 3.4474883186338463,
+            "step": 69,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "97dbb24cb10169377b3bc719553f1793fe4a4507b24b2f98517b1e750920f266",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2013,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            638.403250137344,
+            195.73263707570732
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 141.44103865842453,
+          "seed": 2013,
+          "sources": {
+            "audit.json": "f518d7803d461b4f9342dffbec5b3613f438374a323665628de5e840ccd4d5f5",
+            "cadence.json": "4a20f4a165df673f27b1745d02b59347246a77ddce67120214ca16b5883ac364",
+            "steps.json": "ee1b4f9d75c503e214a38cf7fdc2ab3a45c0be04489421650ac866c465cc42a0",
+            "upstream/eval_info.json": "6976488115a08912008acbf31c368022b16869302b835d91f8513b3991abd38a"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8341358872130513,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2013/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "28a15e95516af8d992f38b7fda078e22729d641509b78b7ff1e2df7f6d950d60",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.371303424006328,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9230545052140355,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7654882758367831,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.022250561133884184,
+              "success": 1.0,
+              "unscaled_reward": 3.3209294766250244
+            },
+            "reward": 3.3209294766250244,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3c3bdf86fbbd2cb3eeaebab5af26a193d3f2a694286187ee5d0a990f888eb222",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2014,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            619.1776539199054,
+            191.661142045632
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 126.12089021665179,
+          "seed": 2014,
+          "sources": {
+            "audit.json": "5013561f407f6e6070d561d1ba7c8c806e77e0f81be73107a8c057c6d3972161",
+            "cadence.json": "ff350895a6b610ab247df1a8fcee0b962c3b2de9f953be3cac1bfbb29d594f32",
+            "steps.json": "a31cd979e98f9681331c2cddfcc9707ada5fb45a4c984fd07635bed9685ef63a",
+            "upstream/eval_info.json": "d1a75f9d9ec0d05826089bcb858e390e6dd8139aff32484d17ace45885d8249d"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8108387959655374,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2014/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "36d627764b4c29132f0f410f81d0a6a6fce835877dccb43d6cac2d70bb66fb21",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3285053330473602,
+          "episode_length": 63,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9699872450777323,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7632057990795567,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0223602077789698,
+              "success": 1.0,
+              "unscaled_reward": 3.4413617992305867
+            },
+            "reward": 3.4413617992305867,
+            "step": 63,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "82bdcd3c474734fa02de048226b86a3caf38adecc54717e340b92e035b1ee6b4",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2015,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            632.371179992333,
+            190.21095614880323
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 135.47191758179855,
+          "seed": 2015,
+          "sources": {
+            "audit.json": "ac5f8e6be3edf859f76cdb627465078a052940684085947fd1a504fa4aecac66",
+            "cadence.json": "27ea764c843b40d6571146d0734724cc9023c729c45cf31443c5bd92a4ac9f70",
+            "steps.json": "2f746f5007aea0fbedf82478ec30933e33e342946afe6c33409394b996a6d85e",
+            "upstream/eval_info.json": "42e099129efb8308ce656789a61edc008eb4c16c80fd9505af47bd2038afc2b2"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8225821361411363,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2015/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "b952c4277f0e4d7324ec3538e29309d796c848a55b3ee39712b5c3e7ae1f113b",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.5325044998899102,
+          "episode_length": 68,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9842771866419586,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7356427332228215,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023683247641375776,
+              "success": 1.0,
+              "unscaled_reward": 3.477007739581119
+            },
+            "reward": 3.477007739581119,
+            "step": 68,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "31dc078033723f9f515a861db5c39189ec715001fd07fe95f888b3e25a77869c",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2016,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            699.8125489335507,
+            205.98824485205114
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 151.30295164174998,
+          "seed": 2016,
+          "sources": {
+            "audit.json": "ef5a18f922cc56c1c137ec1af67cda9dc5af1e05f8f416e8fa89878c4756b6bb",
+            "cadence.json": "306a4fbd4d00e6526df149885ef558cb71f1ecd509da2b69a79b5b45a4a445f1",
+            "steps.json": "8907b7fc59738c86e6dae3a6e8fe8ec907acabf90e81f399a8363fe6b5fc4feb",
+            "upstream/eval_info.json": "f10154421e0bd9832c394382213f5aa818a18551980b15bc0a0de7844c0c35af"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.9058007937856019,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2016/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "575be1672d83a65b4e242684e2a2138fcfe547e800d6fbc05c8b65875e8bf134",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.5131259569898248,
+          "episode_length": 61,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.8975030960925775,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7809862388755419,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.02150457058449301,
+              "success": 1.0,
+              "unscaled_reward": 3.2548624230733325
+            },
+            "reward": 3.2548624230733325,
+            "step": 61,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "d2db4257fff6a999e229a20a5310dfb95a87dd85715a5d61a17ce3e55c6b5290",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2017,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            702.0036510657519,
+            208.5713711567223
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 118.98390749669484,
+          "seed": 2017,
+          "sources": {
+            "audit.json": "13744758313460732160189901bca52f8d50b1ab7feef46e84f30543857b671c",
+            "cadence.json": "10d7dfedf8265aaa3242105defa8c7641d9fb5398be87368c4fa5f15c48c7e62",
+            "steps.json": "71ae632107b8778769ce1f9f60f96a802c6e34461ab000e8bb9dbfa7165cf149",
+            "upstream/eval_info.json": "919d11652eaa5aaf15435bab2045fe61e67589e4adb2666018f8d2c5014e6b48"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.9105750222224742,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2017/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7ef9eefb5b4ec7026687ed3140b36fa7e4f9cf89f595669a5cc4a234b184346d",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4762856708839536,
+          "episode_length": 59,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9658723144370498,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7411236326984273,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02342006210998787,
+              "success": 1.0,
+              "unscaled_reward": 3.4309705563169506
+            },
+            "reward": 3.4309705563169506,
+            "step": 59,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "11d1320647d24d2e976169acf292951e3f82ddacbd1569122f36394e3e7051cb",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2018,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            704.5200129505247,
+            219.06849299557507
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 126.1040695989586,
+          "seed": 2018,
+          "sources": {
+            "audit.json": "fa2821f407fcf356afc056688966fc096117a64e541e6c0e86aa039afba9e340",
+            "cadence.json": "2f648a553e66b983c5b02e9a58a8da2a8ca7c15ffb2902f0fc0e8c3aeedcd7c0",
+            "steps.json": "83bdfab5b392cdfd9f40024a1ce63aab9b129e7d5688dd3914eccd047107a570",
+            "upstream/eval_info.json": "d6d580c7be2b7d3a0c43293670e2a8475f126f5c2c8ff90f7089c523395424bf"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.9235885059460998,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2018/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "e1a1050d6d67c5279acbbf69913d0990651eace575f6281e2b220bc8f467215c",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.5220840049441904,
+          "episode_length": 63,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9414413879689153,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7561290590317413,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022699959840910056,
+              "success": 1.0,
+              "unscaled_reward": 3.3689461595313692
+            },
+            "reward": 3.3689461595313692,
+            "step": 63,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "9fce9fa24161dcf10dc214d9d81bc937274f107c21fa5d81e5c484d187a49e8c",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2019,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            688.3006759453565,
+            199.47757595218718
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 128.28621659595854,
+          "seed": 2019,
+          "sources": {
+            "audit.json": "adffc0fe79f53bbf2735fd0565346b14ffa43957cbafca7b21aad145d1d06dcd",
+            "cadence.json": "16032108c989bf22f8ff1b9209c25301c78b8f1265c0338190129980ab23aa3e",
+            "steps.json": "777a79004e49b00a2a8ef9c44ee62ce555eda3c71e65233547f405284f303379",
+            "upstream/eval_info.json": "6e39b8aa2b25e40c5a2342e5d58a1b48cf8b71686cb585f8da5240b97b6908da"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8877782518975437,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2019/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "650a052bc5d71564c06824e8869a7a28485568e3da34ed65dac4ea0132beee34",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.493469876004383,
+          "episode_length": 63,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9776164785937873,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7445428126616462,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02325595025723523,
+              "success": 1.0,
+              "unscaled_reward": 3.4602029453360075
+            },
+            "reward": 3.4602029453360075,
+            "step": 63,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "7dd746d7389e1309f1cdd953818de42175d4ed5ff1313f9b60995be2c6950b00",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2020,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            671.2612248957157,
+            217.25125703960657
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 135.56066783323763,
+          "seed": 2020,
+          "sources": {
+            "audit.json": "5b25985a32608a7dab3b83a7f6b9aab4d3918679881978b1c400a3ae5508adc9",
+            "cadence.json": "213a07583e99c94792ac4ba914c40c364d113a879a937b30afefcd0d3c267ae8",
+            "steps.json": "8304711ff8ffcd299284a24b12fec5beddcd377c27d1a0505ce5e437498e5281",
+            "upstream/eval_info.json": "19b813081601f499b9d6b1c1c508cb945a15b6fdc728b96c204eec2347b7380a"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8885124819353223,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2020/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "48c2bdc17d603e3f1b0237e1f816c45647d21700b8e959f1947573c07e0156e7",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.402854859828949,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9839810320432953,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7416703552139811,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023393817856608434,
+              "success": 1.0,
+              "unscaled_reward": 3.476503754693398
+            },
+            "reward": 3.476503754693398,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "637ea0d5bc72375c84ae03a16c1dc47bfb178f762730ec688289c87069aac2cd",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2021,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            643.631179118529,
+            200.80706686712801
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 143.1107022592411,
+          "seed": 2021,
+          "sources": {
+            "audit.json": "cf35b642f96bc2b62bef55145f7d4b691d3d4e0553b5366707dc4b45764425a4",
+            "cadence.json": "495f924ee54fc3fac4ecfce05f2759fed1a8af6b7666d00b77d621cabad59b78",
+            "steps.json": "7d1f6cafab8cf1bef95d6cb2fb5de4cee3d8448dd167a55a87b46c362a9c5fff",
+            "upstream/eval_info.json": "3ef471a9b7caaafc0f8390e6d3dcf2361c0c0f7c137140954a3b95c27209602d"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.844438245985657,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2021/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "97974ccb8d06c7d66599fc540d5ede37cd4d7c78aba15618c178823806e52485",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.499776431825012,
+          "episode_length": 73,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9668415817288197,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7338715386376943,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023768339789589976,
+              "success": 1.0,
+              "unscaled_reward": 3.433373876458913
+            },
+            "reward": 3.433373876458913,
+            "step": 73,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "97a9647a4b1d6379307857bdc1e5e2757ab8f33087d748bddd975ac04761babb",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2022,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            666.5320529136807,
+            199.32644115760922
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 155.38693165142234,
+          "seed": 2022,
+          "sources": {
+            "audit.json": "2650fd52273eb170de7778b349b5f1290d724801a8ffecba9f6da9bf97a78588",
+            "cadence.json": "1299e451e88300b17a3e2032cfe4966b43116e6ce0764e547f37205bd1ec4f46",
+            "steps.json": "b1ac5906d9e5e4c01ce36b8de3cc204166401eb383219b31198f3ff98c9ea1e6",
+            "upstream/eval_info.json": "0ba37a2512624713be75ead77db7442f6a47098ef71f2af6a1edf5812d115f5a"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8658584940712899,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2022/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "1f04c8875c4a48c5637fab606b57fc4c77c34f7a48897f0282c4f329b21a0a09",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3630353738553822,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9312532129418648,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7722556444209298,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.021925187319445927,
+              "success": 1.0,
+              "unscaled_reward": 3.3427800301650032
+            },
+            "reward": 3.3427800301650032,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "e27d99d8779b48b36aa5cac7b6dabfacd3ffaf84c10919c4549669e0f8dd8452",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2023,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            624.3199741002172,
+            192.40391091443598
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 128.47125606108725,
+          "seed": 2023,
+          "sources": {
+            "audit.json": "559b9845b820021d293367a941df034a89805edfa57bda60bcb91b33cb29b983",
+            "cadence.json": "b4dccb06fd7d903f43b3ec5c9b10cdf08ce700167969479f194908d09f418260",
+            "steps.json": "f3a1450a4bf65b1dbbe5f132ef055dbf3d3c86523909f2de3a440e19f41c6a82",
+            "upstream/eval_info.json": "4d066aa0d0e493f6b8c0ab5fc261064ebc6d07ca0b094b4ca622000ef38a80b5"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8167238850146532,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2023/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "6e038e702bbd10ca6f02913fd5aa013e02176e722525eb71f58b984964e846db",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4544272690545768,
+          "episode_length": 73,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9620029340194475,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7467888779882191,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023148163640807434,
+              "success": 1.0,
+              "unscaled_reward": 3.4213900813838345
+            },
+            "reward": 3.4213900813838345,
+            "step": 73,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "4cc4ef177cee09266de670cf68764729464975af4248ae0885bfa0dbb297e5bb",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2024,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            644.2224208731204,
+            198.97990091703832
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 146.66728618401373,
+          "seed": 2024,
+          "sources": {
+            "audit.json": "dea595e6027ed848106890c22b17956dfffc5d6a798d90b221a29dc3493dd5c5",
+            "cadence.json": "40e4e907487f030d1f1b49c46379933981933759a91de4c3fc36d1b22315f492",
+            "steps.json": "8462db804c0e75cdced59c187a60da1918df60109a8da12e43fcad79edfe2255",
+            "upstream/eval_info.json": "a61ff5a3175cb38481c91184e96dce5410f03288d0f104bce23d196d9c696bd7"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8432023217901587,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2024/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5a4f97269f0113835a8f4358b5608c67f28563b0df85e5d2f8610c873b463140",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4725202899426222,
+          "episode_length": 76,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 1.0,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7479813752261504,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.023090940493528,
+              "success": 1.0,
+              "unscaled_reward": 7.25648226604959
+            },
+            "reward": 7.25648226604959,
+            "step": 76,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "6d3fbc06d8069f9fd54a9dc5f38bdc1af5ed84aeae17cd9cfad0a422bb3f32a7",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2025,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            623.5088990069926,
+            191.75657094456255
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 178.49450830662255,
+          "seed": 2025,
+          "sources": {
+            "audit.json": "9e79443d240f84b9b86f26d945da7da9c287b3cb6ed9258cf5715fe1cdb3ec1c",
+            "cadence.json": "2244e8686f372f504955aa3025186880c26eec7fb04869c3d2eb980d7df6c508",
+            "steps.json": "ade0bc6961b2c9fd035f8773bccf34afd64225d5983c8c10a95d584440c5f9e9",
+            "upstream/eval_info.json": "eb657800a8dc753d722b6a7870c0a1f99911ee6c728a3f8831f6cc352c8108f0"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8152654699515551,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2025/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "ef527bc9d12108405ea42ceb94accc3212b9ead4e42916cc468380e12c0aebe1",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.3792256540618837,
+          "episode_length": 64,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9737972489028068,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7770244595694916,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.021695579044663515,
+              "success": 1.0,
+              "unscaled_reward": 3.4509735352451094
+            },
+            "reward": 3.4509735352451094,
+            "step": 64,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "0175eeff30545b5ffb875d1a62726201fd9de67277d593a3f41fd52c60e25fd4",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2026,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            638.8480870518833,
+            195.21638401784003
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 135.379318493499,
+          "seed": 2026,
+          "sources": {
+            "audit.json": "bb64d45bb24d2deca7a4d5fc3b063f61db211b45195ed0385f10a73af595a7a1",
+            "cadence.json": "cfc7a3edfda224d52f7082cdd8f963b967415b984fb5028954637c353e8d2ebb",
+            "steps.json": "638e56bd5f4c7d767062bd7dd4a3bea159cde48564eacf41b81f824aad35c9cc",
+            "upstream/eval_info.json": "2fba9410e155e17b98cf5aee81a2c94dba9e018d5732b0eb9c2d622554dfc46a"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8340644710697234,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2026/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "19e479016e86075aae7ebef217acd499f334c47b3309a9ebc04178f6471fab4c",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4198832749389112,
+          "episode_length": 68,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9650497354957062,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7767178187393827,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02171035273087829,
+              "success": 1.0,
+              "unscaled_reward": 3.4288806918880783
+            },
+            "reward": 3.4288806918880783,
+            "step": 68,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "1f8cb33f8c532c5e1da09d0414edcdd3d96543d3ccfa991aadd07246b24d7a67",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2027,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            652.1927639842033,
+            196.69526698999107
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 143.33733237755928,
+          "seed": 2027,
+          "sources": {
+            "audit.json": "f3a1a334da6fe7b0c9ece6f614574ef9bc2324c4e9261dede05587bd02597ef1",
+            "cadence.json": "a57fb43032d9d9f814f0ae761776f087c62c8ecd5ed5d9624bcbbc49e8ac865a",
+            "steps.json": "993bb0fe7e5758e16c2ba1ed82a747adb55390b7f51187cf44be2c4d99c1bb1f",
+            "upstream/eval_info.json": "3a052e8f401fee33ef19cafb33ffc5709403f04acf409aa3a4329a6fb431c022"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8488880309741944,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2027/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "b7c5366b0bd25e864404f3085ec9c4022425cc898e774716188e9c77eed0b474",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.4132640860043466,
+          "episode_length": 67,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9872916263845002,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7487378209112174,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0230546425185017,
+              "success": 1.0,
+              "unscaled_reward": 7.228553342417923
+            },
+            "reward": 7.228553342417923,
+            "step": 67,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "5aff349a92def8bd505edf7101bc207f8b44c146587e41bc513a8f096c12c3ee",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2028,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            642.5745328888297,
+            187.1203980408609
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 150.8636495075825,
+          "seed": 2028,
+          "sources": {
+            "audit.json": "c44bae60e71999584fc53f929a4b8f5a83e53de91c7a60e6234d4145b752f131",
+            "cadence.json": "cd37e8fc3a8235de5ae5a3c2afca14da4d32687183e2f3b36f27d16d5724aa64",
+            "steps.json": "f6b08ac85f6b52aae83ce2929116e7cc3a46ed0aeefda78ec12145273aed6cd3",
+            "upstream/eval_info.json": "d3390efe2a92247b0f92246afdf71e949c3eabb1f58bbb94b596f0648b76b367"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8296949309296906,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2028/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7b853516cdb3ead8b130120f13c598c423ee39dc304e841abb00b7d046a14834",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "cadence_contract_valid": true,
+          "camera_contract_valid": true,
+          "controller_wall_seconds": 1.469176720129326,
+          "episode_length": 66,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9081582208293137,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7490035445190782,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.02304189189490266,
+              "success": 1.0,
+              "unscaled_reward": 3.2829442138518905
+            },
+            "reward": 3.2829442138518905,
+            "step": 66,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "21c54e158841e6777b503903f3844d571a0748737813aed53761792bd9ddf44b",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 2029,
+            "state_shape": [
+              4
+            ]
+          },
+          "k": 50,
+          "latency_ms": [
+            691.6827608365566,
+            202.78504700399935
+          ],
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "query_steps": [
+            0,
+            50
+          ],
+          "return": 130.6507989575699,
+          "seed": 2029,
+          "sources": {
+            "audit.json": "3c12ddb7d97406372c83e36e85b17912db33793aa6df1cef505a174e759563da",
+            "cadence.json": "9219043df164a7481fd24e292480311f1cd6b16a98a65a6eb72b7f52c83f4ce1",
+            "steps.json": "1ee5c66ec05c425b2dfb7103b44e290d28c4ee030dad32eb34256c53831bfed9",
+            "upstream/eval_info.json": "737040a5a738bf7147828490739f68094f1c472531f6b66ca12ce6dd5f6e17f1"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "total_inference_seconds": 0.8944678078405559,
+          "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/button-press-topdown-v3/2029/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "00ec5c469aac2d798830e82e2d50de4ef5d6cbe834098bdfef4e83c1772ac734",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "error_seeds": [],
+      "execution_errors": 0,
+      "failure_seeds": [],
+      "k": 50,
+      "mean_cold_latency_ms": 655.5318532201151,
+      "mean_controller_wall_seconds": 1.4440098412024478,
+      "mean_episode_length": 67.7,
+      "mean_inference_seconds": 0.8544279302858437,
+      "mean_latency_ms": 427.21396514292184,
+      "mean_model_calls": 2.0,
+      "mean_return": 142.91607317516255,
+      "mean_steady_latency_ms": 198.8960770657286,
+      "metrics_available": true,
+      "observed_success_count": 30,
+      "success_count": 30,
+      "success_rate": 1.0,
+      "task": "button-press-topdown-v3",
+      "total_model_calls": 60,
+      "valid_episode_count": 30,
+      "verdict": "confirmed",
+      "wilson_95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ]
+    }
+  ]
+}

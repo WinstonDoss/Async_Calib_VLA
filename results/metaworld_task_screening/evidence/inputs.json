@@ -1,0 +1,315 @@
+{
+  "checkpoint": {
+    "allow_patterns": null,
+    "content": {
+      "files": [
+        {
+          "path": ".gitattributes",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "size": 1519
+        },
+        {
+          "path": "README.md",
+          "sha256": "d74879c230d10cf9764bbcdc82f2193b219484c610cb8ff55abde5377be8bf80",
+          "size": 1694
+        },
+        {
+          "path": "config.json",
+          "sha256": "11e0df27a2a87cf9c12d4c7121fc2347719a6d47ed081f53e71e7f07fa5a467e",
+          "size": 2485
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "6d3ce9f40627a247fa1c289517ec67da495810a58305c9bb1ec8588dfda0a736",
+          "size": 906712520
+        },
+        {
+          "path": "policy_postprocessor.json",
+          "sha256": "536e18d810e9c0fcebe34522242d6c2f6e00accfb5b4b98219de756d0581c7cd",
+          "size": 660
+        },
+        {
+          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+          "sha256": "c0c9c63faa7940ac521ada8c74baa83f993fdb64d8b127e29351c3cdeb81209f",
+          "size": 5352
+        },
+        {
+          "path": "policy_preprocessor.json",
+          "sha256": "2afa103d9467bfd21d280389df749b33026b88c4794068c5018187c5b517917d",
+          "size": 1966
+        },
+        {
+          "path": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+          "sha256": "c0c9c63faa7940ac521ada8c74baa83f993fdb64d8b127e29351c3cdeb81209f",
+          "size": 5352
+        },
+        {
+          "path": "train_config.json",
+          "sha256": "c4b2ce20b7fc03439680f16b1099d2d2a95dd53ac33858522febb1a3369fc52e",
+          "size": 7750
+        }
+      ],
+      "tree_sha256": "96cafc4419d131045deb12738c75fecf42db7d6e67076a42370bdfe864633aaa"
+    },
+    "offline_main_ref_path": null,
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.cache/huggingface/hub/models--lerobot--smolvla_metaworld/snapshots/cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+    "repo_id": "lerobot/smolvla_metaworld",
+    "repo_type": "model",
+    "requested_revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+    "resolved_revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c"
+  },
+  "checkpoint_training_dataset_revision": null,
+  "checkpoint_training_dataset_revision_claimed": false,
+  "dataset_metadata_current_provenance_only": {
+    "allow_patterns": [
+      "meta/**",
+      "README.md"
+    ],
+    "content": {
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "122c08f083d6d5291018db92f8c33ee6e8d8252b086349e6fa8d1861c3c1a326",
+          "size": 3431
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "97ec1bf5d8eb4ba0529618f0b5e2d32412943d7c02e408b957f6c233c2dcb20d",
+          "size": 2216175
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "75bb576147cf85f68aef5c16f14b20cabb0b85828f501a7fe2bd45f6a2f46be5",
+          "size": 2942
+        },
+        {
+          "path": "meta/stats.json",
+          "sha256": "1b3575cf048dce8e6455606ff81ab26d455b1562fa18812ef7cde3324531484f",
+          "size": 9647
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "sha256": "0ad158f5b5692f5edd9eb1bd1849ac52490539684ea5f435d0022bb8e08cf569",
+          "size": 3425
+        }
+      ],
+      "tree_sha256": "9387d5c0268b43c45e19de6d65f3e5f41e999433e2cc1f41ad55ab35ca7a6cfe"
+    },
+    "offline_main_ref_path": null,
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.cache/huggingface/hub/datasets--lerobot--metaworld_mt50/snapshots/b46a1c185a2368660650a82ac5a5083a56722f48",
+    "repo_id": "lerobot/metaworld_mt50",
+    "repo_type": "dataset",
+    "requested_revision": "b46a1c185a2368660650a82ac5a5083a56722f48",
+    "resolved_revision": "b46a1c185a2368660650a82ac5a5083a56722f48"
+  },
+  "lerobot": {
+    "clean": true,
+    "commit": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.external/lerobot"
+  },
+  "schema_version": 1,
+  "vlm": {
+    "allow_patterns": null,
+    "content": {
+      "files": [
+        {
+          "path": ".gitattributes",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "size": 1519
+        },
+        {
+          "path": "README.md",
+          "sha256": "afc4bf5f519438b221a84292979a9eac3de4b9726e5baaa82033c55f59f9f7a5",
+          "size": 10865
+        },
+        {
+          "path": "added_tokens.json",
+          "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+          "size": 4739
+        },
+        {
+          "path": "chat_template.json",
+          "sha256": "b585e3598909a5687f9f9d738d35223724dedef256b9b274e1cbfb32b13c74bf",
+          "size": 430
+        },
+        {
+          "path": "config.json",
+          "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+          "size": 3767
+        },
+        {
+          "path": "generation_config.json",
+          "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+          "size": 136
+        },
+        {
+          "path": "merges.txt",
+          "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "size": 466391
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3",
+          "size": 2029990624
+        },
+        {
+          "path": "onnx/decoder_model_merged.onnx",
+          "sha256": "2c8743f020606f401ffa0c0ec7a7055da6ad7518b981ecdb060b62da3a60ec45",
+          "size": 1450426001
+        },
+        {
+          "path": "onnx/decoder_model_merged_bnb4.onnx",
+          "sha256": "c20111c92ecee932e85de34e0afd9341f60bb210456bc5d8a4809c055dd5bc15",
+          "size": 206503532
+        },
+        {
+          "path": "onnx/decoder_model_merged_fp16.onnx",
+          "sha256": "ace259f4ff3a070cfcefc41c6b4ddaf52a5c1b988348004da13043ff4a6de5ae",
+          "size": 725489385
+        },
+        {
+          "path": "onnx/decoder_model_merged_int8.onnx",
+          "sha256": "7d0a356562c7e474012c5e383de58d44d487a517c04190d26e5891db86cb2b1f",
+          "size": 365039224
+        },
+        {
+          "path": "onnx/decoder_model_merged_q4.onnx",
+          "sha256": "69561703c23810bf58cd4fe81b2427df95339a5b55743f62d1e767bd4a83a1e2",
+          "size": 229119396
+        },
+        {
+          "path": "onnx/decoder_model_merged_q4f16.onnx",
+          "sha256": "6265f0aa571ad624f67b5f19b79f1562b4bfd4e6db812815c1794172985b3e5e",
+          "size": 205328508
+        },
+        {
+          "path": "onnx/decoder_model_merged_quantized.onnx",
+          "sha256": "a5aaa12d62d43a05a4a7456864c508d0b3c17c55a654c05fb568f6da0b7d212d",
+          "size": 365039344
+        },
+        {
+          "path": "onnx/decoder_model_merged_uint8.onnx",
+          "sha256": "a5aaa12d62d43a05a4a7456864c508d0b3c17c55a654c05fb568f6da0b7d212d",
+          "size": 365039344
+        },
+        {
+          "path": "onnx/embed_tokens.onnx",
+          "sha256": "4696831e7181d72fd7736b0c119cd53141a46c940ca24c03ce05ba623b402dd4",
+          "size": 189235499
+        },
+        {
+          "path": "onnx/embed_tokens_bnb4.onnx",
+          "sha256": "dc09c2b3264365dcc8de8cae7513b640a40624cd038ede20a0ffcac0f82ecb11",
+          "size": 189235518
+        },
+        {
+          "path": "onnx/embed_tokens_fp16.onnx",
+          "sha256": "bc9e790f2e90ebf3b1efe84ec82530d6c12e27b0a103703fe865a5faf24f2336",
+          "size": 94617986
+        },
+        {
+          "path": "onnx/embed_tokens_int8.onnx",
+          "sha256": "0e6d275190cd1cdf3339225b98b42116871ddc4e0c3210801f02bf2a1d2e164a",
+          "size": 47309344
+        },
+        {
+          "path": "onnx/embed_tokens_q4.onnx",
+          "sha256": "dc09c2b3264365dcc8de8cae7513b640a40624cd038ede20a0ffcac0f82ecb11",
+          "size": 189235518
+        },
+        {
+          "path": "onnx/embed_tokens_q4f16.onnx",
+          "sha256": "a330cc444671c47e6a2de559405404043b2a49b015188250eca8c0c88d263b73",
+          "size": 94618005
+        },
+        {
+          "path": "onnx/embed_tokens_quantized.onnx",
+          "sha256": "0e6d275190cd1cdf3339225b98b42116871ddc4e0c3210801f02bf2a1d2e164a",
+          "size": 47309344
+        },
+        {
+          "path": "onnx/embed_tokens_uint8.onnx",
+          "sha256": "0e6d275190cd1cdf3339225b98b42116871ddc4e0c3210801f02bf2a1d2e164a",
+          "size": 47309344
+        },
+        {
+          "path": "onnx/vision_encoder.onnx",
+          "sha256": "d4797cdad0ba1958e7dfcc5e074d0b02ae3c4df80cce17ecab282dde37e0ddc1",
+          "size": 393190822
+        },
+        {
+          "path": "onnx/vision_encoder_bnb4.onnx",
+          "sha256": "749b03c76adc0311fdc2d347ace3c9f78c792816e519c3e28a17f12f27cd496d",
+          "size": 60688904
+        },
+        {
+          "path": "onnx/vision_encoder_fp16.onnx",
+          "sha256": "9faa8f3b4a922514a2e7773f20e99fdf7dc7b4eeeeaca1fb82cf18f7945ca23a",
+          "size": 196731834
+        },
+        {
+          "path": "onnx/vision_encoder_int8.onnx",
+          "sha256": "d931eb204e21ab4d905d62976aeaefe20360076f52760ba55b84a5b35088284f",
+          "size": 98966476
+        },
+        {
+          "path": "onnx/vision_encoder_q4.onnx",
+          "sha256": "2fb71423919f04851bdac96588267e6a9db95903ca94fcd7b7a0f51b5cd53d8a",
+          "size": 66734064
+        },
+        {
+          "path": "onnx/vision_encoder_q4f16.onnx",
+          "sha256": "f7e811e4cef2c214c80ea7572eacb102ea396a881fb9170577b20c10fe4fa485",
+          "size": 57691749
+        },
+        {
+          "path": "onnx/vision_encoder_quantized.onnx",
+          "sha256": "8e8e2950e6837a71a3d972a14eb287d8875c4c2d5e8cfd6001bf185115295cdd",
+          "size": 98966521
+        },
+        {
+          "path": "onnx/vision_encoder_uint8.onnx",
+          "sha256": "8e8e2950e6837a71a3d972a14eb287d8875c4c2d5e8cfd6001bf185115295cdd",
+          "size": 98966521
+        },
+        {
+          "path": "preprocessor_config.json",
+          "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+          "size": 599
+        },
+        {
+          "path": "processor_config.json",
+          "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+          "size": 67
+        },
+        {
+          "path": "special_tokens_map.json",
+          "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+          "size": 868
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+          "size": 3548256
+        },
+        {
+          "path": "tokenizer_config.json",
+          "sha256": "dd9ce2ab89a3dd881bd9378f1a79b943a064b9275a7e1706d5b7b47b68977913",
+          "size": 28626
+        },
+        {
+          "path": "vocab.json",
+          "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "size": 800662
+        }
+      ],
+      "tree_sha256": "e88bdbdcf0921b4e9d365ab3211cc46524945f71a4a2810a1091556d489b237d"
+    },
+    "offline_main_ref_path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/refs/main",
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "repo_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "repo_type": "model",
+    "requested_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "resolved_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467"
+  }
+}

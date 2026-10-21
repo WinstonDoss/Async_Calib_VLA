@@ -1,0 +1,44 @@
+{
+  "complementary": [
+    {
+      "batch_size": 1,
+      "camera": "corner2",
+      "checkpoint_repo_id": "lerobot/smolvla_metaworld",
+      "checkpoint_revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+      "chunk_size": 50,
+      "device": "cuda",
+      "empty_cameras": 0,
+      "frozen_weights": true,
+      "heldout_episode_count": 30,
+      "heldout_success_count": 30,
+      "horizon": 500,
+      "n_action_steps": 50,
+      "num_steps": 10,
+      "task": "metaworld-button-press-topdown-v3",
+      "task_description": "Press a button from the top",
+      "temporal_delay_steps": 0,
+      "use_async_envs": false
+    }
+  ],
+  "primary": {
+    "batch_size": 1,
+    "camera": "corner2",
+    "checkpoint_repo_id": "lerobot/smolvla_metaworld",
+    "checkpoint_revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+    "chunk_size": 50,
+    "device": "cuda",
+    "empty_cameras": 0,
+    "frozen_weights": true,
+    "heldout_episode_count": 30,
+    "heldout_success_count": 30,
+    "horizon": 500,
+    "n_action_steps": 10,
+    "num_steps": 10,
+    "task": "metaworld-drawer-close-v3",
+    "task_description": "Push and close a drawer",
+    "temporal_delay_steps": 0,
+    "use_async_envs": false
+  },
+  "protocol_file": "protocol.json",
+  "run_id": "20261004Theldout01"
+}

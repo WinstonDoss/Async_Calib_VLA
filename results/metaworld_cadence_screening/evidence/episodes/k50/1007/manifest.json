@@ -1,0 +1,70 @@
+{
+  "cadence_contract_valid": true,
+  "camera_contract_valid": true,
+  "controller_wall_seconds": 1.4077869500033557,
+  "episode_length": 78,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.06439580043041404,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.9067517024564922,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.06257404831056763,
+      "success": 1.0,
+      "unscaled_reward": 10.0
+    },
+    "reward": 10.0,
+    "step": 78,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "4e44f4e53625585aa65e449e1b5a37d51bcb833c9ad4ce923d3257c5e4aa18d2",
+    "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+    "seed": 1007,
+    "state_shape": [
+      4
+    ]
+  },
+  "k": 50,
+  "latency_ms": [
+    611.1472831107676,
+    194.82122594490647
+  ],
+  "mean_latency_ms": 402.98425452783704,
+  "model_calls": 2,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and close a drawer"
+  },
+  "query_steps": [
+    0,
+    50
+  ],
+  "return": 19.33161591882306,
+  "seed": 1007,
+  "sources": {
+    "audit.json": "c327f358cc05a5dcc759f17fdffc3e17ef7e7e5de9e3733d103ad9e22c67219e",
+    "cadence.json": "46bf6f395d9fd724199ecf5b0884c257d7e430b3a49a191873aa54ee5816b9b5",
+    "steps.json": "32129a45d7b706b74e734ad2051b1d5cc72afc13c4a2ea1ed54b432873f97e30",
+    "upstream/eval_info.json": "ba7ab5877e2db450dc920aa81209bb0314e17ab1ff544acec69c4d38ef413637"
+  },
+  "success": true,
+  "total_inference_seconds": 0.8059685090556741,
+  "video_path": "artifacts/metaworld/cadence-screening/20261004Tcadence01/episodes/k50/1007/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+  "video_sha256": "54865b2ba9d74b40fcb47e7ff2c352be7715c7b43e0fa8971985bedd83e70864",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}
