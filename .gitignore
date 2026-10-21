@@ -14,3 +14,8 @@ __pycache__/
 
 # Local feature worktrees
 .worktrees/
+
+# Reproducible experiment inputs and raw outputs
+.cache/
+.external/
+artifacts/

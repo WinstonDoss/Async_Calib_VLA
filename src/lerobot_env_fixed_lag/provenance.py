@@ -12,6 +12,7 @@ _ROOT_SOURCE_NAMES = {
     ".gitignore",
     "README.md",
     "environment.yml",
+    "environment.metaworld.yml",
     "pyproject.toml",
 }
 _SOURCE_DIRECTORIES = ("src", "scripts", "tests")

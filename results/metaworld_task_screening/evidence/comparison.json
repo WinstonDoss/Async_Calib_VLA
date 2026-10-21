@@ -1,0 +1,3606 @@
+{
+  "run_id": "20261003Ttask-screen01",
+  "selection_uses_success_retries": false,
+  "tasks": [
+    {
+      "episode_count": 10,
+      "episode_lengths": [
+        500,
+        500,
+        74,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "episodes": [
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.13909181403724236,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.5621621357871796,
+              "is_success": 0.0,
+              "near_object": 0.13909181403724236,
+              "obj_to_target": 0.13909181403724236,
+              "success": 0.0,
+              "unscaled_reward": 5.6216213578717955
+            },
+            "reward": 5.6216213578717955,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "f07d8ea3cd529e36f5aa44790f979ae956313477d821af682730e439029b2a01",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1000,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 2663.9410704794363,
+          "seed": 1000,
+          "sources": {
+            "audit.json": "2cb88adde549ace4825e6068090de13a439df353162976625cf996b801b84f09",
+            "steps.json": "74fb4f8b5e9e9fd64dc6cb885d8640b0b9210e6a0ededac55e038b50cccacdb9",
+            "upstream/eval_info.json": "ff872c3d3f7c5ffef4870760aa8e7ea7447c02bd12e3f96c0767909200bcecc0"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1000/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "3ec998aaba4cb15c5c969939988097647dafe75ea0e405efc6d07e4d53fc3376",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.39274194300435344,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.05265408539719764,
+              "is_success": 0.0,
+              "near_object": 0.39274194300435344,
+              "obj_to_target": 0.39274194300435344,
+              "success": 0.0,
+              "unscaled_reward": 0.5265408539719764
+            },
+            "reward": 0.5265408539719764,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "c3324b27de59964734cafc0c441a39749ed5c70e39cc74055f71ca7de70035f9",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1001,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 498.83255753296345,
+          "seed": 1001,
+          "sources": {
+            "audit.json": "2f8f98193af3a8f2b7a1e7b1bea44f5c8beacd20c4d96c9aea2d094f5993a1a3",
+            "steps.json": "1834606611d4d19022d5b9b73de7d4f2bce96d26a8f25fa87070c29c8de00395",
+            "upstream/eval_info.json": "0974c8d7fc842f0994ef34f304166e9fe02550c4f92120a526610df2ce3af4ea"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1001/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "1d3ce02087905a8202d2cbdcc0fa38dff64f6e88e9859fabaeba2b22777f837e",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 74,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.04915932803755431,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.04915932803755431,
+              "obj_to_target": 0.04915932803755431,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 74,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "b39c373a521d1a9709bdcb1311052bbf54db2f52ba15ff335922e892c2cc2102",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1002,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 493.49319479786294,
+          "seed": 1002,
+          "sources": {
+            "audit.json": "66ccf588e6116305b779f396099c009d175e9b062232f6a7e898a092040184f6",
+            "steps.json": "d3bad4c1c4da2b99500a7e6ae882836e39e7086af48ea1014a9263d874920946",
+            "upstream/eval_info.json": "9dc9260468d5b95cd237a03cea687b245648d80b600ec41d6579f5eef65dbeb5"
+          },
+          "success": true,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1002/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "fb1fa2a6f505b97e6552add71ee7b429efb1820ba5aca78b651ad3e81b826abc",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.15297584817078314,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.4015880312122297,
+              "is_success": 0.0,
+              "near_object": 0.15297584817078314,
+              "obj_to_target": 0.15297584817078314,
+              "success": 0.0,
+              "unscaled_reward": 4.015880312122297
+            },
+            "reward": 4.015880312122297,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "5407fc4e71b294048256a5f1ac81c111978d2f41691f59c7e92d4699df25a32d",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1003,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 3037.4211790715926,
+          "seed": 1003,
+          "sources": {
+            "audit.json": "767102c78b7c6db61a0756cbfb3850b3032b9736e4b31c3a3e84ebc50c01bcfb",
+            "steps.json": "6763782ede21fde7f0f69b6430635bca545b1299cbc49dbfb9d0df976b27a80c",
+            "upstream/eval_info.json": "a035383e0fba117b1ae4bd7466d92e8dc7b28f358a9ad609c86bca936dedc573"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1003/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "c5d4f294eb379b2a6f88fb4778d1281906a2ff911db7f41e2ac9e3e8b8ff86c8",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.1467583760991349,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.4971099642686349,
+              "is_success": 0.0,
+              "near_object": 0.1467583760991349,
+              "obj_to_target": 0.1467583760991349,
+              "success": 0.0,
+              "unscaled_reward": 4.971099642686349
+            },
+            "reward": 4.971099642686349,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "68585047f6dd686fad9a8d8cf934f8df89dd46f97fc35ece71f56ec8b253a297",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1004,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 2915.407408944422,
+          "seed": 1004,
+          "sources": {
+            "audit.json": "632c24a2d063cb91bc828feab1fa0be6f67eb02dc95904615b5e0198599df8e5",
+            "steps.json": "243d247e619d989cc217f6d55a0c01c991ce95f72434f1918b1f7d9d91adafb8",
+            "upstream/eval_info.json": "bae5228a2bdca1b871538a2a59ca7262d292894aab48d9289919b13dbda901e2"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1004/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "c19b02662adf991ab9d8d4f884c0b4c89576bf2f36ee661188c44cdb143945c4",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.15298209140474137,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.5097766173255064,
+              "is_success": 0.0,
+              "near_object": 0.15298209140474137,
+              "obj_to_target": 0.15298209140474137,
+              "success": 0.0,
+              "unscaled_reward": 5.097766173255064
+            },
+            "reward": 5.097766173255064,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "cb19b380ca580ba38f1c2d9685c5644bb8ed1b875be7fc9ef15ce8fed9bc9af5",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1005,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 3019.053358704792,
+          "seed": 1005,
+          "sources": {
+            "audit.json": "504c6262d9e2aa3b7af14bb615e93fd078f3ad20b88c4788a6beec76be3e9652",
+            "steps.json": "1d0b901599004927c975f03acc8b4d5bd0e1508870714a8bb1a7f4f0ac243296",
+            "upstream/eval_info.json": "fcb8742ed92be8c363831d557777bd501b0669f91a454f99a1a10a6e18b350ad"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1005/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "25b2c7e4d324641b400def9aa2470e32ac75c904dfbf8f986df16a488cf0b4cc",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.19924221621339747,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.29483519184367085,
+              "is_success": 0.0,
+              "near_object": 0.19924221621339747,
+              "obj_to_target": 0.19924221621339747,
+              "success": 0.0,
+              "unscaled_reward": 2.9483519184367086
+            },
+            "reward": 2.9483519184367086,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "0554f74bd341061cf5af8d4f131fde37ddf97720ade3e790f2f5e5d1de921829",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1006,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 1901.5334385586739,
+          "seed": 1006,
+          "sources": {
+            "audit.json": "d88079a3d64fb8f9b42f62101de7a80460e6d912a91d23b73f017f6d9219838f",
+            "steps.json": "82cbda6c0140fbcb7805e0e1cd276386ed7ee5931665db154bee9e619ff0000d",
+            "upstream/eval_info.json": "2f2573090667ccab3b0326ae2a2349ce32b73ed3051590aec318fc70507ded25"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1006/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "8a115028c2c82758aa6d0d0e3ca34359e711d43246e869a5ee80c8b085b17748",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.22587206436320897,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.2412392409880721,
+              "is_success": 0.0,
+              "near_object": 0.22587206436320897,
+              "obj_to_target": 0.22587206436320897,
+              "success": 0.0,
+              "unscaled_reward": 2.412392409880721
+            },
+            "reward": 2.412392409880721,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "7a334ca3cfbeb45e74ff2a712321a7c16d100a4a8ecef9eff7b6a1bb9b19ea2e",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1007,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 2370.8308281735162,
+          "seed": 1007,
+          "sources": {
+            "audit.json": "7d2c40bc6ca9a53a2673c5508e49a45a6eace35f664bd99f50c7223d9c766774",
+            "steps.json": "74030a719146a91742c77a438de27edec2095c9a05d406e75030051d916744ba",
+            "upstream/eval_info.json": "d965f02ad49cbacdb834c568eb44247e6025f406979dc4d5da20ce09f8b14af2"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1007/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "6f58a08b2c21d0d0f31b1fc614540d8fee67243d3fdb8531983663d2ffdf8066",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.25999651223123077,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.12861539237344835,
+              "is_success": 0.0,
+              "near_object": 0.25999651223123077,
+              "obj_to_target": 0.25999651223123077,
+              "success": 0.0,
+              "unscaled_reward": 1.2861539237344835
+            },
+            "reward": 1.2861539237344835,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "29cf5ca69767963fa26e4d8ccc855a4bea04c6ee30bc9206416515b884d1d1a3",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1008,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 1469.9623133615555,
+          "seed": 1008,
+          "sources": {
+            "audit.json": "e9978fa350e47bdbfadd083d07e64994c77ef43e9367ab35c90a7c7c5b949d36",
+            "steps.json": "98d88dea68009ea1eae0baff0099a1bfbd4cacb4962f46161628f27748def574",
+            "upstream/eval_info.json": "daac138acf191d57ee48c7e47fdd96524c23592016a983f4115a6ae5deca826a"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1008/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "b369f2ce0422286caab15d46221dc956b2460d7e59cbf7bdefffc7f0ff52659e",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.10215647296624951,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8168914859160207,
+              "is_success": 0.0,
+              "near_object": 0.10215647296624951,
+              "obj_to_target": 0.10215647296624951,
+              "success": 0.0,
+              "unscaled_reward": 8.168914859160207
+            },
+            "reward": 8.168914859160207,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3457844e3572bf40f708c8882a66a8db7fbd00ab524ebd1812ec5875ec531ec7",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1009,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Reach a goal position"
+          },
+          "return": 3825.532222417893,
+          "seed": 1009,
+          "sources": {
+            "audit.json": "e3fb9a967d42f18816984c97d00d5a1f554feb2e42341b65ae97a0298834dc4e",
+            "steps.json": "9c19fa67b6e4150c7762e8b55ef840351172180b7f8b667252d315bf2f282a19",
+            "upstream/eval_info.json": "a34765a7d7c764e376457bfe1021d842597e5bd081b8c8a8ad91cf70dddb6531"
+          },
+          "success": false,
+          "task": "reach-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1009/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4",
+          "video_sha256": "84fc2a19b35b4fa7326ed396f75056dff745b992b5f5fe49b641742fa2c8c943",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "execution_errors": 0,
+      "max_episode_length": 500,
+      "mean_episode_length": 457.4,
+      "mean_return": 2219.600757204271,
+      "metrics_available": true,
+      "min_episode_length": 74,
+      "success_count": 1,
+      "success_rate": 0.1,
+      "task": "reach-v3",
+      "wilson_95": [
+        0.017876213095072896,
+        0.4041500267952385
+      ]
+    },
+    {
+      "episode_count": 10,
+      "episode_lengths": [
+        93,
+        99,
+        95,
+        500,
+        94,
+        500,
+        95,
+        95,
+        500,
+        97
+      ],
+      "episodes": [
+        {
+          "camera_contract_valid": true,
+          "episode_length": 93,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.499508614387226,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9968543049437297,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.0237449946920526,
+              "success": 1.0,
+              "unscaled_reward": 7.481814596654779
+            },
+            "reward": 7.481814596654779,
+            "step": 93,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "d821c664ea48912308023b17d8312e4ef40ec1adb52d7a6682dbab2f792a7083",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1000,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 263.9091963952892,
+          "seed": 1000,
+          "sources": {
+            "audit.json": "c36c0aa6bbdd0dd0108e80d52acba196e3e50302f485feb784ad3f46115eb340",
+            "steps.json": "286b2c695eee52de47dceb0c8d1865ffe2b190a9248c724d2ea578e35bd3cd84",
+            "upstream/eval_info.json": "2495fa53a6c3aaa1a43fe762e4b0231c5595aec8bc8ef7e40c332fda59f0e24d"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1000/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "9ce5da484f9f496cf15296a9c16fc5931d4bda16ccb7d97b6c3c1eb30ffd8970",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 99,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.33299110993040426,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9964083947558151,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.024002527740087154,
+              "success": 1.0,
+              "unscaled_reward": 6.646997523431097
+            },
+            "reward": 6.646997523431097,
+            "step": 99,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "bb82f03f2070c7be052ec2bbc5b7eec741a512b1e70f83eaec55199f98335571",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1001,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 223.8630522815875,
+          "seed": 1001,
+          "sources": {
+            "audit.json": "b0b7613906bcf026c74cd88d20e576c2467e3be3946ae251b375abd5724aa7fb",
+            "steps.json": "2c058f4fde935cba31d348c2e60637369f880516c52542875637312082c48a2f",
+            "upstream/eval_info.json": "9aff5830d0230cda1a1860d33ffe11c4d9054f6f9f7dc88b80210376f4425eac"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1001/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "488915bedcc4ff8b8f23711a890028baede8ce2ddbc8edb18cf652b5fe0fa979",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 95,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.7925464922010651,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9898045541766963,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.026766079988466585,
+              "success": 1.0,
+              "unscaled_reward": 8.911755231888808
+            },
+            "reward": 8.911755231888808,
+            "step": 95,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "6b845e141a6c9c8e9754e71034e7837bc90d0ffce88fb5687b1feaf8b364eed3",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1002,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 324.5027081262618,
+          "seed": 1002,
+          "sources": {
+            "audit.json": "f3f747e298e3139c69abb46801e434d3050b8747d8f303196f980384884ec97b",
+            "steps.json": "ef29b3f6e951aa22a657a7ede4a266f7a49869fc6ee65288126c9bf03816fc34",
+            "upstream/eval_info.json": "509f840b601e6bd0665ba38cf779eeff734e7bbae5917f21b735a1b93342a3c1"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1002/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "f7c16286dbdad9c983ed5240572133f38898417e1f12efa1030b0653eb6bf1cf",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.0206985148155205,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.1332889036987679,
+              "is_success": 0.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.1899999999999994,
+              "success": 0.0,
+              "unscaled_reward": 0.7699370925714419
+            },
+            "reward": 0.7699370925714419,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "a676503f1c86127eeb25b795e53cc75d178695c6e43d14b767a6bede28a61d7e",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1003,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 483.08128464745766,
+          "seed": 1003,
+          "sources": {
+            "audit.json": "37df7692844793592a75016f21be03fe03dfc0efd6a3e07ef3b68583c57e27b0",
+            "steps.json": "d253f8e45de3e52c850c98e14f12da7989203301e12dd04d2916f3094f009303",
+            "upstream/eval_info.json": "dd17a703f9db778af3207dcd8655defb5eaa96a9e81bc7697a3adc4e7fe134f3"
+          },
+          "success": false,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1003/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "4e5300aea77a3e1933657becc13645b640401cdc15f4301d95ad314af6a6d3cd",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 94,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.43894083368509423,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9938555224762017,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.025241910400004675,
+              "success": 1.0,
+              "unscaled_reward": 7.16398178080648
+            },
+            "reward": 7.16398178080648,
+            "step": 94,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "9377ec143e8c6d10e028132cf810c347b152b61cec410cc719a5d53778cb9f0d",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1004,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 244.7857742964548,
+          "seed": 1004,
+          "sources": {
+            "audit.json": "cc100e9e2f2743ee64423a095f2cee186c3c6b31b8346c0b83352d418773931a",
+            "steps.json": "ac1009102a78c69d9b3d98235e74b10158a43e8eced74c234334330c30a44857",
+            "upstream/eval_info.json": "e7c6c14416bac9eb92741bdf2557c15287c8ef600e3607f227513198347a1cd9"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1004/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "cccf1763c2e4a3a17e082f9aaf45b8323510bbb0cb110a6ca9779e30e91b9e9a",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.021539304999173902,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.1332889036987679,
+              "is_success": 0.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.1899999999999994,
+              "success": 0.0,
+              "unscaled_reward": 0.7741410434897089
+            },
+            "reward": 0.7741410434897089,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "522bb331b26e79fb2856d11315966aa16d79d9ba56da66592a5092a8eb3e43da",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1005,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 484.62003814266836,
+          "seed": 1005,
+          "sources": {
+            "audit.json": "5cd9405f249342e03c8c488565e4e923142606f50551445875fab0aca0f9b412",
+            "steps.json": "422ceb02821f6724b7b0011791cfa7bc62af3a75081880a561e9b610c2b59af0",
+            "upstream/eval_info.json": "d0c8a523e02bee71278023d4d4497504bedeb45b49eecaf04b042525d285a128"
+          },
+          "success": false,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1005/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "0fa157ff6ce92356c704412ac3441512599cbf1c92e42653d12a875c386f7a28",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 95,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.7798254552788376,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.983373761353929,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.028668549586578496,
+              "success": 1.0,
+              "unscaled_reward": 8.815996083163833
+            },
+            "reward": 8.815996083163833,
+            "step": 95,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "efe24b830805819e0188456bb8b86efdad70e48be67f5e611097ceeb3fd56b2a",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1006,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 370.84617095082444,
+          "seed": 1006,
+          "sources": {
+            "audit.json": "fd35cca5b2b71bf3ef6744cdce2a7cef8e0299c6ba3c16ca302e7a06ca561b2a",
+            "steps.json": "5ce4add7dbc1101c7dfdeeee118c214376a91c4d95dbd2e43b998ad403027496",
+            "upstream/eval_info.json": "6b5dcd659407fa9edd24a82841f81aaf4fa91bd433b653e4b41c0731826f8bd4"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1006/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "4d45a11e7d6df6ae00214699054ad5d57b7afc1ff3fde63eb7f87904af1ca88b",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 95,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.726501059403707,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9875668183010665,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.02748025901934259,
+              "success": 1.0,
+              "unscaled_reward": 8.570339388523868
+            },
+            "reward": 8.570339388523868,
+            "step": 95,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "198a8e71ac8de307b8b10662b9fff4c2f064752a10503fa767dc0d3ab8344058",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1007,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 357.1411792906175,
+          "seed": 1007,
+          "sources": {
+            "audit.json": "a11cd0d6153b5dcb00c66d44b6ee2a32dae4a44160c100958ab62eabfa7c5f52",
+            "steps.json": "f59b1c1dae4c184577784045fd47ee28f1447708152e6bf727e0180ae89ebc8f",
+            "upstream/eval_info.json": "2ea0c66a72e22cb868cc04c46a55a2fef370c63ec7122fc97bc81c3e7d9f7afc"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1007/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "fd588c46ba484ec8a0301ae148d08dd7d3a23f132bce411ecdffa36afb2a8d4b",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.029692652006091516,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.1332889036987679,
+              "is_success": 0.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.1899999999999994,
+              "success": 0.0,
+              "unscaled_reward": 0.814907778524297
+            },
+            "reward": 0.814907778524297,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "a6414a1ff5b894794102bbfa0d92c808a4e75fa50a683e2e3b477d03f39c7816",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1008,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 473.5999086671906,
+          "seed": 1008,
+          "sources": {
+            "audit.json": "a56add7a51344365370465a9d84a316e2edbd0165cbd9d496e0922dd6da1d2a9",
+            "steps.json": "82a976ea79bbbb280dd9d638cd290bfd22c46254a1a4bddd9106bf90bf165261",
+            "upstream/eval_info.json": "ffa32fcca514ce8d75af78d7b32afa04717d3eb9bf642779a4169aba171b2d9e"
+          },
+          "success": false,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1008/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "34b0008984ba4298294f194497215bb3b2bb2a8de43139cbb86a0f47139f17c6",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 97,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.5621684452630072,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9979677224402888,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.02300844450210049,
+              "success": 1.0,
+              "unscaled_reward": 7.800680838516481
+            },
+            "reward": 7.800680838516481,
+            "step": 97,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "9f009d86dc48b99fefe58d24ed86d3e0973efae106bc20fc2e2932f0663349ca",
+            "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+            "seed": 1009,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a drawer"
+          },
+          "return": 297.4860178753961,
+          "seed": 1009,
+          "sources": {
+            "audit.json": "2410c2374d39b252562a4fc9db486e3d530a160f96768b88b9ac38f499122aaa",
+            "steps.json": "adc1fc95cda8f5ba5dc1b86b24f4ddc76a4959d3879c2ea5f40bbd4429d078cf",
+            "upstream/eval_info.json": "13ef3f2d4ba99d1e172bf50d535fd1364983feb04111df44d21faeacf3fe1331"
+          },
+          "success": true,
+          "task": "drawer-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1009/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7598021c9f1e0d921af2755ea23336a2148edb1bfd973a9c0c25fb9fb00af993",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "execution_errors": 0,
+      "max_episode_length": 500,
+      "mean_episode_length": 216.8,
+      "mean_return": 352.3835330673748,
+      "metrics_available": true,
+      "min_episode_length": 93,
+      "success_count": 7,
+      "success_rate": 0.7,
+      "task": "drawer-open-v3",
+      "wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ]
+    },
+    {
+      "episode_count": 10,
+      "episode_lengths": [
+        79,
+        78,
+        78,
+        79,
+        84,
+        78,
+        80,
+        78,
+        77,
+        79
+      ],
+      "episodes": [
+        {
+          "camera_contract_valid": true,
+          "episode_length": 79,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.002356163924559951,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8867691095862306,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06401122288926496,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 79,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "c5aca801eabd00477ee9f12c0253a416f543081e534d9b74971dd33763875b28",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1000,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 14.038014709757894,
+          "seed": 1000,
+          "sources": {
+            "audit.json": "406a675aa4dd8f7b78b9a68ed6775615e64f73ce0b6eaba908d22ae7f515ca1b",
+            "steps.json": "be728af370d3315680c7f43f5f8437feb25b6ea43d330bb8852d7ee287f67621",
+            "upstream/eval_info.json": "08f7f935032e6ceadad0004cc29860f99e85e4d26b2680904374f2b2eea1e5ed"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1000/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "0c681b2eddd28a9239cc77cba3ce69f63758465b3bf4f137163db5ec5f275188",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.05853322893381119,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8791519723366021,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06453739746809932,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "d614c1f108fe76a4873ab372c7128d38f8e84389bc48f63ea0e6ee7e5c8fc226",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1001,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 23.733873080637366,
+          "seed": 1001,
+          "sources": {
+            "audit.json": "2150ee4d2040b63d785417540aaf87bc2aef3cc7b3c2fa11db4c9c508f628ea5",
+            "steps.json": "1911c95b947c39e7d9e9f0b4eb9e3484fe9300ad648444f32ee1906c81dfcd43",
+            "upstream/eval_info.json": "de17c35e5e4305e87490e0f6ecac1673d91ea9c6af5d948c3a72a5b27d50b754"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1001/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "1c7f5c91110c69a506dee586f71f7586831ba973cdfaddea17f1260244cf1df7",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 2.3805457605163838e-11,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8911287703062972,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06370519408719075,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "487f4542e30006117f64b2649358e8267bc2dc1c93438a7e38c2441987a5a527",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1002,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 11.548250183828955,
+          "seed": 1002,
+          "sources": {
+            "audit.json": "e055024d3fd8322968a7e2b7a1bf3f734aeda5e72368f1275e396569282faae4",
+            "steps.json": "3312bce953165f90f8c171603cd1bc12197664f0357ef5a5406935ab4b37179c",
+            "upstream/eval_info.json": "3abccb8abaa57e97bdcc112bacf772f61c4d44ae4ce1f4d2b32e6add72790965"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1002/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "a556229e15a6bec4982b2d89580ca0fa45c8400fb52c0e6b34570f392b238851",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 79,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 3.0756942237530893e-07,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9104811737657508,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06229477437049585,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 79,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "319f942001eb16948a4cb9360353aee68347982a8ea0684b0e23d56cacc6da1d",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1003,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 11.650591727390989,
+          "seed": 1003,
+          "sources": {
+            "audit.json": "7d533ab2f572411d3d490ebcf293189e3982d45741c38ac2f4a6518d8e421594",
+            "steps.json": "44bb10ebb5d910c91991faa35d2e18b2d50b7aa6264c6846afc877938c8ed0f0",
+            "upstream/eval_info.json": "d894cd299244849ee1ba59cac0de6a1383e612e01f518cd683d2cf001b0ee979"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1003/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "04b1994ca8bc697842c1d6f1c0274b08c3510e5175c6e760926bbc06cf2b0a94",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 84,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 2.8273112855726866e-13,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9124130663209585,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06214850318517444,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 84,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "c8b58a23ad2a72b5402604c8bf920d1a138214ab11cdac003df86573d6002218",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1004,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 11.662706726098223,
+          "seed": 1004,
+          "sources": {
+            "audit.json": "5a263d0e0bdbbec67fc51b0df7bfea988d011b6bedbc0a315d88af7f8f04f91e",
+            "steps.json": "1e9dcd829c322a2b78577cd07674fbb72bc72a9b721d610f19dad30f111239ac",
+            "upstream/eval_info.json": "400c7cf01ad6457eac416d389d8a6ece26dbf249396091b6609c8c46d6ca8820"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1004/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "fe0a291f6065dc28fa9807f2b991ddc0fae6c8e3cbeeb749108d88a8fa464c23",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 1.6782603523731415e-07,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8841228114202988,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06419520064559225,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "291e8d7a7d6b194ea581a2763522b44a9239b83248984b3dfad8dbb53cb69aca",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1005,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 11.624553017776819,
+          "seed": 1005,
+          "sources": {
+            "audit.json": "c73f9b3bb95b78a67791d52d7f30ff38eda052678a2d165d7732eb1ef51569c9",
+            "steps.json": "8e62f6f09713bd3068a204d436c2da72d080430275dc3ebe40553fafc7412276",
+            "upstream/eval_info.json": "1613e92fbc519cc72105787f366992b8bb7791cde4a71c3113d59012ec4bc84a"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1005/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "73a0802a5527f3bab4bc42fa0444deffb638d5ce1e5b809b7b6e70ae72c60790",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 80,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.000677749514579773,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9063305682749818,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06260533777036746,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 80,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "2c425c2f30effdb7ec5f73ab893e132ebd533cc171be50efa50bd0b148e95cb0",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1006,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 13.138111611847712,
+          "seed": 1006,
+          "sources": {
+            "audit.json": "b32109896107b98259d36e659fcdba619c96b52fd76819a6310149423bc5ba4f",
+            "steps.json": "fde6b867d5b63ac3d99b3362b630e0f38cad79f138c20e155051b34b0455b2e6",
+            "upstream/eval_info.json": "c19edd5a82a084ddbdba219b42b4ec2e0b04169559122cc8d6a5e9c22375a0ef"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1006/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "4bc2d056d8e716b4f3ccc51a845b8840fc94ed465f4df4fe672925c23ec657bb",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.06439580043041404,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9067517024564922,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06257404831056763,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "4e44f4e53625585aa65e449e1b5a37d51bcb833c9ad4ce923d3257c5e4aa18d2",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1007,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 19.33161591882306,
+          "seed": 1007,
+          "sources": {
+            "audit.json": "e66c0cf55aa7bbfd7220a13ace0ec9348a0950f73280a2a3d18c05ac7c0f494a",
+            "steps.json": "32129a45d7b706b74e734ad2051b1d5cc72afc13c4a2ea1ed54b432873f97e30",
+            "upstream/eval_info.json": "fe1960abe9d1f187b67945df6303541cc42f44ca242f754fe3b637d30be24756"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1007/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "54865b2ba9d74b40fcb47e7ff2c352be7715c7b43e0fa8971985bedd83e70864",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 77,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.2612973153591156,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8759181054897069,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06475778961594866,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 77,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "b83287f1312d4157a1d314ee62066272bc1cc7d66ebfcdd8bedd1d4e4610f257",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1008,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 45.72317875286985,
+          "seed": 1008,
+          "sources": {
+            "audit.json": "c124ddd8d74318cef5adf22add9c8f563939c495a3c13813f69a8b51045a821e",
+            "steps.json": "24d483449fb05773c62fc506249bf7dc7ebfa09f4bf9a3d2938d75ccb384ef37",
+            "upstream/eval_info.json": "04f54b67e262eaab4614b3744574e5b1e7e253c7b3b339eeea6a98126d3ba568"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1008/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "aa45fcc836f9c0a967c55a5a8302114a771a5f1159834c9344dc9b331bf9b6a6",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 79,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.0007667850004509091,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.9099812604516567,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.06233244246639475,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 79,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "b1ae18094227b4b8514fdbdbe0110caecb10219eb55801128b254c42933c5055",
+            "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+            "seed": 1009,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and close a drawer"
+          },
+          "return": 12.304185593898382,
+          "seed": 1009,
+          "sources": {
+            "audit.json": "f375ed92c9b9559006804d649cb3dcd6c6da475f6d972f1c9ddf13cf086956c5",
+            "steps.json": "dd2fc6627045a7a3f6ab6f744dd639989f3bb1e963276abddfc25d5a093e524a",
+            "upstream/eval_info.json": "5d9116cfb50ab9b721c608cd6024f5202294f77d56232ab750cc3558c42498aa"
+          },
+          "success": true,
+          "task": "drawer-close-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1009/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+          "video_sha256": "e7b1d68fff4c80e24c83a8d148de871e8cd96bf31d6e206b63de53894353ba7a",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "execution_errors": 0,
+      "max_episode_length": 84,
+      "mean_episode_length": 79.0,
+      "mean_return": 17.475508132292923,
+      "metrics_available": true,
+      "min_episode_length": 77,
+      "success_count": 10,
+      "success_rate": 1.0,
+      "task": "drawer-close-v3",
+      "wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ]
+    },
+    {
+      "episode_count": 10,
+      "episode_lengths": [
+        73,
+        61,
+        65,
+        71,
+        70,
+        69,
+        75,
+        69,
+        76,
+        74
+      ],
+      "episodes": [
+        {
+          "camera_contract_valid": true,
+          "episode_length": 73,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.8975218919546593,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7457511252009948,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.023197963079803374,
+              "success": 1.0,
+              "unscaled_reward": 3.2550112463208327
+            },
+            "reward": 3.2550112463208327,
+            "step": 73,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "e2d7df574300a07bec131938ae9800a00be8feb9eff204d7f2a37411a996be4c",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1000,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 151.41438692130959,
+          "seed": 1000,
+          "sources": {
+            "audit.json": "8e2c0aad834be0a7a2fee2f0ff2fc7d4dba088e1ff477b8a579cfff754d2500a",
+            "steps.json": "88a1f567c523a7ec71deb7422171c5aeb59b2b8d42422d4cbdc61de1bea2a7e7",
+            "upstream/eval_info.json": "f059006e415cafb38e8574107cd9932e6bc98e4a3258aa24c4758146a2f99aa1"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1000/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "8280a103cfbf36bb48e34415d18da9ed367b43b14d08cf79974e7193ca785710",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 61,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9183010355462251,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7514580647633842,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.02292411333779143,
+              "success": 1.0,
+              "unscaled_reward": 3.3090797032426322
+            },
+            "reward": 3.3090797032426322,
+            "step": 61,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "306fbf5b3d49adc186722fb66002cd062c54d6941ad1ce40bd0eadf9d3d60c6c",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1001,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 124.8511703016131,
+          "seed": 1001,
+          "sources": {
+            "audit.json": "f151ea76e939083305925942777ba3f46ed7fb06094f4278bf1145df135a366b",
+            "steps.json": "75d689dde711b7de628ba20c4e0ec59b66df9b18cb8fae59094d9e0cb23ee518",
+            "upstream/eval_info.json": "36c6438960ffd6b46621b3e189d12a7e4e956c16a19406597d06c30911bc61fc"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1001/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "3fb61b328bf671484bf4655343eba2d2596f664cb296d5a8e62b412c0e24d660",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 65,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.8920836424814602,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7527201182914628,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.022863553241627477,
+              "success": 1.0,
+              "unscaled_reward": 3.240562920584096
+            },
+            "reward": 3.240562920584096,
+            "step": 65,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "7a14577e34cda51d060df88027d76310ef960b09321947a20a2a4d3391e8ba00",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1002,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 129.95331512917997,
+          "seed": 1002,
+          "sources": {
+            "audit.json": "844dfe89410c8718a5605290ae43e6c8f0911b0a8d5d9dab9d2bba2e6ed72763",
+            "steps.json": "d6ac77f59c1374830440a1e04ff9e8367d9645d798cec390b4043ca7f6843772",
+            "upstream/eval_info.json": "7bf71949ca5b67abe0ce1d1fd1026193a3f3bd8fb0905640211294edf605178a"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1002/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "4abe78fb4a1479896843cdf3dbc68d0c7f01f56c1609ecd1df2d9a9377f42f08",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 71,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9812217836357692,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7774732330940203,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02167395497725544,
+              "success": 1.0,
+              "unscaled_reward": 3.4693860677585038
+            },
+            "reward": 3.4693860677585038,
+            "step": 71,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "f0ae62ba7dbecccc60e0c665e3d1def4e65ff8fe008375133d5fd7dd12a1abbd",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1003,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 154.41781233524955,
+          "seed": 1003,
+          "sources": {
+            "audit.json": "65801cbd420306dd68c2608c3d80b4322aaaca4d92d82b79522c0389aaa1a364",
+            "steps.json": "31daea00fc7a890154c1b6b9e2871238cd3e049fd9d9076790a68fa0cbf7c1c0",
+            "upstream/eval_info.json": "6474f069210a248951dee3ce2ee3c0a5b9fbe423639d38e5773e18ef812f15c5"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1003/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "07f7a5cfe761ec4203c2b4ab7d5ab3d11e2e5b6d351d8d32db4910266adbd75e",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 70,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9674019633384172,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7666779587684039,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022193393906068642,
+              "success": 1.0,
+              "unscaled_reward": 3.4348114850094906
+            },
+            "reward": 3.4348114850094906,
+            "step": 70,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3553c6d99184b88b1572ce5d965606cb9bb526ee28aaa2511d0b7bc1eb5ff07b",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1004,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 146.59378278265032,
+          "seed": 1004,
+          "sources": {
+            "audit.json": "47897b7a5595d2ec7f91e717c48f9ea6927f5bc374d140751d60552640da2806",
+            "steps.json": "88d9cc1fea702f434de9884a06036083841edab9b02e40f247164a95fe3efa31",
+            "upstream/eval_info.json": "67a80a54b6f33a69a387db33ac9611e2a30f973acbaf3f76d3444e09ed81f9e8"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1004/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "f0bd87c4f51f70eea3e9fc4b8875071c81fd6774529ff44081a649921156a480",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 69,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9376877541542095,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.753050577440509,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.022847695712853916,
+              "success": 1.0,
+              "unscaled_reward": 3.3595447465435613
+            },
+            "reward": 3.3595447465435613,
+            "step": 69,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "ef46d76748f1f49655dd1585c88d06ca4cf4bb621c717ac3b191c0a3f9749be1",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1005,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 134.86885680763652,
+          "seed": 1005,
+          "sources": {
+            "audit.json": "21d79a4318ea8e3909e9dae5610d2bc71f5c1fcaab3fa8ff1cce440de12e360e",
+            "steps.json": "23c47807e48bdcee3b47be404a7356e7e0b4bdbe7fa825c78292b25c61dab2ba",
+            "upstream/eval_info.json": "604e6496e2c8722a7ac9065bc98e9dc8b21ccb0c116f59d4b17f3e270f1293ea"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1005/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "c4837f87dbfa46b594d3de524fe880a4e79e8b6324e0e9529cc26eac2a54a464",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 75,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9725911782473645,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7508684580579812,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022952405357089256,
+              "success": 1.0,
+              "unscaled_reward": 3.448055707563445
+            },
+            "reward": 3.448055707563445,
+            "step": 75,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "04fbd0a2ba31f53056f3a8372f5f0208687d0343ffed1242c97d34fad5f3b1d1",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1006,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 158.99385837446516,
+          "seed": 1006,
+          "sources": {
+            "audit.json": "1c508ea255a392f2d312ed4ed9730a46ae4099faba57437af7bb7609cc33d792",
+            "steps.json": "38716d2e72103a922be21895b4004473ea9eb338aa510952ddb1c6ee95d98c84",
+            "upstream/eval_info.json": "23ca67cba0c52ecdc5d16488cbee6874f1a616f3d5fcca11309523800c3d41f5"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1006/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "1dbb1f01a0b9077b9fa86dc566e3c04daab9c8b3496e038558c9c8dca4efb0a5",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 69,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9605772821843522,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7647479607347503,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022286129134996474,
+              "success": 1.0,
+              "unscaled_reward": 3.4176691387972555
+            },
+            "reward": 3.4176691387972555,
+            "step": 69,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "275c6862fdf353a6d754568264bcb07c3bd88520eec78936be796137f240001c",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1007,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 147.09838610059958,
+          "seed": 1007,
+          "sources": {
+            "audit.json": "b0c61a652e239c0cc535ff6e14dbea4b1ba9acae3d5d74064c09ca31492c4ec4",
+            "steps.json": "cd35af6182f25388ad369ea02e4963cacb8a30e93df2ca61c6ef208301242f76",
+            "upstream/eval_info.json": "eddd5b5de94ded0b11180fdf6c903fa9259d37913d31e92490e120eb235d060b"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1007/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "7bc5e8301c236feab4c491221adf0bee2d5d30819ed5b21a58713fc202d5e16a",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 76,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 1.0,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.75908102166578,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.022558267375076352,
+              "success": 1.0,
+              "unscaled_reward": 7.3117900180768345
+            },
+            "reward": 7.3117900180768345,
+            "step": 76,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "5eddc67d8bc5ddd899512360e4d16c64fea772c0d81d4f41c5fe0e5244b52b4e",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1008,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 178.39210336146016,
+          "seed": 1008,
+          "sources": {
+            "audit.json": "5cba004d99f24f39f02718188438bbb17ce14c82e6746db5740ab01de08b89d3",
+            "steps.json": "d14146819319a9f423ef804673a61e030873c9e022d7f2a5168764e7d5907c1a",
+            "upstream/eval_info.json": "a150ce97d68d45c2e6a55293cb7206f64460779d03d2cc1b89cf20f5541517ab"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1008/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "d6731bfbcdb63f63fd6814f84abae8743e0afed69d608bd176c09871cdd61860",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 74,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9930206181100989,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7506464224714362,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.02296305959154893,
+              "success": 1.0,
+              "unscaled_reward": 7.2524840692891965
+            },
+            "reward": 7.2524840692891965,
+            "step": 74,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3e79527d504d39be9745220ff536ba6997f426936dc9c700f0d0fe7662d2300d",
+            "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+            "seed": 1009,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Press a button from the top"
+          },
+          "return": 171.12230719271614,
+          "seed": 1009,
+          "sources": {
+            "audit.json": "89c01918b47bbc07b2a710111afaba2a0f4dcfdd846557df5d01f033598c9440",
+            "steps.json": "773595e032d26fe8711ed5d81d8e267c437bf5705fb3fdbfaed75e92d59fb369",
+            "upstream/eval_info.json": "d2fd52e492f717011b079745493785523e61fb8fe69c8fdf08ce3eb86f26353a"
+          },
+          "success": true,
+          "task": "button-press-topdown-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1009/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+          "video_sha256": "3edf6270838cb4f64867cad44264a7e8c69d213f30f476970a8025fdbe0349ff",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "execution_errors": 0,
+      "max_episode_length": 76,
+      "mean_episode_length": 70.3,
+      "mean_return": 149.770597930688,
+      "metrics_available": true,
+      "min_episode_length": 61,
+      "success_count": 10,
+      "success_rate": 1.0,
+      "task": "button-press-topdown-v3",
+      "wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ]
+    },
+    {
+      "episode_count": 10,
+      "episode_lengths": [
+        500,
+        78,
+        72,
+        80,
+        73,
+        78,
+        71,
+        500,
+        79,
+        73
+      ],
+      "episodes": [
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9940769076347351,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.6716108220505976,
+              "is_success": 0.0,
+              "near_object": 0.035031758370372285,
+              "obj_to_target": 0.0,
+              "success": 0.0,
+              "unscaled_reward": 5.442935471651644
+            },
+            "reward": 5.442935471651644,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "38da95bdad8d50b9a44d5edae6f6b16c215a52f768478742c8a435067642c851",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1000,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 2592.7417937012115,
+          "seed": 1000,
+          "sources": {
+            "audit.json": "90449298cd5762155a21bd06b09dfdd49a701b3efcf8bd13f388cb91d63a68e8",
+            "steps.json": "4fe02ff17b84afccdf0bca482232ef39846466cb8e4ab4da5b664c6e77e9389a",
+            "upstream/eval_info.json": "093374773ab5edd3ac0cf816c7ce2d762435c598a7517de4426b0aff93a251f7"
+          },
+          "success": false,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1000/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "f09a851c5ac55463ac1de1549484d0aacccab50c3c735d09a46ea7a3a828f2cb",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9852199554443359,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7997323767997617,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "306ee1cfa1957daf06b162f8f3aca5e41ac4383f53708eef3718f434e65d4f90",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1001,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 287.1810630731241,
+          "seed": 1001,
+          "sources": {
+            "audit.json": "fdfbceb0e97b66612516af1f3acc1e84d218591eed13a2b819322bc8f64f37bd",
+            "steps.json": "2adda1fc59748d9aceeb2a0d2909b1286a6c4326f16638ba0d94dd35935c61f2",
+            "upstream/eval_info.json": "d9c87d800b644ab4e9b45c990a5f7783a5a1dba29734e9eb7e552361a5013c7a"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1001/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5eeb6403b8364813e6a495d037fe884ea1054ae2d34b7befbe3793195f0962ec",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 72,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9993539452552795,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8087372840061233,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 72,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "86694e7bd346d6c0aeaf813c666e4b14b7b1e22125572d3e4cf5b5dd27df181a",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1002,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 264.39718932771007,
+          "seed": 1002,
+          "sources": {
+            "audit.json": "05a63fa86c8703a87377ed45ee1c1a16bf9cdd421bfdc5af57b8220289198a20",
+            "steps.json": "a5b72f78a25c9cfbf26e9bd94198c4ada93529007b2deb41d8fd77a112c5bd1f",
+            "upstream/eval_info.json": "7f04b073c44e991682162e4340e3410a91693c85c965ced874e3fecb79ec86a6"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1002/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "3c650377c37436b24bd8bcea458037f332f4929e76ffb1da941b86335ceb7d99",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 80,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.994539201259613,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8005808271579073,
+              "is_success": 1.0,
+              "near_object": 0.9998638210353237,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 80,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "df7464b4ed46f4cc7a3f36c375a6f7d1dfb9802fe3b0e421c00244d5d3adc186",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1003,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 269.26595894926083,
+          "seed": 1003,
+          "sources": {
+            "audit.json": "71ab389ad92955ac4cab932cd868b15db3eca69fe2f6c8c0201eaaf704f2a419",
+            "steps.json": "01b5a90191525ed550e8421e72c143dd90280a3934ab35b04a3b5176dc3ae618",
+            "upstream/eval_info.json": "e126d41bd529d4894e4a1a8aa5bf92bd0efd1ecd3027c795cb73787420c80c5c"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1003/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "bc16b21b5e1aa642fd5c57698f95018f6b7aa7de3f22522f8d1135d63f2795a9",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 73,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9970143437385559,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7890334537959423,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 73,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "1d39fcfda9c985c5c5e035fa0026f791f561ecf474763933b42bc680155dd1b6",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1004,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 258.95987788694214,
+          "seed": 1004,
+          "sources": {
+            "audit.json": "a4182820489d896c076859f562e3b5903dac631e3757031eb9e618dcf5fa0348",
+            "steps.json": "1fbfd3f7e606d138c6e062c6aa6d5233bf81e96d364b4ea5c5d3fdfb0a72d268",
+            "upstream/eval_info.json": "57fd0d0ca80474d6450d3cbaf19246cd5edb1d73c512b5548094ee2cb80312ed"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1004/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "582795814c40518d01e198ef539a152ab37818033f4eca443fe273d75bd010d6",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 78,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 1.0,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8066866648789048,
+              "is_success": 1.0,
+              "near_object": 0.9967605777182695,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 78,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "3f8fadc6bfacdc91f560f9bc826f9f4bb2bccc21b92fd965ce7180d41fe58426",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1005,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 267.5278797841398,
+          "seed": 1005,
+          "sources": {
+            "audit.json": "ce5c61b1ba4f982a5dacbf5672d0ba2b0fcc9cf3df0830060ca1dbf3b56b0b29",
+            "steps.json": "01345051c1c7760d71f7fb50b98a1f7fe2eeb9f10e2db8fb1726c495509bd039",
+            "upstream/eval_info.json": "464dfcf135e619d671b5189c63bf64c3d8f7b708dcac94b992caa1217b820fc2"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1005/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "2c6def441dcb4685acba70a0bdde61f723591d98b2f082be5c8a2e38f25c76e2",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 71,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9902944564819336,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.8031136398551784,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 71,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "1d95e1daf990c23ef679a653bab8a59e5071815747f6de3e7bce13eb0e6cc77a",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1006,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 255.9867651719128,
+          "seed": 1006,
+          "sources": {
+            "audit.json": "a7192a61e07423b7e6f27b4f72a54744839c099deec30986319fb0532a796b3c",
+            "steps.json": "a4169f4b56c09ef54266457d361234d869c76e006ced0893f84daa36a722cfbf",
+            "upstream/eval_info.json": "d5b0010de75c64dd44d536b946240d844757d18979a51f5a7fb12c3271b02c45"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1006/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "2f2377fab3aa2296734fcb5e602ede64159c9f2a86462f3b9adaaeabf9047e83",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9769895076751709,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.3777303197859142,
+              "is_success": 0.0,
+              "near_object": 0.05553494419467284,
+              "obj_to_target": 0.0,
+              "success": 0.0,
+              "unscaled_reward": 3.132767358839249
+            },
+            "reward": 3.132767358839249,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "2510653e0ccf5de253a32eb26a03c57628ee2decae48d5caf097d92cf8332941",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1007,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 1571.4673189722214,
+          "seed": 1007,
+          "sources": {
+            "audit.json": "0274d617436327dfc2d48ddd0e304de23a805e748514471dd59afa5c27ef8ce3",
+            "steps.json": "1892c296aa907b60f9dd68e4a2a46df4728e9855c3ab98a07ef82a0e6c66080c",
+            "upstream/eval_info.json": "166a5dec81430a0b0e5740ae23be3ba0cd4fc3672b915828a4e261968d80f2ae"
+          },
+          "success": false,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1007/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "48e7269ea4652ede112f5de618196a55fe8b309ff378ed0bb7ccd235e4fce595",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 79,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9766829013824463,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7978603234877564,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 79,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "73c880837a15ec23ab64a9907ca3c2cc4f802600152852315fc39fb02e7a761e",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1008,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 261.04296349373226,
+          "seed": 1008,
+          "sources": {
+            "audit.json": "541357bc1cbca30428311f64d1411542ad78cd8945e3309d6b25d228ebc0d70b",
+            "steps.json": "a5d9dad9bb7428bbf2cdc2dfc3354b4282001c09d1f86f74b590b56c29d3cd57",
+            "upstream/eval_info.json": "c318a729ebac2adcf9a61245a8aed33a268eb7b16ba3258bf224d42fed2301d5"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1008/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "ec7e0d18c6ef846ed414464f7dc7f7cee97524962c7bba97ed69cc3e49eb3e42",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 73,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.986015796661377,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.7906702168696162,
+              "is_success": 1.0,
+              "near_object": 1.0,
+              "obj_to_target": 0.0,
+              "success": 1.0,
+              "unscaled_reward": 10.0
+            },
+            "reward": 10.0,
+            "step": 73,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "5989ba5942527dbdec491c772d8454c8d78189dfdff71bae0451744b42670863",
+            "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+            "seed": 1009,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Open a door with a revolving joint"
+          },
+          "return": 256.92991197974254,
+          "seed": 1009,
+          "sources": {
+            "audit.json": "6dd06dab0dd2b2b978738a40d988dd6932d8d22ba1b1bd0ea3a5997c081fc9c9",
+            "steps.json": "970de569121ad99d72b8f834208341028d0a87b60a3b3c0895774c1d442d64c8",
+            "upstream/eval_info.json": "bc42419e94d4cb379684664396a51dcd61924a1f314b50c21daacb21ebc86626"
+          },
+          "success": true,
+          "task": "door-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1009/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "98c6d0bade151dcc49978744e9a64c219ecb50d155f3720dbf394ee7f6d6386c",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "execution_errors": 0,
+      "max_episode_length": 500,
+      "mean_episode_length": 160.4,
+      "mean_return": 628.5500722339997,
+      "metrics_available": true,
+      "min_episode_length": 71,
+      "success_count": 8,
+      "success_rate": 0.8,
+      "task": "door-open-v3",
+      "wilson_95": [
+        0.49016247153664183,
+        0.9433178485456247
+      ]
+    },
+    {
+      "episode_count": 10,
+      "episode_lengths": [
+        91,
+        85,
+        91,
+        107,
+        500,
+        111,
+        89,
+        94,
+        120,
+        500
+      ],
+      "episodes": [
+        {
+          "camera_contract_valid": true,
+          "episode_length": 91,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.9009231061741686,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.04297391102184922,
+              "success": 1.0,
+              "unscaled_reward": 9.009231061741685
+            },
+            "reward": 9.009231061741685,
+            "step": 91,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "f9b60354079d4a1ace6c8f5f9c8802301dacdfff9a9266b7ea1bed976d954ffb",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1000,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 113.13775478782063,
+          "seed": 1000,
+          "sources": {
+            "audit.json": "fb08213932e0fef36bebdb5e57a10c2e97a89d6fafc66bbd787e267078955762",
+            "steps.json": "f0de6d6f812e8254e51b563b1fc415c043748f5ac64aee7801c22f4fcacad679",
+            "upstream/eval_info.json": "be204889b97547022951d0f7ebbd69afbec5192d01ebf8a0db5362b6a981a337"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1000/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "639042efeabc365e6a6a124f819332dc0cdf16f8ed6720a94b3ca3016e59638c",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 85,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.1987697602211959,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.04058646049397782,
+              "success": 1.0,
+              "unscaled_reward": 1.9876976022119592
+            },
+            "reward": 1.9876976022119592,
+            "step": 85,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "f585a54b0a3e9390c375ce0b49e36c5de0945d272c4059df94f674179df73616",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1001,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 59.666338491482655,
+          "seed": 1001,
+          "sources": {
+            "audit.json": "40d175c723eea7f120b10e085c0e7e7999fc4495b1d0a0817607a2281703700b",
+            "steps.json": "1daa1f4ac74f927cbcc715cec030edfa39090e5b8e7e626d9f9ce5b7b30364a0",
+            "upstream/eval_info.json": "1f52302eea4e1a76d5f460ff30822008e7c9e58f2808abfbb25bb6a99f7c838e"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1001/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "0e8b8271af856daffafb5bc59293cb0069a6f61377708482a85465a67f7afa03",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 91,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.297013794251234,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.04338395741319581,
+              "success": 1.0,
+              "unscaled_reward": 2.9701379425123404
+            },
+            "reward": 2.9701379425123404,
+            "step": 91,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "e4af5e3280e7bbc80d6f6dd890cecbdfd8b0cd6eade3630f90e588f4e30b43ed",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1002,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 74.0234419779957,
+          "seed": 1002,
+          "sources": {
+            "audit.json": "e037fec3155e95a9eb91e214732691b04b95739625f8b2c0ccd2732a6b61b60b",
+            "steps.json": "3d04cfd7d73770a39437e61ad6381f9b4310f2366ae476f9cc51e359cd70a5d6",
+            "upstream/eval_info.json": "46518ed078d0af3ce514827a0f538d97004e917d5fdbd0ffc5a82c50867a379f"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1002/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "6d5bcd0a9ad2ed3f1f40e43cf15219714c727fd81bfa463773ecf21d05be0edf",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 107,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.33168091635586994,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.04540251486262195,
+              "success": 1.0,
+              "unscaled_reward": 3.3168091635587
+            },
+            "reward": 3.3168091635587,
+            "step": 107,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "bda6fc71db8b818999a013256aa3c30e0946e3eb76c06b26391ff8413fd95bf3",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1003,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 3,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 78.35391042555764,
+          "seed": 1003,
+          "sources": {
+            "audit.json": "81e7594bf83c20c31926e3f3d39de08af0d4676e64d2227bb4953bffc031a106",
+            "steps.json": "0ffec3efdf2e3070e314e86db898d757db0f0f31d969463f7e08118c93b31f8e",
+            "upstream/eval_info.json": "d9eea13276546e5d9f72091f5815c5592f548b799bc8101052bc2b6308d951c7"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1003/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "26b0ece2c5af680d069523d8bca124e1a91d9e3da4eab846de378f874c9c9deb",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.027489545219914577,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.06476683937823838,
+              "is_success": 0.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.24000000000000002,
+              "success": 0.0,
+              "unscaled_reward": 0.19678273559745105
+            },
+            "reward": 0.19678273559745105,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "6c182b272f87fbde42cbf75d7d4c202ac26ccb87730e02a16190b0bc16737a79",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1004,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 129.14164972204173,
+          "seed": 1004,
+          "sources": {
+            "audit.json": "432ee65836ec91e03767d6e3bc2fbfce47772c995e78c8eb7fbb2bd4596a5cd8",
+            "steps.json": "d3632399b67bf1f624a204f1e08dae0b8b536b0aa8570636d85d23c2e007b1f4",
+            "upstream/eval_info.json": "c58419090ea9198a1b52a8c50a2497d58bf63e05b8626e7d72e983b54b0f6de9"
+          },
+          "success": false,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1004/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "368bbec5f95859f8a19509a0d1de1b6d0c0184ff874b25ecedae6c6cefa26a77",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 111,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.5020720909384504,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.04436348852220395,
+              "success": 1.0,
+              "unscaled_reward": 5.020720909384504
+            },
+            "reward": 5.020720909384504,
+            "step": 111,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "853178519970eb67fe15714ca0e5e2a6bb712474636ff60a7ea5c26248123aac",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1005,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 3,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 99.0925210769455,
+          "seed": 1005,
+          "sources": {
+            "audit.json": "5fd23005cc74351565915970f02254fbec5820ab99ac78666fb15e0183518c8e",
+            "steps.json": "037748f3de258513b3f4e74f8ed70a217274856e052d6be54dc68353d560fce6",
+            "upstream/eval_info.json": "56548fb408a97ef0c0e1b4cf9e0a8c2c235515bb2ae002bb1ce0428db81decae"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1005/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "87555e0807ea5fd16d724c2598bae60983beb3965bdbc85df6abafbc06693a72",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 89,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.3512169323236616,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.049942950870510955,
+              "success": 1.0,
+              "unscaled_reward": 3.512169323236616
+            },
+            "reward": 3.512169323236616,
+            "step": 89,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "b1bfcba5cfb1006142214942110b5ee652c7be1450b8e1b1dd357f0fbd8f5a83",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1006,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 76.64954962697897,
+          "seed": 1006,
+          "sources": {
+            "audit.json": "b0e6f04baa8bec36b3c2e6deece52a472fca56cffde3fb8dd1f9f2abeb53144a",
+            "steps.json": "9fa3159b757fc6e3907685688144f8bfa20b1a34955140fcb6616206111b8294",
+            "upstream/eval_info.json": "bf34ef3e5b1b5401cb3bfdc00f0da9c3e645a0bb86b4fab550a261ba8dbec6fe"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1006/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "681106ae2eacf1036b9a9b944e3fbcb75a4930abcd91d9dfb8a1956fcb503f28",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 94,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.49157564651642843,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.04879668309089544,
+              "success": 1.0,
+              "unscaled_reward": 4.915756465164284
+            },
+            "reward": 4.915756465164284,
+            "step": 94,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "759d6f70cd25e53c852b38b2350c51b475230d3a2471e34790a55f61f531f768",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1007,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 2,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 89.57838312192992,
+          "seed": 1007,
+          "sources": {
+            "audit.json": "121543d7c3b76da6c61297121fe47d9a9d7ac86f5681c197261b66302336bf61",
+            "steps.json": "474bb9a5eec4e186b3b91144482d5c29c942fa1913a902a9ba8be1ac70fb085d",
+            "upstream/eval_info.json": "f74688c28812482f600735d69174f5eb8e8d031680b9a4b5154a404c2739e0e9"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1007/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "5ab4964bcc7601be46a241383a7049db8812daa1600c6bb5f9ef18c47643c843",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 120,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.4694268711887129,
+              "grasp_success": 1.0,
+              "in_place_reward": 1.0,
+              "is_success": 1.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.040294122748583516,
+              "success": 1.0,
+              "unscaled_reward": 4.694268711887129
+            },
+            "reward": 4.694268711887129,
+            "step": 120,
+            "terminated": true,
+            "truncated": false
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "87a1cd3cef201575f0e5c34aebbee280ae969140d254feddd2675581e417b84e",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1008,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 3,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 100.00305924738326,
+          "seed": 1008,
+          "sources": {
+            "audit.json": "0bf52536064d66f6e6b25f4e8ba384268bff583296d3713f43501d2ddac12755",
+            "steps.json": "2ca339010e98a8fa311d384e57e2953dca0674b04d02bc2aa61f18fa5e1079c6",
+            "upstream/eval_info.json": "092b16b2a2eba8505f2fa72a8afa923fc99e6c8456970c952d9b7d42a2801714"
+          },
+          "success": true,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1008/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "a5d512d5f863a67316c38a1d171356f9bc61955c56d924c348ee69838c79f5c2",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        },
+        {
+          "camera_contract_valid": true,
+          "episode_length": 500,
+          "errors": [],
+          "execution_succeeded": true,
+          "final_step": {
+            "info": {
+              "done": 0.0,
+              "grasp_reward": 0.032624956711489975,
+              "grasp_success": 1.0,
+              "in_place_reward": 0.06476683937823838,
+              "is_success": 0.0,
+              "near_object": 0.0,
+              "obj_to_target": 0.24,
+              "success": 0.0,
+              "unscaled_reward": 0.2217718692692971
+            },
+            "reward": 0.2217718692692971,
+            "step": 500,
+            "terminated": false,
+            "truncated": true
+          },
+          "initial_observation": {
+            "effective_horizon": 500,
+            "image_shape": [
+              480,
+              480,
+              3
+            ],
+            "initial_image_sha256": "e74d5990e38f958fe9a2a507bf667e2870906b6d4d37e9c8d0dd37b3b0b78a90",
+            "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+            "seed": 1009,
+            "state_shape": [
+              4
+            ]
+          },
+          "model_calls": 10,
+          "prompt": {
+            "source": "task_description",
+            "task_id_passed_to_model": false,
+            "text": "Push and open a window"
+          },
+          "return": 141.5874234330802,
+          "seed": 1009,
+          "sources": {
+            "audit.json": "3bea3d197512e2d30d3a599bb1d8e15b85d53cf9d4dda102d314d30b6e4827a2",
+            "steps.json": "be1e2cb8f33ac847ee81485752ab97b482ca92d206f489c78eba1a73ba457a11",
+            "upstream/eval_info.json": "e047d39b001d40e596850701f77a993251ca148deaf6bb30ee2104181017e495"
+          },
+          "success": false,
+          "task": "window-open-v3",
+          "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1009/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+          "video_sha256": "e420869697887c7e0aa92638584386b2811262d62abdb1b5cda97483e8dbe118",
+          "warnings": [
+            "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+          ]
+        }
+      ],
+      "execution_errors": 0,
+      "max_episode_length": 500,
+      "mean_episode_length": 178.8,
+      "mean_return": 96.12340319112162,
+      "metrics_available": true,
+      "min_episode_length": 85,
+      "success_count": 8,
+      "success_rate": 0.8,
+      "task": "window-open-v3",
+      "wilson_95": [
+        0.49016247153664183,
+        0.9433178485456247
+      ]
+    }
+  ]
+}

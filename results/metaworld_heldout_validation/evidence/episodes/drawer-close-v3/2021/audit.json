@@ -1,0 +1,754 @@
+{
+  "allowed_seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029
+  ],
+  "audit_errors": [],
+  "condition": "no_padding",
+  "errors": [],
+  "model_calls": [
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "b6a5094052aabcfaf7e73879a4fe464e977694a248b9ef901cb4cf473ced4fc0"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 714.0378628391773,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "b05826636e93ebfac9e5a835a12c19cc7de19488549e492a9a154083bb2d4446",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "88660dff1f53bf3af5c9a5fc14c8c033fa10f981125bc7e227a2c387342419e3",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "4dbfd4cfe0a2104de0445efddfef03e70eaae3f733d41913b794d7b18f381f02"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 218.2857810985297,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "4f17ccff0d10bde9cbea59c87a1659c30021f75d1b169c91ab44108888035181",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "f502d4d5e0eaad16cdcf8f7076296e063768f3c7db106f558082347982fc51cb",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "d07fab1714032f5a17921e1fd5abcdcd61d4080f881da4e1fa89285fc57c8796"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 209.47668002918363,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "d27b0b6321176cc2716aba3779d7b1a33f41cda4b29a22a08f352fd048c9c8ec",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "bc821a1391bd8086d8948688cf67f3aae4c4252cbfcfbb3bcc3636b218c1a558",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "e49ff4416ad12e904d93e89e7e55efc4af86efa2709405fe0976d91859e01275"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 215.10987496003509,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "ef56d8c875e2e7aedb55ab42ea6d2c8a3f75328dcc15e88365a050010661dc05",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "94a395189764497886b2995222fd2aabc25985bace34accd7c5a5c6b609949f6",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "00bccebe5178a302fdf2771edae4e48667652d9a474a09c609e30c0b7b7bb0a8"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 216.76974813453853,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "6ac862d9f407902e3f6e2e675bdfa006ad6e7bfe911f456f7920a5d0b95b576c",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "2a8df4a882fb7cf714c9da05e4b4e197ad7e0088044e642d322bb21b5859d8c7",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "180e62b6cb6239a739f55cfded6778377d093df49708cfd9ee400423d5baa94d"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 232.20236995257437,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "5eeec377b7040ca2017c74ac05adb551ba0e8bf0b981927e9a2477895ba15dcc",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "1b693dbc736be670b0bbd62810c04cd8887132220ef028b53136c6bff4c280ef",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "e8ce2adba2634cf97d1883e48dc9353bc387111f71e3cb1c2faccd270c3db94f"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 239.3817480187863,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "fdb7351a317ec3265027fa8a0a26948647b118eaf3705bec14aca65b1f7bcb58",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "eb9859f224f94ac5691ac333a51b807569bb2430d743ca1fce46d6d6679ded7c",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "2a52036724166fb2abb7eee7a5aa83a2410ab16c3c6702344dc13fe58f0f9640"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 212.03128807246685,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "b4a7e92b212e6b2561b2a469346988dac24f015f1f8f6240922177d545f265f9",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "cf9d4fcefec63fde711742b89f155dbb36297bc0e89e8b2aedb007fce286ff34",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    },
+    {
+      "condition": "no_padding",
+      "contract_valid": true,
+      "devices": {
+        "model_inputs": {
+          "observation.images.camera1": "cuda:0",
+          "observation.language.attention_mask": "cuda:0",
+          "observation.language.tokens": "cuda:0",
+          "observation.state": "cuda:0"
+        },
+        "policy_parameter": "cuda:0",
+        "policy_parameter_devices": [
+          "cuda:0"
+        ]
+      },
+      "image_hashes": [
+        "eb42540ee3f2ede16fedcdfacb4328d392dbd1565ea5fb378d8bad9c86ad24cf"
+      ],
+      "image_mask_values": [
+        [
+          true
+        ]
+      ],
+      "image_ranges": [
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "image_shapes": [
+        [
+          1,
+          3,
+          512,
+          512
+        ]
+      ],
+      "latency_ms": 206.7597007844597,
+      "model_batch": {
+        "image_keys": [
+          "observation.images.camera1"
+        ],
+        "keys": [
+          "action",
+          "info",
+          "next.done",
+          "next.reward",
+          "next.truncated",
+          "observation.images.camera1",
+          "observation.language.attention_mask",
+          "observation.language.tokens",
+          "observation.state",
+          "task"
+        ],
+        "language_token_keys": [
+          "observation.language.attention_mask",
+          "observation.language.tokens"
+        ],
+        "task_id_input_present": false
+      },
+      "prepared_state_hash": "81f1b77b66904335a2efe4d50d08fedd5de5199060c28aac1c5005a6c4d0e603",
+      "prepared_state_shape": [
+        1,
+        32
+      ],
+      "raw_state_hash": "e9d1e56ff73f48e125837526edc08c01c52a68225762337ac8c6c5624dd2027c",
+      "raw_state_shape": [
+        1,
+        4
+      ],
+      "visual_inputs": {
+        "masked_placeholders": 0,
+        "real": 1,
+        "total": 1
+      }
+    }
+  ],
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and close a drawer"
+  },
+  "reset_events": [
+    {
+      "effective_horizon": 500,
+      "image_shape": [
+        480,
+        480,
+        3
+      ],
+      "initial_image_sha256": "c6d1fb0d1400df8ffb46b6647005503ea0dbf36e2f10169233eeb30204fb1333",
+      "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+      "seed": 2021,
+      "state_shape": [
+        4
+      ]
+    }
+  ],
+  "runtime": {
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3090 Ti"
+  },
+  "schema_version": 1,
+  "seed": 2021,
+  "task": "drawer-close-v3",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

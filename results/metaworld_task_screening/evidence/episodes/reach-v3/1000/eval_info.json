@@ -1,0 +1,64 @@
+{
+  "per_task": [
+    {
+      "task_group": "metaworld-reach-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          2663.9410704794363
+        ],
+        "max_rewards": [
+          7.588145987852231
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1000/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    }
+  ],
+  "per_group": {
+    "metaworld-reach-v3": {
+      "avg_sum_reward": 2663.9410704794363,
+      "avg_max_reward": 7.588145987852231,
+      "pc_success": 0.0,
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ],
+      "video_paths": [
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1000/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 2663.9410704794363,
+    "avg_max_reward": 7.588145987852231,
+    "pc_success": 0.0,
+    "n_episodes": 1,
+    "n_success": 0,
+    "pc_success_ci95": [
+      0.0,
+      79.34506856227625
+    ],
+    "eval_s": 9.324355602264404,
+    "eval_ep_s": 9.324356079101562,
+    "video_paths": [
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/reach-v3/1000/upstream/videos/metaworld-reach-v3_0/eval_episode_0.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

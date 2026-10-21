@@ -1,0 +1,1447 @@
+[
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.09416132699299815,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09961290888840793,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16788422083981117,
+      "success": 0.0,
+      "unscaled_reward": 0.5086746639159949
+    },
+    "reward": 0.5086746639159949,
+    "step": 1,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.08108379691839218,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09908134886599153,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16823490111284775,
+      "success": 0.0,
+      "unscaled_reward": 0.46673059463500977
+    },
+    "reward": 0.46673059463500977,
+    "step": 2,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.06325466185808182,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0985869504493731,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16856351404748313,
+      "success": 0.0,
+      "unscaled_reward": 0.4007623791694641
+    },
+    "reward": 0.4007623791694641,
+    "step": 3,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.04475300835984542,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09812689881249635,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16887144413775315,
+      "success": 0.0,
+      "unscaled_reward": 0.31710041191461485
+    },
+    "reward": 0.31710041191461485,
+    "step": 4,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.02873726561665535,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09769861931136856,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16915998956295017,
+      "success": 0.0,
+      "unscaled_reward": 0.22709941864013672
+    },
+    "reward": 0.22709941864013672,
+    "step": 5,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.016552685983874896,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0972997537158487,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1694303674940128,
+      "success": 0.0,
+      "unscaled_reward": 0.14349122180892052
+    },
+    "reward": 0.14349122180892052,
+    "step": 6,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.008392796851694584,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09692813917804974,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16968371908436758,
+      "success": 0.0,
+      "unscaled_reward": 0.07784117758274078
+    },
+    "reward": 0.07784117758274078,
+    "step": 7,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.003680679015815258,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09658178957776992,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1699211141623699,
+      "success": 0.0,
+      "unscaled_reward": 0.03558175638318062
+    },
+    "reward": 0.03558175638318062,
+    "step": 8,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0013692170614376664,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09625887893797729,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1701435556418305,
+      "success": 0.0,
+      "unscaled_reward": 0.013518390245735645
+    },
+    "reward": 0.013518390245735645,
+    "step": 9,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00042540664435364306,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0959577266475812,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17035198366641513,
+      "success": 0.0,
+      "unscaled_reward": 0.004237085115164518
+    },
+    "reward": 0.004237085115164518,
+    "step": 10,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00010851420665858313,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0956767842659522,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17054727950301068,
+      "success": 0.0,
+      "unscaled_reward": 0.0010840301401913166
+    },
+    "reward": 0.0010840301401913166,
+    "step": 11,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.2229487512959167e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09541462371512309,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17073026919844103,
+      "success": 0.0,
+      "unscaled_reward": 0.00022224803979042917
+    },
+    "reward": 0.00022224803979042917,
+    "step": 12,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.5808036500384333e-06,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09516992669224883,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1709017270132245,
+      "success": 0.0,
+      "unscaled_reward": 3.5806817322736606e-05
+    },
+    "reward": 3.5806817322736606e-05,
+    "step": 13,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 4.268059399237245e-07,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09494147515755214,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1710623786453734,
+      "success": 0.0,
+      "unscaled_reward": 4.268041720933979e-06
+    },
+    "reward": 4.268041720933979e-06,
+    "step": 14,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.936756343136949e-08,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09472814277225353,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1712129042565725,
+      "success": 0.0,
+      "unscaled_reward": 3.9367549220514775e-07
+    },
+    "reward": 3.9367549220514775e-07,
+    "step": 15,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.0956179841723497e-09,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09452888717745271,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1713539413124196,
+      "success": 0.0,
+      "unscaled_reward": 3.09561798417235e-08
+    },
+    "reward": 3.09561798417235e-08,
+    "step": 16,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.0869815597901464e-10,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09434274301900758,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17148608724778802,
+      "success": 0.0,
+      "unscaled_reward": 2.0869814765234196e-09
+    },
+    "reward": 2.0869814765234196e-09,
+    "step": 17,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.1714998762735185e-11,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09416881563554874,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17160990196776169,
+      "success": 0.0,
+      "unscaled_reward": 1.171499841579049e-10
+    },
+    "reward": 1.171499841579049e-10,
+    "step": 18,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 5.419950982919672e-13,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09400627533714706,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1717259101940213,
+      "success": 0.0,
+      "unscaled_reward": 5.41995098289136e-12
+    },
+    "reward": 5.41995098289136e-12,
+    "step": 19,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.6298279146800413e-14,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09385435221111617,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1718346036659968,
+      "success": 0.0,
+      "unscaled_reward": 2.629828050205313e-13
+    },
+    "reward": 2.629828050205313e-13,
+    "step": 20,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.5789167416479437e-15,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09371233139915029,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17193644320558157,
+      "success": 0.0,
+      "unscaled_reward": 1.5789166781204726e-14
+    },
+    "reward": 1.5789166781204726e-14,
+    "step": 21,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.279041190875471e-16,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09357954879670016,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1720318606536914,
+      "success": 0.0,
+      "unscaled_reward": 1.2790411379359117e-15
+    },
+    "reward": 1.2790411379359117e-15,
+    "step": 22,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.501188190217076e-17,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09345538713128271,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1721212606864782,
+      "success": 0.0,
+      "unscaled_reward": 1.5011881902170759e-16
+    },
+    "reward": 1.5011881902170759e-16,
+    "step": 23,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.2023183364953767e-18,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09333927238146947,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1722050225185487,
+      "success": 0.0,
+      "unscaled_reward": 2.202318419213438e-17
+    },
+    "reward": 2.202318419213438e-17,
+    "step": 24,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.932006124476277e-19,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09323067050268344,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17228350150010954,
+      "success": 0.0,
+      "unscaled_reward": 3.932006124476277e-18
+    },
+    "reward": 3.932006124476277e-18,
+    "step": 25,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 8.558353768180863e-20,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09312908442976697,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17235703061455065,
+      "success": 0.0,
+      "unscaled_reward": 8.558353897427834e-19
+    },
+    "reward": 8.558353897427834e-19,
+    "step": 26,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.168666555340105e-20,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09303405132963087,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17242592188258998,
+      "success": 0.0,
+      "unscaled_reward": 3.168666555340105e-19
+    },
+    "reward": 3.168666555340105e-19,
+    "step": 27,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.4712835055937184e-20,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09294514008022359,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17249046767874107,
+      "success": 0.0,
+      "unscaled_reward": 2.4712835055937184e-19
+    },
+    "reward": 2.4712835055937184e-19,
+    "step": 28,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.816099337058856e-20,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09286194895463659,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17255094196551435,
+      "success": 0.0,
+      "unscaled_reward": 3.816099337058856e-19
+    },
+    "reward": 3.816099337058856e-19,
+    "step": 29,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 9.930756264331441e-20,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09278410349141462,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1726076014504424,
+      "success": 0.0,
+      "unscaled_reward": 9.93075613508447e-19
+    },
+    "reward": 9.93075613508447e-19,
+    "step": 30,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.800868548299137e-19,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09271125453413881,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1726606866707067,
+      "success": 0.0,
+      "unscaled_reward": 3.8008684449015605e-18
+    },
+    "reward": 3.8008684449015605e-18,
+    "step": 31,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.9441687090025308e-18,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0926430764250985,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17271042300985745,
+      "success": 0.0,
+      "unscaled_reward": 1.9441687503615614e-17
+    },
+    "reward": 1.9441687503615614e-17,
+    "step": 32,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.2132368059336726e-17,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09257926533942373,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17275702165084256,
+      "success": 0.0,
+      "unscaled_reward": 1.2132367893900604e-16
+    },
+    "reward": 1.2132367893900604e-16,
+    "step": 33,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 8.570027235668305e-17,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09251953774741858,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17280068046930608,
+      "success": 0.0,
+      "unscaled_reward": 8.570027368017203e-16
+    },
+    "reward": 8.570027368017203e-16,
+    "step": 34,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 6.626976195242641e-16,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09246362899405866,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17284158487087214,
+      "success": 0.0,
+      "unscaled_reward": 6.626976195242597e-15
+    },
+    "reward": 6.626976195242597e-15,
+    "step": 35,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 5.457805550139775e-15,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09241129198568887,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17287990857590585,
+      "success": 0.0,
+      "unscaled_reward": 5.457805296029891e-14
+    },
+    "reward": 5.457805296029891e-14,
+    "step": 36,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 4.7249039397808876e-14,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09236229597492833,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17291581435502318,
+      "success": 0.0,
+      "unscaled_reward": 4.72490373649298e-13
+    },
+    "reward": 4.72490373649298e-13,
+    "step": 37,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 4.2513318169665193e-13,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09231642543563591,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17294945471842676,
+      "success": 0.0,
+      "unscaled_reward": 4.2513319253867365e-12
+    },
+    "reward": 4.2513319253867365e-12,
+    "step": 38,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.848877813683593e-12,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09227347902056243,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1729809725619483,
+      "success": 0.0,
+      "unscaled_reward": 3.848877813683593e-11
+    },
+    "reward": 3.848877813683593e-11,
+    "step": 39,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.401133168856513e-11,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09223326859499359,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17301050177250513,
+      "success": 0.0,
+      "unscaled_reward": 3.40113316771801e-10
+    },
+    "reward": 3.40113316771801e-10,
+    "step": 40,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.9090690967237265e-10,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09219561834030146,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17303816779550846,
+      "success": 0.0,
+      "unscaled_reward": 2.909068985701424e-09
+    },
+    "reward": 2.909068985701424e-09,
+    "step": 41,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 2.372450680354632e-09,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09216036392186924,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1730640881666049,
+      "success": 0.0,
+      "unscaled_reward": 2.372450680354632e-08
+    },
+    "reward": 2.372450680354632e-08,
+    "step": 42,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.7800214635599332e-08,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.092127351716349,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.173088373009983,
+      "success": 0.0,
+      "unscaled_reward": 1.7800211082885653e-07
+    },
+    "reward": 1.7800211082885653e-07,
+    "step": 43,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.1981445879882813e-07,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09209643809364972,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1731111255053418,
+      "success": 0.0,
+      "unscaled_reward": 1.1981431953245192e-06
+    },
+    "reward": 1.1981431953245192e-06,
+    "step": 44,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 6.986226708249887e-07,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09206748874945812,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17313244232548303,
+      "success": 0.0,
+      "unscaled_reward": 6.9861785050306935e-06
+    },
+    "reward": 6.9861785050306935e-06,
+    "step": 45,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 3.421682094995049e-06,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0920403780844485,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17315241404637105,
+      "success": 0.0,
+      "unscaled_reward": 3.421566361794248e-05
+    },
+    "reward": 3.421566361794248e-05,
+    "step": 46,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 1.3938867596152704e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0920149886266658,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.173171125531387,
+      "success": 0.0,
+      "unscaled_reward": 0.00013936949835624546
+    },
+    "reward": 0.00013936949835624546,
+    "step": 47,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 4.7241428546840325e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09199121049386076,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17318865629139568,
+      "success": 0.0,
+      "unscaled_reward": 0.00047219407861121
+    },
+    "reward": 0.00047219407861121,
+    "step": 48,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0001311300293309614,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09196894089281638,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17320508082214633,
+      "success": 0.0,
+      "unscaled_reward": 0.001309604849666357
+    },
+    "reward": 0.001309604849666357,
+    "step": 49,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00029684705077670515,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09194808365295436,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17322046892042797,
+      "success": 0.0,
+      "unscaled_reward": 0.00295979343354702
+    },
+    "reward": 0.00295979343354702,
+    "step": 50,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0005123912123963237,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09192854879172407,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1732348859803149,
+      "success": 0.0,
+      "unscaled_reward": 0.005098108667880297
+    },
+    "reward": 0.005098108667880297,
+    "step": 51,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0006502572796307504,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0919102521094736,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17324839327075556,
+      "success": 0.0,
+      "unscaled_reward": 0.006461062468588352
+    },
+    "reward": 0.006461062468588352,
+    "step": 52,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0006415840471163392,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09189311481169309,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17326104819567373,
+      "success": 0.0,
+      "unscaled_reward": 0.006375418975949287
+    },
+    "reward": 0.006375418975949287,
+    "step": 53,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0005141995387713419,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09187706315667345,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17327290453768543,
+      "success": 0.0,
+      "unscaled_reward": 0.005115993837830658
+    },
+    "reward": 0.005115993837830658,
+    "step": 54,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0003353944921400398,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09186202812678661,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17328401268645902,
+      "success": 0.0,
+      "unscaled_reward": 0.00334286130964756
+    },
+    "reward": 0.00334286130964756,
+    "step": 55,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00017780625785235316,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09184794512172156,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17329441985268645,
+      "success": 0.0,
+      "unscaled_reward": 0.0017749420367181301
+    },
+    "reward": 0.0017749420367181301,
+    "step": 56,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 9.495412225602544e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09183475367214265,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17330417026857012,
+      "success": 0.0,
+      "unscaled_reward": 0.0009486504274116021
+    },
+    "reward": 0.0009486504274116021,
+    "step": 57,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 6.124838546384126e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09182239717234987,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17331330537567402,
+      "success": 0.0,
+      "unscaled_reward": 0.0006121129845269024
+    },
+    "reward": 0.0006121129845269024,
+    "step": 58,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 5.2188705012667924e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09181082263062719,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17332186400093438,
+      "success": 0.0,
+      "unscaled_reward": 0.0005216177087277174
+    },
+    "reward": 0.0005216177087277174,
+    "step": 59,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 5.283184509607963e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09179998043606116,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1733298825215759,
+      "success": 0.0,
+      "unscaled_reward": 0.0005280424375087023
+    },
+    "reward": 0.0005280424375087023,
+    "step": 60,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 6.128158565843478e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09178982414070262,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1733373950196314,
+      "success": 0.0,
+      "unscaled_reward": 0.0006124444771558046
+    },
+    "reward": 0.0006124444771558046,
+    "step": 61,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 7.70862097851932e-05,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09178031025602673,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17334443342671976,
+      "success": 0.0,
+      "unscaled_reward": 0.0007702745497226715
+    },
+    "reward": 0.0007702745497226715,
+    "step": 62,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00010238305549137294,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09177139806271985,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17335102765969573,
+      "success": 0.0,
+      "unscaled_reward": 0.0010227940510958433
+    },
+    "reward": 0.0010227940510958433,
+    "step": 63,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0001415227452525869,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09176304943289428,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17335720574774668,
+      "success": 0.0,
+      "unscaled_reward": 0.0014132477808743715
+    },
+    "reward": 0.0014132477808743715,
+    "step": 64,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0001962715177796781,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09175522866389269,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17336299395147545,
+      "success": 0.0,
+      "unscaled_reward": 0.0019589094445109367
+    },
+    "reward": 0.0019589094445109367,
+    "step": 65,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00026748375967144966,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.09174790232290703,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.17336841687447344,
+      "success": 0.0,
+      "unscaled_reward": 0.002667773514986038
+    },
+    "reward": 0.002667773514986038,
+    "step": 66,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00034641692764125764,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.0922850116813437,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1729725067971609,
+      "success": 0.0,
+      "unscaled_reward": 0.0034524057991802692
+    },
+    "reward": 0.0034524057991802692,
+    "step": 67,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0003695752820931375,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.10109837839568382,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.16691839523391108,
+      "success": 0.0,
+      "unscaled_reward": 0.003683648072183132
+    },
+    "reward": 0.003683648072183132,
+    "step": 68,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0003953480045311153,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.11541997598845546,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1585492763914714,
+      "success": 0.0,
+      "unscaled_reward": 0.003941537346690893
+    },
+    "reward": 0.003941537346690893,
+    "step": 69,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00045316858449950814,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.13367565008899995,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1498189430458948,
+      "success": 0.0,
+      "unscaled_reward": 0.004518415313214064
+    },
+    "reward": 0.004518415313214064,
+    "step": 70,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0005569766508415341,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.15588542553373116,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.14124242131092382,
+      "success": 0.0,
+      "unscaled_reward": 0.005553018301725388
+    },
+    "reward": 0.005553018301725388,
+    "step": 71,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.000725430843885988,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.18216097301622222,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1330816485627848,
+      "success": 0.0,
+      "unscaled_reward": 0.0072307582013309
+    },
+    "reward": 0.0072307582013309,
+    "step": 72,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0009729564189910889,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.21237778242339525,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.12550979600751958,
+      "success": 0.0,
+      "unscaled_reward": 0.009694582782685757
+    },
+    "reward": 0.009694582782685757,
+    "step": 73,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0013514060992747545,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.24682952414268444,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.11849311996139641,
+      "success": 0.0,
+      "unscaled_reward": 0.013458562083542347
+    },
+    "reward": 0.013458562083542347,
+    "step": 74,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.001947787357494235,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.2856934249678612,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.11199991010114213,
+      "success": 0.0,
+      "unscaled_reward": 0.019383477047085762
+    },
+    "reward": 0.019383477047085762,
+    "step": 75,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.0028474212158471346,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.3289713089644262,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.1060003049599237,
+      "success": 0.0,
+      "unscaled_reward": 0.028309784829616547
+    },
+    "reward": 0.028309784829616547,
+    "step": 76,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.003964985720813274,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.3764294540669721,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.10046611306947112,
+      "success": 0.0,
+      "unscaled_reward": 0.03939112648367882
+    },
+    "reward": 0.03939112648367882,
+    "step": 77,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.005240161437541246,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.42754917859239056,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.09537064067125745,
+      "success": 0.0,
+      "unscaled_reward": 0.05203652381896973
+    },
+    "reward": 0.05203652381896973,
+    "step": 78,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.006620903965085745,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.48150358733261867,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.09068852749136362,
+      "success": 0.0,
+      "unscaled_reward": 0.06574033945798874
+    },
+    "reward": 0.06574033945798874,
+    "step": 79,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.008175287395715714,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.5371756548500264,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.08639559262760356,
+      "success": 0.0,
+      "unscaled_reward": 0.08118104934692383
+    },
+    "reward": 0.08118104934692383,
+    "step": 80,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.00976523756980896,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.5932266173192928,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.08246869306327635,
+      "success": 0.0,
+      "unscaled_reward": 0.09700284153223038
+    },
+    "reward": 0.09700284153223038,
+    "step": 81,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.010893243364989758,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.6593779147746573,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.07818175674651988,
+      "success": 0.0,
+      "unscaled_reward": 0.1083228811621666
+    },
+    "reward": 0.1083228811621666,
+    "step": 82,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.01153783779591322,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.7382434611734118,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.07334789996469908,
+      "success": 0.0,
+      "unscaled_reward": 0.11490829288959503
+    },
+    "reward": 0.11490829288959503,
+    "step": 83,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.012073846533894539,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.8143204836984829,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.06872333367427332,
+      "success": 0.0,
+      "unscaled_reward": 0.12040697038173676
+    },
+    "reward": 0.12040697038173676,
+    "step": 84,
+    "terminated": false,
+    "truncated": false
+  },
+  {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.012703349813818932,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.8771848376560537,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.06467166134343051,
+      "success": 1.0,
+      "unscaled_reward": 10.0
+    },
+    "reward": 10.0,
+    "step": 85,
+    "terminated": true,
+    "truncated": false
+  }
+]

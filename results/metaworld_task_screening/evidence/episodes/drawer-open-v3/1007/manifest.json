@@ -1,0 +1,57 @@
+{
+  "camera_contract_valid": true,
+  "episode_length": 95,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.726501059403707,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.9875668183010665,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.02748025901934259,
+      "success": 1.0,
+      "unscaled_reward": 8.570339388523868
+    },
+    "reward": 8.570339388523868,
+    "step": 95,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "198a8e71ac8de307b8b10662b9fff4c2f064752a10503fa767dc0d3ab8344058",
+    "initial_state_sha256": "23834ed08291e28db7ffe633904459fe9acd1b11135fdc867863eca7c4c1af4a",
+    "seed": 1007,
+    "state_shape": [
+      4
+    ]
+  },
+  "model_calls": 2,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Open a drawer"
+  },
+  "return": 357.1411792906175,
+  "seed": 1007,
+  "sources": {
+    "audit.json": "a11cd0d6153b5dcb00c66d44b6ee2a32dae4a44160c100958ab62eabfa7c5f52",
+    "steps.json": "f59b1c1dae4c184577784045fd47ee28f1447708152e6bf727e0180ae89ebc8f",
+    "upstream/eval_info.json": "2ea0c66a72e22cb868cc04c46a55a2fef370c63ec7122fc97bc81c3e7d9f7afc"
+  },
+  "success": true,
+  "task": "drawer-open-v3",
+  "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-open-v3/1007/upstream/videos/metaworld-drawer-open-v3_0/eval_episode_0.mp4",
+  "video_sha256": "fd588c46ba484ec8a0301ae148d08dd7d3a23f132bce411ecdffa36afb2a8d4b",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "camera_contract_valid": true,
+  "episode_length": 500,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.027489545219914577,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.06476683937823838,
+      "is_success": 0.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.24000000000000002,
+      "success": 0.0,
+      "unscaled_reward": 0.19678273559745105
+    },
+    "reward": 0.19678273559745105,
+    "step": 500,
+    "terminated": false,
+    "truncated": true
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "6c182b272f87fbde42cbf75d7d4c202ac26ccb87730e02a16190b0bc16737a79",
+    "initial_state_sha256": "4ebc39f1409eed92ad15154a16389a9c9bfd9eff5d28e91a56e25117e81f7519",
+    "seed": 1004,
+    "state_shape": [
+      4
+    ]
+  },
+  "model_calls": 10,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and open a window"
+  },
+  "return": 129.14164972204173,
+  "seed": 1004,
+  "sources": {
+    "audit.json": "432ee65836ec91e03767d6e3bc2fbfce47772c995e78c8eb7fbb2bd4596a5cd8",
+    "steps.json": "d3632399b67bf1f624a204f1e08dae0b8b536b0aa8570636d85d23c2e007b1f4",
+    "upstream/eval_info.json": "c58419090ea9198a1b52a8c50a2497d58bf63e05b8626e7d72e983b54b0f6de9"
+  },
+  "success": false,
+  "task": "window-open-v3",
+  "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/window-open-v3/1004/upstream/videos/metaworld-window-open-v3_0/eval_episode_0.mp4",
+  "video_sha256": "368bbec5f95859f8a19509a0d1de1b6d0c0184ff874b25ecedae6c6cefa26a77",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

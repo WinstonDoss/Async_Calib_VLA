@@ -1,0 +1,57 @@
+{
+  "camera_contract_valid": true,
+  "episode_length": 500,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.9769895076751709,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.3777303197859142,
+      "is_success": 0.0,
+      "near_object": 0.05553494419467284,
+      "obj_to_target": 0.0,
+      "success": 0.0,
+      "unscaled_reward": 3.132767358839249
+    },
+    "reward": 3.132767358839249,
+    "step": 500,
+    "terminated": false,
+    "truncated": true
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "2510653e0ccf5de253a32eb26a03c57628ee2decae48d5caf097d92cf8332941",
+    "initial_state_sha256": "28a193aee2078cead1edd775f90ab71cd13b2c944af0ceaa644745063cfc9571",
+    "seed": 1007,
+    "state_shape": [
+      4
+    ]
+  },
+  "model_calls": 10,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Open a door with a revolving joint"
+  },
+  "return": 1571.4673189722214,
+  "seed": 1007,
+  "sources": {
+    "audit.json": "0274d617436327dfc2d48ddd0e304de23a805e748514471dd59afa5c27ef8ce3",
+    "steps.json": "1892c296aa907b60f9dd68e4a2a46df4728e9855c3ab98a07ef82a0e6c66080c",
+    "upstream/eval_info.json": "166a5dec81430a0b0e5740ae23be3ba0cd4fc3672b915828a4e261968d80f2ae"
+  },
+  "success": false,
+  "task": "door-open-v3",
+  "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/door-open-v3/1007/upstream/videos/metaworld-door-open-v3_0/eval_episode_0.mp4",
+  "video_sha256": "48e7269ea4652ede112f5de618196a55fe8b309ff378ed0bb7ccd235e4fce595",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

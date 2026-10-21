@@ -1,0 +1,354 @@
+{
+  "imported_modules": {
+    "lerobot": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.external/lerobot/src/lerobot/__init__.py",
+    "lerobot_env_fixed_lag": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/src/lerobot_env_fixed_lag/__init__.py"
+  },
+  "editable_install_metadata": {
+    "lerobot": {
+      "url": "file:///home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.external/lerobot",
+      "dir_info": {
+        "editable": true
+      }
+    },
+    "lerobot_env_fixed_lag": null
+  },
+  "lerobot_checkout": {
+    "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/.external/lerobot",
+    "commit": "5aa74557f84c54d4b458f8b9643c5aa2982acfed",
+    "clean": true
+  },
+  "project_git_status": [
+    "M scripts/audited_metaworld_eval.py",
+    " M src/lerobot_metaworld_baseline/compare.py",
+    " M src/lerobot_metaworld_baseline/evidence.py",
+    " M src/lerobot_metaworld_baseline/manifest.py",
+    " M src/lerobot_metaworld_baseline/runner.py",
+    " M src/lerobot_metaworld_baseline/runtime_hooks.py",
+    " M tests/test_metaworld_compare.py",
+    " M tests/test_metaworld_evidence.py",
+    " M tests/test_metaworld_manifest.py",
+    " M tests/test_metaworld_runner.py",
+    " M tests/test_metaworld_runtime_hooks.py"
+  ],
+  "project_sources": {
+    "tree_sha256": "276161c78394b8089bbf2dfbdc5a602a41219060611468a9867a4be4af170f9d",
+    "files": [
+      {
+        "path": ".gitignore",
+        "size": 244,
+        "sha256": "54e26ec2405d4c7cc8ab700e768f7d802aaebac2957aa924c074a08f0fb22b1c"
+      },
+      {
+        "path": "README.md",
+        "size": 4978,
+        "sha256": "a4c16f1ffcb26d5cb3bb2468a23d4395a93325883edf8d264e44c57a5bd51f54"
+      },
+      {
+        "path": "environment.metaworld.yml",
+        "size": 124,
+        "sha256": "3d88045b3d061e82cd3c338a58fa96add823a3d168d854a6e28b54d5270babe3"
+      },
+      {
+        "path": "environment.yml",
+        "size": 114,
+        "sha256": "9b9120c39ab9e7630e5d49a9a0619ae131c68572e2a72ce8a629395728a8dde9"
+      },
+      {
+        "path": "pyproject.toml",
+        "size": 637,
+        "sha256": "b41fd0d3201c62193213297c720c859f9a952052bff45dd514658b24c585c86b"
+      },
+      {
+        "path": "scripts/audited_lerobot_eval.py",
+        "size": 1767,
+        "sha256": "9d6b1a46723fed6d7d06e5513f3bab702bcce306d58bccbd6b73db9743509f41"
+      },
+      {
+        "path": "scripts/audited_metaworld_eval.py",
+        "size": 2075,
+        "sha256": "ce47a2d044189bdae749dec44af2d2b55f09ad22540aa5ccac0c093c1f439b4e"
+      },
+      {
+        "path": "scripts/bootstrap_environment.sh",
+        "size": 1339,
+        "sha256": "260d1e03ca44937dcf18fc2fd33f37768ce7b91524d07e83120464b1b75e4d1e"
+      },
+      {
+        "path": "scripts/bootstrap_metaworld_environment.sh",
+        "size": 1668,
+        "sha256": "38a3e17d3b86508ae4353d7defa0452daed2436e95ab41c252eb2970f8790dbb"
+      },
+      {
+        "path": "scripts/capture_environment.sh",
+        "size": 1501,
+        "sha256": "5df863d8f863a9e11a18c001fe3e11d4aca8fc2f23f8e6936a39350a1d454fb2"
+      },
+      {
+        "path": "scripts/capture_metaworld_environment.sh",
+        "size": 1466,
+        "sha256": "12fdc9aeba56abaea48554f37c94381b6a16c64f061c47a060359ba11ce0ca98"
+      },
+      {
+        "path": "scripts/capture_source_provenance.py",
+        "size": 2894,
+        "sha256": "e215b2b6aefd51903838db99e64b8e149a4fe06eeb109cb2d6ebb808b30e696c"
+      },
+      {
+        "path": "scripts/diagnose_live.py",
+        "size": 4511,
+        "sha256": "7db021b7446c22e4a87e54cefca8c46635cef125cf808972ffdf9dcc8d3a5c85"
+      },
+      {
+        "path": "scripts/diagnose_metaworld.py",
+        "size": 4418,
+        "sha256": "2c88d8c69f6e1d68a5738fb203f336efcb32dd9b51a50136222060c48a9d54ea"
+      },
+      {
+        "path": "scripts/download_inputs.py",
+        "size": 3506,
+        "sha256": "a6fde74e79d887b1e3c503b60b35cbde773dcb4556ce44503ee9813fdcea1a67"
+      },
+      {
+        "path": "scripts/download_metaworld_inputs.py",
+        "size": 7079,
+        "sha256": "e60fde5e01a829136762bfc26e31a820c0a7e43d53d4c45063e7db44701f4ed1"
+      },
+      {
+        "path": "scripts/extract_manifest.py",
+        "size": 1598,
+        "sha256": "ded5125d19bc4422165da8d77de90f9f3027d60e9c16611cc5fb951b06f0e701"
+      },
+      {
+        "path": "scripts/run_metaworld_baseline.sh",
+        "size": 555,
+        "sha256": "05fd25f3ac22d43512f246f529daf148e116913ec715846884a5a4976aec2f30"
+      },
+      {
+        "path": "scripts/run_smoke_test.sh",
+        "size": 5920,
+        "sha256": "439df63c7fc8ff3bddf1656a2fb1e9d4a391dcb5eddb91165c533ea3807e2df5"
+      },
+      {
+        "path": "scripts/write_libero_config.py",
+        "size": 1909,
+        "sha256": "07ededb36ebe085d40617e4d5ca24475dadade18d0251381d771f4daea4fc5a7"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/PKG-INFO",
+        "size": 288,
+        "sha256": "d2a663261fd040a3fa7a542d7fb51304567880c2dfa771c56deb0bdf17ab9d5e"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/SOURCES.txt",
+        "size": 508,
+        "sha256": "9b4e6f652fc0bfa1d34dfefb5d31b801f49b68192f243eb7576d7a974730ba3c"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/dependency_links.txt",
+        "size": 1,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/entry_points.txt",
+        "size": 71,
+        "sha256": "11b4ef21194d7e71b9b7a80ec4712b7737bd1e42453c478411ec4cf9a1699c38"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/requires.txt",
+        "size": 28,
+        "sha256": "ccd8ebab0a078721cc2e5159597ba7614552c9de13958bcfeb2cf3262a0e7764"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag.egg-info/top_level.txt",
+        "size": 22,
+        "sha256": "81dba0acc0f78cb4090ff12fe6a56972e34344c3e882a4ac53831a689b02d931"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/__init__.py",
+        "size": 399,
+        "sha256": "ff76dea12246a2f080428bd5fe5e8830a1448e117f36c2ea413ea5d0755e607f"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/compare.py",
+        "size": 8907,
+        "sha256": "f77515bfe99586395730f242513a3a25357a8faa097aed671c6e085b01b54124"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/config.py",
+        "size": 6581,
+        "sha256": "93df4acafbbfc1c5801b67de3421b54a0a0e556833136d038876d8b9572ae754"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/diagnostics.py",
+        "size": 3396,
+        "sha256": "5da6addb01cd324cdc4a4ae7742dd4ef3da9906132a82b832a83f6ceb3cc6ea9"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/manifest.py",
+        "size": 5449,
+        "sha256": "aa967cc70339a55b78223d8a64c31aa75027fc11c1d2fd57b23dc30949b84606"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/protocol.py",
+        "size": 2149,
+        "sha256": "07442af452029d167957a442ecff33243f82e6975913afbbc02ef28f03867c9e"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/provenance.py",
+        "size": 2146,
+        "sha256": "47c678fea32fd4f2dc1d7401eb961428f652b5da7f29f984686eea32f26b59cd"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/runtime_config.py",
+        "size": 5717,
+        "sha256": "30ef6d037965c02641f8cd0fee99f75a714a37359dd9f41a0556b90d974257db"
+      },
+      {
+        "path": "src/lerobot_env_fixed_lag/visual_lag.py",
+        "size": 7859,
+        "sha256": "80b70f3a5869a51198e952ea276086832e59bdac0113efccb23ca9f4c7c293e2"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/__init__.py",
+        "size": 64,
+        "sha256": "8b17912d34adfc07bb69fac72ef6923b5cc532893b7c78944965d9e6328e8021"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/audit.py",
+        "size": 8368,
+        "sha256": "0f193692b006f55bc05a5148661a46a48db0070b42b1ea8d2b0f46c5cb3c75e7"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/compare.py",
+        "size": 14231,
+        "sha256": "2ea92e7a93ee006a7647e6044a8de660876fdd746f6f72cfaa63fa0f6a8b63fe"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/diagnostics.py",
+        "size": 2948,
+        "sha256": "55f044a3a94dba098716bc0d9cb3a318e9186a549317914dda71dc7c493cdb55"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/evidence.py",
+        "size": 20501,
+        "sha256": "6e9576a2db822dc14586c79cac5f3ef6b0f9b3625644ca52c6d54e1af8fb61be"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/manifest.py",
+        "size": 10943,
+        "sha256": "1253a69ab18aee8e008107c97517e2ff9504c89a54f432f25cc18f6a55cfdbef"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/protocol.py",
+        "size": 3314,
+        "sha256": "ad5019c5304cf227630c2ffd7dde7ba1036510edef0e10181dd6cb806bcd1424"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/runner.py",
+        "size": 24528,
+        "sha256": "3965a29bfdf69d59cd35c739aae1228a6dcf772e795b3d0cc69694d69ddd760a"
+      },
+      {
+        "path": "src/lerobot_metaworld_baseline/runtime_hooks.py",
+        "size": 10904,
+        "sha256": "c11975d9e91b8cd90aadb237f0f0204218106179e4da0c3525fe9c5d0b9af351"
+      },
+      {
+        "path": "tests/test_compare.py",
+        "size": 4263,
+        "sha256": "d2645d9c10b4a67f7c5cb8f5320c4c903fee043247ec730bb7595990263d5de9"
+      },
+      {
+        "path": "tests/test_diagnostics.py",
+        "size": 2393,
+        "sha256": "a6afe625d87b9809299e55c54ae3c6095cfd9138fb997949e042e2513ec300e7"
+      },
+      {
+        "path": "tests/test_download_inputs.py",
+        "size": 1179,
+        "sha256": "6d10024395e0bdf75ac2d630b3b0291650b5b380224e08b0c163a8c41ba1d1c4"
+      },
+      {
+        "path": "tests/test_live_libero.py",
+        "size": 1655,
+        "sha256": "efaf90998e962d41b3e8a4fabc82d1077ac6c8470d7fe1ee83f6a13ee2b8fbb4"
+      },
+      {
+        "path": "tests/test_live_metaworld.py",
+        "size": 987,
+        "sha256": "d8a3530452baedba443c54fa42230102c5eefb4388452767a6fbe16e8ceaeb2e"
+      },
+      {
+        "path": "tests/test_manifest.py",
+        "size": 7808,
+        "sha256": "e189ecd0ed1aad3937b761dc2aba8b1f08f0439b996c978cf50e6ed02054960b"
+      },
+      {
+        "path": "tests/test_metaworld_audit.py",
+        "size": 3791,
+        "sha256": "3e68aedf41cef43912f536d378c83645d1864aa324e211fe01135dce42a407de"
+      },
+      {
+        "path": "tests/test_metaworld_compare.py",
+        "size": 7335,
+        "sha256": "0129067085bec2316c584ce0774a1c767181afe00a74107f4ca25954a4e551ed"
+      },
+      {
+        "path": "tests/test_metaworld_diagnostics.py",
+        "size": 2250,
+        "sha256": "880259906ea3a53edf5984e967b96c74f0f958b3d9f32bf57fa0031d211ce6c3"
+      },
+      {
+        "path": "tests/test_metaworld_evidence.py",
+        "size": 8086,
+        "sha256": "19ba372e32577541e646b0b2359ac826eb0caa6747d634539717f1de409d41ac"
+      },
+      {
+        "path": "tests/test_metaworld_inputs.py",
+        "size": 1801,
+        "sha256": "bcca8c626a8851a86b2275534f8c534baed2ff9fc45ab4023f72f6b1a7a887c2"
+      },
+      {
+        "path": "tests/test_metaworld_manifest.py",
+        "size": 6852,
+        "sha256": "6e66872ce99b0012dd761cd702ca613c5a8c4df51d17984b6535e6b7957ddce8"
+      },
+      {
+        "path": "tests/test_metaworld_protocol.py",
+        "size": 2834,
+        "sha256": "950492ee7d67fae0f3990a7ba5f8320a232c522215394e8392df0b19a1e56d0c"
+      },
+      {
+        "path": "tests/test_metaworld_runner.py",
+        "size": 8307,
+        "sha256": "9d133619ad7263468e0c1c9f14f9821d0876258c90ba65db97e0fae5e4145a74"
+      },
+      {
+        "path": "tests/test_metaworld_runtime_hooks.py",
+        "size": 5814,
+        "sha256": "5fbffd2227776fc60bf8457b11abcc7682250ecea859d5e19ef148da98386918"
+      },
+      {
+        "path": "tests/test_plugin.py",
+        "size": 910,
+        "sha256": "b03c0c6b4cad1f6eec66130c8b946fb241567a9c562a0a8b2285b1dd1a04725d"
+      },
+      {
+        "path": "tests/test_provenance.py",
+        "size": 1427,
+        "sha256": "be1eb4d50b6f33048c1eed20d613cf22fb63caab3031cddaa7a6c6c70d8e2efb"
+      },
+      {
+        "path": "tests/test_runtime_config.py",
+        "size": 5282,
+        "sha256": "95e05915c7cfd7be00301484f0d39b8122a778558ea87bcb0bcc83f8221c9a21"
+      },
+      {
+        "path": "tests/test_visual_lag.py",
+        "size": 7676,
+        "sha256": "6a6f3241d733a6bd122e5613a16a3aefca325431ebbc34792a4256efc0feb2fd"
+      }
+    ]
+  },
+  "source_snapshot": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/runs/20261003Tsinglecam04/source-snapshot"
+}

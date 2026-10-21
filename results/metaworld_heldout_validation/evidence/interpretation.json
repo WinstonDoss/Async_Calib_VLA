@@ -1,0 +1,8 @@
+{
+  "run_id": "20261004Theldout01",
+  "observations": [
+    "There were no task failures or execution/audit errors in either held-out set. Therefore this experiment supplies no observed failure mode to diagnose. The complete per-seed outcomes are retained rather than pooled with the earlier task-selection episodes.",
+    "Representative video inspection sampled five frames from each task on seeds 2000 and 2015. Those samples show the intended drawer-closing and top-down button-pressing behavior from the fixed external camera. This is sampled visual inspection, not a claim that every rollout was watched continuously; all video frames are separately decoded and verified during publication.",
+    "Drawer-close at k=10 averages 8.77 model queries over 82.87 executed steps, versus 2.00 queries over 67.70 steps for button-press-topdown at k=50. The drawer-close configuration is preferred for the subsequent temporal-alignment study because its reliable fresh-seed baseline also provides repeated observation-conditioned replanning. No timing perturbation was implemented or evaluated here."
+  ]
+}

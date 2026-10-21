@@ -1,0 +1,64 @@
+{
+  "per_task": [
+    {
+      "task_group": "metaworld-push-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          260.2039355069704
+        ],
+        "max_rewards": [
+          0.8481183343223062
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1001/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    }
+  ],
+  "per_group": {
+    "metaworld-push-v3": {
+      "avg_sum_reward": 260.2039355069704,
+      "avg_max_reward": 0.8481183343223062,
+      "pc_success": 0.0,
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ],
+      "video_paths": [
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1001/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 260.2039355069704,
+    "avg_max_reward": 0.8481183343223062,
+    "pc_success": 0.0,
+    "n_episodes": 1,
+    "n_success": 0,
+    "pc_success_ci95": [
+      0.0,
+      79.34506856227625
+    ],
+    "eval_s": 9.970435857772827,
+    "eval_ep_s": 9.970436573028564,
+    "video_paths": [
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/runs/20261003Tsinglecam04/episodes/no_padding/1001/upstream/videos/metaworld-push-v3_0/eval_episode_0.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "cadence_contract_valid": true,
+  "camera_contract_valid": true,
+  "controller_wall_seconds": 2.9923880519345403,
+  "episode_length": 87,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.023698098957538605,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.9114465938472277,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.062221819933781716,
+      "success": 1.0,
+      "unscaled_reward": 10.0
+    },
+    "reward": 10.0,
+    "step": 87,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "4e0d521ce88b07ad9aecc05a4676f6b752251563ce775098e352d623c0d5fc4a",
+    "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+    "seed": 2006,
+    "state_shape": [
+      4
+    ]
+  },
+  "k": 10,
+  "latency_ms": [
+    632.3338260408491,
+    201.6547960229218,
+    196.30640908144414,
+    206.59499592147768,
+    201.89081504940987,
+    194.61315614171326,
+    192.58593418635428,
+    191.720507806167,
+    204.94327181950212
+  ],
+  "model_calls": 9,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and close a drawer"
+  },
+  "query_steps": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80
+  ],
+  "return": 12.71050327618537,
+  "seed": 2006,
+  "sources": {
+    "audit.json": "a27114cc30210786886d299b5fa280dd788009453ec862b3fe11032c66fee6c2",
+    "cadence.json": "0f38a08cd64965b5443a42755038969e425527c371d1bb65c53622f04d5b87d2",
+    "steps.json": "f1db79af2df021cc1711775a234d1b02f4384382171964ecedcf22c66dba62d4",
+    "upstream/eval_info.json": "ec5719bf11ec4d2b47c9db18a3e7e6f2bf14389f2c1c7ddf6ce30a975e46938f"
+  },
+  "success": true,
+  "task": "drawer-close-v3",
+  "total_inference_seconds": 2.2226437120698392,
+  "video_path": "artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2006/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+  "video_sha256": "7504eea9e7c3c2442110731a33dcd60cd53815851418af84c5aacc96b866d7f5",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

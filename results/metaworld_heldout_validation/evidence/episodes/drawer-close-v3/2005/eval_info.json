@@ -1,0 +1,64 @@
+{
+  "per_task": [
+    {
+      "task_group": "metaworld-drawer-close-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          37.09590728500103
+        ],
+        "max_rewards": [
+          10.0
+        ],
+        "successes": [
+          true
+        ],
+        "video_paths": [
+          "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2005/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 1,
+      "n_success": 1,
+      "pc_success": 100.0,
+      "pc_success_ci95": [
+        20.654931437723747,
+        100.0
+      ]
+    }
+  ],
+  "per_group": {
+    "metaworld-drawer-close-v3": {
+      "avg_sum_reward": 37.09590728500103,
+      "avg_max_reward": 10.0,
+      "pc_success": 100.0,
+      "n_episodes": 1,
+      "n_success": 1,
+      "pc_success_ci95": [
+        20.654931437723747,
+        100.0
+      ],
+      "video_paths": [
+        "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2005/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 37.09590728500103,
+    "avg_max_reward": 10.0,
+    "pc_success": 100.0,
+    "n_episodes": 1,
+    "n_success": 1,
+    "pc_success_ci95": [
+      20.654931437723747,
+      100.0
+    ],
+    "eval_s": 3.9238181114196777,
+    "eval_ep_s": 3.923819065093994,
+    "video_paths": [
+      "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/.worktrees/metaworld-single-camera/artifacts/metaworld/heldout-validation/20261004Theldout01/episodes/drawer-close-v3/2005/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

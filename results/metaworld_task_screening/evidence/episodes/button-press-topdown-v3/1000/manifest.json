@@ -1,0 +1,57 @@
+{
+  "camera_contract_valid": true,
+  "episode_length": 73,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.8975218919546593,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.7457511252009948,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.023197963079803374,
+      "success": 1.0,
+      "unscaled_reward": 3.2550112463208327
+    },
+    "reward": 3.2550112463208327,
+    "step": 73,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "e2d7df574300a07bec131938ae9800a00be8feb9eff204d7f2a37411a996be4c",
+    "initial_state_sha256": "2287b2bba687e50e83605af6906e4ad8428c2717afcfb465bc2c87b8bcf674df",
+    "seed": 1000,
+    "state_shape": [
+      4
+    ]
+  },
+  "model_calls": 2,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Press a button from the top"
+  },
+  "return": 151.41438692130959,
+  "seed": 1000,
+  "sources": {
+    "audit.json": "8e2c0aad834be0a7a2fee2f0ff2fc7d4dba088e1ff477b8a579cfff754d2500a",
+    "steps.json": "88a1f567c523a7ec71deb7422171c5aeb59b2b8d42422d4cbdc61de1bea2a7e7",
+    "upstream/eval_info.json": "f059006e415cafb38e8574107cd9932e6bc98e4a3258aa24c4758146a2f99aa1"
+  },
+  "success": true,
+  "task": "button-press-topdown-v3",
+  "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/button-press-topdown-v3/1000/upstream/videos/metaworld-button-press-topdown-v3_0/eval_episode_0.mp4",
+  "video_sha256": "8280a103cfbf36bb48e34415d18da9ed367b43b14d08cf79974e7193ca785710",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}

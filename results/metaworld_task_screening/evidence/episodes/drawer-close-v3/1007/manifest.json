@@ -1,0 +1,57 @@
+{
+  "camera_contract_valid": true,
+  "episode_length": 78,
+  "errors": [],
+  "execution_succeeded": true,
+  "final_step": {
+    "info": {
+      "done": 0.0,
+      "grasp_reward": 0.06439580043041404,
+      "grasp_success": 1.0,
+      "in_place_reward": 0.9067517024564922,
+      "is_success": 1.0,
+      "near_object": 0.0,
+      "obj_to_target": 0.06257404831056763,
+      "success": 1.0,
+      "unscaled_reward": 10.0
+    },
+    "reward": 10.0,
+    "step": 78,
+    "terminated": true,
+    "truncated": false
+  },
+  "initial_observation": {
+    "effective_horizon": 500,
+    "image_shape": [
+      480,
+      480,
+      3
+    ],
+    "initial_image_sha256": "4e44f4e53625585aa65e449e1b5a37d51bcb833c9ad4ce923d3257c5e4aa18d2",
+    "initial_state_sha256": "a0730d4ef5d28a263931559a70c11f270ad111ee720504f1523b687e30ca6f06",
+    "seed": 1007,
+    "state_shape": [
+      4
+    ]
+  },
+  "model_calls": 2,
+  "prompt": {
+    "source": "task_description",
+    "task_id_passed_to_model": false,
+    "text": "Push and close a drawer"
+  },
+  "return": 19.33161591882306,
+  "seed": 1007,
+  "sources": {
+    "audit.json": "e66c0cf55aa7bbfd7220a13ace0ec9348a0950f73280a2a3d18c05ac7c0f494a",
+    "steps.json": "32129a45d7b706b74e734ad2051b1d5cc72afc13c4a2ea1ed54b432873f97e30",
+    "upstream/eval_info.json": "fe1960abe9d1f187b67945df6303541cc42f44ca242f754fe3b637d30be24756"
+  },
+  "success": true,
+  "task": "drawer-close-v3",
+  "video_path": "artifacts/metaworld/task-screening/20261003Ttask-screen01/episodes/drawer-close-v3/1007/upstream/videos/metaworld-drawer-close-v3_0/eval_episode_0.mp4",
+  "video_sha256": "54865b2ba9d74b40fcb47e7ff2c352be7715c7b43e0fa8971985bedd83e70864",
+  "warnings": [
+    "checkpoint metadata declares 6D state; live/model-normalized state is 4D"
+  ]
+}
