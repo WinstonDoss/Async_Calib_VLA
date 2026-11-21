@@ -1,0 +1,70 @@
+{
+  "seed": 12102,
+  "before": 16,
+  "after": 32,
+  "switch": 48,
+  "arm": "oracle",
+  "fixed": 16,
+  "initial_hash": "33ca0b80d8ff6691612a48ec39ab1069d748fcc2265187cadfa35b2dbb88f076",
+  "min_camera_std": 47.24936125884665,
+  "steps": 59,
+  "queries": [
+    {
+      "step": 0,
+      "age": 0,
+      "shift": 0
+    },
+    {
+      "step": 16,
+      "age": 16,
+      "shift": 16
+    },
+    {
+      "step": 32,
+      "age": 16,
+      "shift": 16
+    },
+    {
+      "step": 48,
+      "age": 32,
+      "shift": 32
+    }
+  ],
+  "probe": {
+    "step": 48,
+    "image_hash": "eb27c1ac7dde5b0670a846cdeb83dd7a1db235d39db165b4d064dcba31f3760e",
+    "states_hash": "854a43963b3ef571c5ffc1e06e216f9a45a60f935a391666758038d373394f2f",
+    "actions_hash": "6a912ef3a69b1b6cb2e22bf15134bd78a9aae8e63ed92b2326be20654c772868",
+    "shifts": {
+      "fixed": 16,
+      "matcher": 34,
+      "oracle": 32
+    },
+    "first_commands": {
+      "fixed": [
+        2.0057129859924316,
+        0.004463255405426025,
+        0.4360259175300598,
+        0.9743931293487549
+      ],
+      "matcher": [
+        2.3868236541748047,
+        0.578156590461731,
+        -0.3397795557975769,
+        0.9604347944259644
+      ],
+      "oracle": [
+        2.4109086990356445,
+        0.6652981042861938,
+        -0.4975423216819763,
+        0.9692981839179993
+      ]
+    },
+    "chunk_hashes": {
+      "fixed": "dfaee223b7c67df7a5b707e1637a55f7284a19846b067651d92099783c56e293",
+      "matcher": "0c5b7ec421877adbafe7b56634b730c46ad5ba0a15ff05d558ac8c102095deea",
+      "oracle": "6269d319aa785d4faa4f62ca00185866c2ad98db9a3614d70e46db686d641c5f"
+    }
+  },
+  "success": true
+}

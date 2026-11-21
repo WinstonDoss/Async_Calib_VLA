@@ -83,8 +83,7 @@ weights, and requires a `(1, 7)` action.
   exact source snapshots, and deterministic per-file/tree hashes.
 - `tests/`: unit coverage plus an opt-in live EGL construction/reset/step test.
 
-No fine-tuning, estimator, correction model, task switching, delay sweep, or
-later milestone work is included.
+The LIBERO baseline uses frozen policy weights.
 
 ## Meta-World single-camera baseline
 
@@ -94,3 +93,9 @@ It compares the official two-placeholder configuration with genuine one-camera
 SmolVLA inference over ten strictly paired `metaworld-push-v3` seeds. Bootstrap
 and execution use `scripts/bootstrap_metaworld_environment.sh` and
 `scripts/run_metaworld_baseline.sh`; they do not alter the LIBERO environment.
+
+## Hidden camera-delay estimation
+
+The [dataset and training guide](docs/delay-estimators.md) describes the learned matcher and position baseline. The [button-press pilot](results/delay_estimators_pilot/report.md), [faucet transfer test](results/faucet_transfer/report.md) and [fixed-offset and switching-delay experiment](results/faucet_switch/report.md) report the results with frozen SmolVLA.
+
+Open [the faucet lesson](results/faucet_switch/index.html) locally for the interactive seed walkthrough. The page includes the camera frame and action commands that the controllers compared.
