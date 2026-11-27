@@ -1,14 +1,13 @@
 # Hidden camera-delay estimation
 
-Run from this repository on dtc-3090. The four stages use the pinned Meta-World runtime and write to `artifacts/estimators/v1`. The default offline Hugging Face cache is under the metaworld-single-camera worktree. Use `--runtime-root` to point at another copy of that cache and `--out` for an independent run.
+Complete the [README setup](../README.md#reproduce-the-experiments), then run from the repository root with the `idl-vla-metaworld` environment active. The four stages use the pinned Meta-World runtime and write to `artifacts/estimators/v1`. The README populates the default offline Hugging Face cache under `.worktrees/metaworld-single-camera`. Use `--runtime-root` to point at another copy of that cache and `--out` for an independent run.
 
 ```bash
 export PYTHONPATH="$PWD/src"
-PY="$HOME/miniconda3/envs/idl-vla-metaworld/bin/python"
-"$PY" scripts/delay_estimators.py collect
-"$PY" scripts/delay_estimators.py train
-"$PY" scripts/delay_estimators.py evaluate
-"$PY" scripts/delay_estimators.py pilot
+python scripts/delay_estimators.py collect
+python scripts/delay_estimators.py train
+python scripts/delay_estimators.py evaluate
+python scripts/delay_estimators.py pilot
 ```
 
 Collection resumes from the checksummed manifest. `collect --limit 1` verifies the first shard and projects storage before the full collection. Each episode contains the policy's synchronized observation stream resized to 128×128 RGB, the four observed state values and the four actions passed to the simulator. The reset observation precedes action zero. The terminal observation is retained. The loader splits by seed and constructs stale inputs on read.
@@ -21,7 +20,7 @@ The pilot uses the same estimate for historical-state retrieval and action shift
 
 ## Replaying the faucet experiments
 
-The [trained heads](../checkpoints/delay-estimators/) and [dataset manifest](../results/delay_estimators_pilot/dataset.json) are sufficient to load the two estimators. The faucet evaluators also require the pinned Meta-World environment, cached SmolVLA and ResNet-18 weights, and an EGL-capable GPU. Run the following in a fresh checkout with the runtime cache available at `.worktrees/metaworld-single-camera`. The per-episode records are generated locally.
+The [trained heads](../checkpoints/delay-estimators/) and [dataset manifest](../results/delay_estimators_pilot/dataset.json) are sufficient to load the two estimators. The faucet evaluators also require the pinned Meta-World environment, cached SmolVLA and ResNet-18 weights, and an EGL-capable GPU. Run the following from the repository root in the environment prepared by the README. The per-episode records are generated locally.
 
 ```bash
 export PYTHONPATH="$PWD/src"

@@ -14,11 +14,19 @@ For a closer look at one decision, open the [interactive faucet walkthrough](res
 
 ## Reproduce the experiments
 
-Run from the repository root on a CUDA GPU with EGL rendering. The bootstrap script targets the original Conda prefix shown below. On that setup, these commands install the pinned Meta-World runtime and populate the offline model cache used by the faucet evaluators.
+Use Linux with Git, Conda, an NVIDIA GPU with CUDA and EGL support, and internet access for the initial downloads. Start from a fresh checkout of this branch.
 
 ```bash
+git clone --branch winston-2026-11-21-delay-estimation https://github.com/WinstonDoss/Async_Calib_VLA.git
+cd Async_Calib_VLA
 scripts/bootstrap_metaworld_environment.sh
-conda activate /home/dtc/miniconda3/envs/idl-vla-metaworld
+```
+
+From the repository root, activate the environment by name and download the pinned model inputs. The download command creates the cache directory used by the estimators and faucet evaluators.
+
+```bash
+source "$(conda info --base)/etc/profile.d/conda.sh"
+conda activate idl-vla-metaworld
 export PYTHONPATH="$PWD/src"
 runtime_root="$PWD/.worktrees/metaworld-single-camera"
 python scripts/download_metaworld_inputs.py \

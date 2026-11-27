@@ -2,16 +2,21 @@
 set -euo pipefail
 
 project_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
-env_prefix=/home/dtc/miniconda3/envs/idl-vla-metaworld
+env_name=idl-vla-metaworld
 lerobot_dir="$project_root/.external/lerobot"
 lerobot_commit=5aa74557f84c54d4b458f8b9643c5aa2982acfed
 export UV_CACHE_DIR="$project_root/.cache/uv"
 
-if [[ ! -x "$env_prefix/bin/python" ]]; then
-    conda env create --file "$project_root/environment.metaworld.yml"
+# Ask Conda for the prefix so custom envs_dirs and non-default installs work.
+find_env_prefix() {
+    conda run -n "$env_name" printenv CONDA_PREFIX
+}
+if ! env_prefix=$(find_env_prefix 2>/dev/null); then
+    conda env create -n "$env_name" --file "$project_root/environment.metaworld.yml"
+    env_prefix=$(find_env_prefix)
 fi
 
-actual_python=$($env_prefix/bin/python -c 'import platform; print(platform.python_version())')
+actual_python=$("$env_prefix/bin/python" -c 'import platform; print(platform.python_version())')
 if [[ "$actual_python" != 3.12.13 ]]; then
     echo "idl-vla-metaworld has Python $actual_python; expected 3.12.13" >&2
     exit 2
