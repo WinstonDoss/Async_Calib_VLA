@@ -1,0 +1,52 @@
+{
+  "task": "faucet-open-v3",
+  "revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+  "weights": "6d3ce9f40627a247fa1c289517ec67da495810a58305c9bb1ec8588dfda0a736",
+  "cadence": 16,
+  "camera": "corner2",
+  "resize": "PIL bilinear 128x128 RGB uint8",
+  "schema": 1,
+  "trained_on": "button-press-topdown-v3",
+  "seeds": [
+    11000,
+    11001,
+    11002,
+    11003,
+    11004,
+    11005,
+    11006,
+    11007,
+    11008,
+    11009,
+    11010,
+    11011,
+    11012,
+    11013,
+    11014,
+    11015,
+    11016,
+    11017,
+    11018,
+    11019,
+    11020,
+    11021,
+    11022,
+    11023,
+    11024,
+    11025,
+    11026,
+    11027,
+    11028,
+    11029
+  ],
+  "delays": [
+    16,
+    32
+  ],
+  "estimator_sha256": {
+    "matcher": "12e358c6ca3b7aa371e1dc6cc96f78da8466c1515aec03dd1712f0444f462b2b",
+    "position": "b751c47544f426fe6c04a37a299dd7cadbeab7a772e653a53cb933466d3d0f01"
+  },
+  "replay_after_step": 34,
+  "replay": "causal delayed views of each synchronized trajectory at policy query times"
+}

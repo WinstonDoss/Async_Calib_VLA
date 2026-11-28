@@ -1,0 +1,2537 @@
+{
+  "selection": {
+    "offset": 16,
+    "success_counts_200_400": {
+      "0": [
+        3,
+        0
+      ],
+      "8": [
+        4,
+        2
+      ],
+      "16": [
+        7,
+        7
+      ],
+      "20": [
+        5,
+        7
+      ],
+      "24": [
+        6,
+        7
+      ],
+      "28": [
+        4,
+        7
+      ],
+      "32": [
+        2,
+        7
+      ],
+      "34": [
+        2,
+        7
+      ]
+    },
+    "validation_episodes": 128
+  },
+  "test_episodes": 480,
+  "cells": {
+    "16-16": {
+      "success": {
+        "fixed": 27,
+        "matcher": 21,
+        "oracle": 27
+      },
+      "seeds": [
+        12100,
+        12101,
+        12102,
+        12103,
+        12104,
+        12105,
+        12106,
+        12107,
+        12108,
+        12109,
+        12110,
+        12111,
+        12112,
+        12113,
+        12114,
+        12115,
+        12116,
+        12117,
+        12118,
+        12119,
+        12120,
+        12121,
+        12122,
+        12123,
+        12124,
+        12125,
+        12126,
+        12127,
+        12128,
+        12129
+      ],
+      "discordance": {
+        "matcher_vs_fixed": {
+          "first_only": 0,
+          "second_only": 6
+        },
+        "matcher_vs_oracle": {
+          "first_only": 0,
+          "second_only": 6
+        },
+        "fixed_vs_oracle": {
+          "first_only": 0,
+          "second_only": 0
+        }
+      },
+      "success_by_seed": {
+        "fixed": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "matcher": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "oracle": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "16-32": {
+      "success": {
+        "fixed": 27,
+        "matcher": 21,
+        "oracle": 26
+      },
+      "seeds": [
+        12100,
+        12101,
+        12102,
+        12103,
+        12104,
+        12105,
+        12106,
+        12107,
+        12108,
+        12109,
+        12110,
+        12111,
+        12112,
+        12113,
+        12114,
+        12115,
+        12116,
+        12117,
+        12118,
+        12119,
+        12120,
+        12121,
+        12122,
+        12123,
+        12124,
+        12125,
+        12126,
+        12127,
+        12128,
+        12129
+      ],
+      "discordance": {
+        "matcher_vs_fixed": {
+          "first_only": 0,
+          "second_only": 6
+        },
+        "matcher_vs_oracle": {
+          "first_only": 0,
+          "second_only": 5
+        },
+        "fixed_vs_oracle": {
+          "first_only": 1,
+          "second_only": 0
+        }
+      },
+      "success_by_seed": {
+        "fixed": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "matcher": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "oracle": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "all_controllers_reached_query": {
+        "seeds": 20,
+        "success": {
+          "fixed": 17,
+          "matcher": 11,
+          "oracle": 16
+        }
+      },
+      "vs_constant_start": {
+        "fixed": {
+          "success_switch_vs_keep": {
+            "first_only": 0,
+            "second_only": 0
+          },
+          "first_query_pairs": 20,
+          "estimate_moves_in_switch_direction": 0,
+          "estimate_unchanged": 20,
+          "estimate_moves_opposite": 0,
+          "estimate_closer_to_new_age": 0,
+          "within_new_age_if_delay_kept": 0,
+          "median_signed_shift_toward_new_ms": 0.0
+        },
+        "matcher": {
+          "success_switch_vs_keep": {
+            "first_only": 0,
+            "second_only": 0
+          },
+          "first_query_pairs": 20,
+          "estimate_moves_in_switch_direction": 12,
+          "estimate_unchanged": 8,
+          "estimate_moves_opposite": 0,
+          "estimate_closer_to_new_age": 3,
+          "within_new_age_if_delay_kept": 17,
+          "median_signed_shift_toward_new_ms": 18.75
+        },
+        "oracle": {
+          "success_switch_vs_keep": {
+            "first_only": 0,
+            "second_only": 1
+          },
+          "first_query_pairs": 20,
+          "estimate_moves_in_switch_direction": 20,
+          "estimate_unchanged": 0,
+          "estimate_moves_opposite": 0,
+          "estimate_closer_to_new_age": 20,
+          "within_new_age_if_delay_kept": 0,
+          "median_signed_shift_toward_new_ms": 200.0
+        }
+      },
+      "tracking": {
+        "fixed": {
+          "schedules": 30,
+          "physical_switch": 29,
+          "post_query": 20,
+          "ended_before_post_query": 10,
+          "last_pre_within": 20,
+          "first_within": 0,
+          "first_exact": 0,
+          "pre_and_first_within": 0,
+          "pre_and_ever_within": 0,
+          "first_moves_toward_new": 0,
+          "median_signed_change_toward_new_steps": 0.0,
+          "first_MAE_ms": 200.0,
+          "post_query_weighted_MAE_ms": 200.0,
+          "ever_within": 0,
+          "never_within_given_post": 20,
+          "median_wait_for_first_decision_ms": 87.5,
+          "median_first_hit_from_switch_ms": null,
+          "next_query_after_hit_available": 0,
+          "next_query_still_within": 0,
+          "hit_seeds": []
+        },
+        "matcher": {
+          "schedules": 30,
+          "physical_switch": 28,
+          "post_query": 20,
+          "ended_before_post_query": 10,
+          "last_pre_within": 18,
+          "first_within": 20,
+          "first_exact": 0,
+          "pre_and_first_within": 18,
+          "pre_and_ever_within": 18,
+          "first_moves_toward_new": 20,
+          "median_signed_change_toward_new_steps": 15.0,
+          "first_MAE_ms": 23.75,
+          "post_query_weighted_MAE_ms": 178.7087912087912,
+          "ever_within": 20,
+          "never_within_given_post": 0,
+          "median_wait_for_first_decision_ms": 87.5,
+          "median_first_hit_from_switch_ms": 87.5,
+          "next_query_after_hit_available": 11,
+          "next_query_still_within": 8,
+          "hit_seeds": [
+            12100,
+            12102,
+            12104,
+            12105,
+            12106,
+            12107,
+            12108,
+            12110,
+            12111,
+            12112,
+            12113,
+            12115,
+            12118,
+            12120,
+            12121,
+            12123,
+            12124,
+            12125,
+            12126,
+            12129
+          ]
+        },
+        "oracle": {
+          "schedules": 30,
+          "physical_switch": 29,
+          "post_query": 20,
+          "ended_before_post_query": 10,
+          "last_pre_within": 20,
+          "first_within": 20,
+          "first_exact": 20,
+          "pre_and_first_within": 20,
+          "pre_and_ever_within": 20,
+          "first_moves_toward_new": 20,
+          "median_signed_change_toward_new_steps": 16.0,
+          "first_MAE_ms": 0.0,
+          "post_query_weighted_MAE_ms": 0.0,
+          "ever_within": 20,
+          "never_within_given_post": 0,
+          "median_wait_for_first_decision_ms": 87.5,
+          "median_first_hit_from_switch_ms": 87.5,
+          "next_query_after_hit_available": 7,
+          "next_query_still_within": 7,
+          "hit_seeds": [
+            12100,
+            12102,
+            12104,
+            12105,
+            12106,
+            12107,
+            12108,
+            12110,
+            12111,
+            12112,
+            12113,
+            12115,
+            12118,
+            12120,
+            12121,
+            12123,
+            12124,
+            12125,
+            12126,
+            12129
+          ]
+        }
+      },
+      "single_command": {
+        "available": 20,
+        "all_three_near": 0,
+        "unreached": 10,
+        "success": {
+          "fixed": 16,
+          "matcher": 16,
+          "oracle": 16
+        },
+        "pairs": {
+          "matcher_vs_fixed": {
+            "median_max_abs_raw": 0.5178486108779907,
+            "median_max_abs_clipped": 0.3755185008049011,
+            "near": 0,
+            "different": 20,
+            "first_only": 0,
+            "second_only": 0,
+            "flips_near": 0,
+            "flips_different": 0
+          },
+          "matcher_vs_oracle": {
+            "median_max_abs_raw": 0.1733558177947998,
+            "median_max_abs_clipped": 0.12419943511486053,
+            "near": 5,
+            "different": 15,
+            "first_only": 0,
+            "second_only": 0,
+            "flips_near": 0,
+            "flips_different": 0
+          },
+          "fixed_vs_oracle": {
+            "median_max_abs_raw": 0.39173293113708496,
+            "median_max_abs_clipped": 0.3641263395547867,
+            "near": 0,
+            "different": 20,
+            "first_only": 0,
+            "second_only": 0,
+            "flips_near": 0,
+            "flips_different": 0
+          }
+        },
+        "per_seed": [
+          {
+            "seed": 12100,
+            "switch": 47,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                -0.7828918099403381,
+                -0.4436085820198059,
+                2.162135124206543,
+                0.9982353448867798
+              ],
+              "matcher": [
+                2.5192372798919678,
+                0.437286913394928,
+                -0.03221423178911209,
+                0.9812124371528625
+              ],
+              "oracle": [
+                2.5268867015838623,
+                0.4364621937274933,
+                0.008699789643287659,
+                0.9973422884941101
+              ]
+            },
+            "successes": {
+              "fixed": false,
+              "matcher": false,
+              "oracle": false
+            }
+          },
+          {
+            "seed": 12102,
+            "switch": 48,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.0057129859924316,
+                0.004463255405426025,
+                0.4360259175300598,
+                0.9743931293487549
+              ],
+              "matcher": [
+                2.3868236541748047,
+                0.578156590461731,
+                -0.3397795557975769,
+                0.9604347944259644
+              ],
+              "oracle": [
+                2.4109086990356445,
+                0.6652981042861938,
+                -0.4975423216819763,
+                0.9692981839179993
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12104,
+            "switch": 51,
+            "step": 64,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.725163698196411,
+                0.5003063082695007,
+                0.19243179261684418,
+                0.9818081855773926
+              ],
+              "matcher": [
+                2.997192144393921,
+                1.659749984741211,
+                -0.013173095881938934,
+                0.983352780342102
+              ],
+              "oracle": [
+                3.0914878845214844,
+                1.6230967044830322,
+                0.2099667638540268,
+                0.9656234383583069
+              ]
+            },
+            "successes": {
+              "fixed": false,
+              "matcher": false,
+              "oracle": false
+            }
+          },
+          {
+            "seed": 12105,
+            "switch": 38,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.1439013481140137,
+                0.5329850912094116,
+                -0.25469261407852173,
+                0.9903411269187927
+              ],
+              "matcher": [
+                2.605905771255493,
+                0.7080965042114258,
+                0.3181622624397278,
+                0.9697303771972656
+              ],
+              "oracle": [
+                2.475708246231079,
+                0.3657798767089844,
+                0.33965200185775757,
+                0.9866781830787659
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12106,
+            "switch": 32,
+            "step": 32,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 31,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                -0.08802124857902527,
+                0.7522872686386108,
+                -2.0739552974700928,
+                0.9924511909484863
+              ],
+              "matcher": [
+                0.04862062633037567,
+                -0.10789990425109863,
+                -1.5841150283813477,
+                0.9530436992645264
+              ],
+              "oracle": [
+                0.06964297592639923,
+                -0.13086730241775513,
+                -1.4112472534179688,
+                0.9624474048614502
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12107,
+            "switch": 40,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.17360520362854,
+                0.674207329750061,
+                -0.2510458827018738,
+                0.9622786045074463
+              ],
+              "matcher": [
+                2.6419143676757812,
+                0.6436793208122253,
+                0.08147862553596497,
+                0.9679558873176575
+              ],
+              "oracle": [
+                2.4018466472625732,
+                0.5273306369781494,
+                0.10215207934379578,
+                0.9668675661087036
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12108,
+            "switch": 50,
+            "step": 64,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.853562593460083,
+                0.7306767106056213,
+                -0.08775324374437332,
+                0.9820638298988342
+              ],
+              "matcher": [
+                2.9414258003234863,
+                1.5169899463653564,
+                0.057099491357803345,
+                1.0105693340301514
+              ],
+              "oracle": [
+                2.883967161178589,
+                1.4681233167648315,
+                0.06729313731193542,
+                0.9737011194229126
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12110,
+            "switch": 46,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.330343008041382,
+                0.8978142738342285,
+                -0.10477489233016968,
+                0.967589795589447
+              ],
+              "matcher": [
+                2.584425926208496,
+                0.3304262161254883,
+                0.20784176886081696,
+                0.982684314250946
+              ],
+              "oracle": [
+                2.5222012996673584,
+                0.5390779972076416,
+                0.09686295688152313,
+                0.9773730635643005
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12111,
+            "switch": 43,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                0.3384370505809784,
+                -0.9021287560462952,
+                1.8919237852096558,
+                0.9638763070106506
+              ],
+              "matcher": [
+                2.264125108718872,
+                0.4992540776729584,
+                -0.2933405041694641,
+                0.9797186255455017
+              ],
+              "oracle": [
+                2.198899030685425,
+                0.5223547220230103,
+                -0.3515623211860657,
+                0.9673283696174622
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12112,
+            "switch": 33,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.3426263332366943,
+                0.8756647109985352,
+                -0.1344556361436844,
+                0.9831549525260925
+              ],
+              "matcher": [
+                2.587770462036133,
+                0.5248156785964966,
+                0.21281670033931732,
+                0.9718438982963562
+              ],
+              "oracle": [
+                2.4856276512145996,
+                0.5126538276672363,
+                0.23506076633930206,
+                0.9844675660133362
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12113,
+            "switch": 40,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.2891716957092285,
+                0.24248826503753662,
+                -0.0881480723619461,
+                0.9586935043334961
+              ],
+              "matcher": [
+                2.22004771232605,
+                0.4613759517669678,
+                -0.48366135358810425,
+                0.9564436674118042
+              ],
+              "oracle": [
+                2.1611506938934326,
+                0.3389590382575989,
+                -0.04455406963825226,
+                0.9234932065010071
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12115,
+            "switch": 33,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.533665180206299,
+                0.879790723323822,
+                -0.17130057513713837,
+                0.9816601276397705
+              ],
+              "matcher": [
+                2.3534305095672607,
+                0.4437903165817261,
+                0.01037856936454773,
+                1.0000840425491333
+              ],
+              "oracle": [
+                2.315761089324951,
+                0.5016068816184998,
+                0.09689639508724213,
+                0.98407381772995
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12118,
+            "switch": 37,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.287870407104492,
+                0.5905757546424866,
+                -0.2059263288974762,
+                1.0143965482711792
+              ],
+              "matcher": [
+                2.529360294342041,
+                0.4326465129852295,
+                0.1375209242105484,
+                0.9844024777412415
+              ],
+              "oracle": [
+                2.4737939834594727,
+                0.37651732563972473,
+                0.3264351487159729,
+                0.9869657754898071
+              ]
+            },
+            "successes": {
+              "fixed": false,
+              "matcher": false,
+              "oracle": false
+            }
+          },
+          {
+            "seed": 12120,
+            "switch": 41,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.0802080631256104,
+                0.7297057509422302,
+                -0.17532198131084442,
+                0.9994760751724243
+              ],
+              "matcher": [
+                2.4201858043670654,
+                0.4591187536716461,
+                0.08449496328830719,
+                0.9659140706062317
+              ],
+              "oracle": [
+                2.485490083694458,
+                0.5800736546516418,
+                0.03953269124031067,
+                0.9841187000274658
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12121,
+            "switch": 32,
+            "step": 32,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 31,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                -0.16574278473854065,
+                0.9854047298431396,
+                -1.8670915365219116,
+                0.9777935743331909
+              ],
+              "matcher": [
+                0.13613709807395935,
+                -0.04048478603363037,
+                -1.5416642427444458,
+                0.9809989333152771
+              ],
+              "oracle": [
+                0.1263100653886795,
+                -0.035594403743743896,
+                -1.367820382118225,
+                0.9815575480461121
+              ]
+            },
+            "successes": {
+              "fixed": false,
+              "matcher": false,
+              "oracle": false
+            }
+          },
+          {
+            "seed": 12123,
+            "switch": 47,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.2710487842559814,
+                0.6161774396896362,
+                -0.0859641507267952,
+                0.9592723250389099
+              ],
+              "matcher": [
+                2.5538575649261475,
+                0.42189013957977295,
+                0.23814789950847626,
+                0.9725646376609802
+              ],
+              "oracle": [
+                2.4537596702575684,
+                0.39972221851348877,
+                0.10443525016307831,
+                0.970026433467865
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12124,
+            "switch": 48,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.3726589679718018,
+                0.612504780292511,
+                -0.12626418471336365,
+                0.9680247902870178
+              ],
+              "matcher": [
+                2.6852521896362305,
+                0.6640044450759888,
+                0.1134580671787262,
+                0.9617246389389038
+              ],
+              "oracle": [
+                2.572981357574463,
+                0.5939145088195801,
+                0.122116819024086,
+                0.9654900431632996
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12125,
+            "switch": 42,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.4451208114624023,
+                0.430008202791214,
+                0.004702329635620117,
+                0.98370760679245
+              ],
+              "matcher": [
+                2.6822197437286377,
+                0.5213372111320496,
+                0.021125510334968567,
+                0.9702382683753967
+              ],
+              "oracle": [
+                2.5949623584747314,
+                0.34392982721328735,
+                0.11408966779708862,
+                0.9633929133415222
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12126,
+            "switch": 41,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.2851343154907227,
+                0.5157760381698608,
+                -0.046639904379844666,
+                0.9880251884460449
+              ],
+              "matcher": [
+                2.852802276611328,
+                0.5302157998085022,
+                0.11179095506668091,
+                0.9776817560195923
+              ],
+              "oracle": [
+                2.6332223415374756,
+                0.40277183055877686,
+                0.13572116196155548,
+                0.9795839190483093
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12129,
+            "switch": 38,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 32
+            },
+            "commands": {
+              "fixed": [
+                2.4638168811798096,
+                0.7074419856071472,
+                -0.1834545135498047,
+                0.9858748316764832
+              ],
+              "matcher": [
+                2.840559244155884,
+                0.5490507483482361,
+                0.17206920683383942,
+                0.9573646187782288
+              ],
+              "oracle": [
+                2.67972731590271,
+                0.49686700105667114,
+                -0.07092174887657166,
+                0.9684956669807434
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          }
+        ]
+      }
+    },
+    "32-16": {
+      "success": {
+        "fixed": 24,
+        "matcher": 26,
+        "oracle": 28
+      },
+      "seeds": [
+        12100,
+        12101,
+        12102,
+        12103,
+        12104,
+        12105,
+        12106,
+        12107,
+        12108,
+        12109,
+        12110,
+        12111,
+        12112,
+        12113,
+        12114,
+        12115,
+        12116,
+        12117,
+        12118,
+        12119,
+        12120,
+        12121,
+        12122,
+        12123,
+        12124,
+        12125,
+        12126,
+        12127,
+        12128,
+        12129
+      ],
+      "discordance": {
+        "matcher_vs_fixed": {
+          "first_only": 5,
+          "second_only": 3
+        },
+        "matcher_vs_oracle": {
+          "first_only": 0,
+          "second_only": 2
+        },
+        "fixed_vs_oracle": {
+          "first_only": 1,
+          "second_only": 5
+        }
+      },
+      "success_by_seed": {
+        "fixed": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "matcher": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "oracle": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "all_controllers_reached_query": {
+        "seeds": 20,
+        "success": {
+          "fixed": 15,
+          "matcher": 16,
+          "oracle": 18
+        }
+      },
+      "vs_constant_start": {
+        "fixed": {
+          "success_switch_vs_keep": {
+            "first_only": 1,
+            "second_only": 0
+          },
+          "first_query_pairs": 26,
+          "estimate_moves_in_switch_direction": 0,
+          "estimate_unchanged": 26,
+          "estimate_moves_opposite": 0,
+          "estimate_closer_to_new_age": 0,
+          "within_new_age_if_delay_kept": 26,
+          "median_signed_shift_toward_new_ms": 0.0
+        },
+        "matcher": {
+          "success_switch_vs_keep": {
+            "first_only": 0,
+            "second_only": 0
+          },
+          "first_query_pairs": 21,
+          "estimate_moves_in_switch_direction": 12,
+          "estimate_unchanged": 8,
+          "estimate_moves_opposite": 1,
+          "estimate_closer_to_new_age": 12,
+          "within_new_age_if_delay_kept": 0,
+          "median_signed_shift_toward_new_ms": 12.5
+        },
+        "oracle": {
+          "success_switch_vs_keep": {
+            "first_only": 1,
+            "second_only": 0
+          },
+          "first_query_pairs": 20,
+          "estimate_moves_in_switch_direction": 20,
+          "estimate_unchanged": 0,
+          "estimate_moves_opposite": 0,
+          "estimate_closer_to_new_age": 20,
+          "within_new_age_if_delay_kept": 0,
+          "median_signed_shift_toward_new_ms": 200.0
+        }
+      },
+      "tracking": {
+        "fixed": {
+          "schedules": 30,
+          "physical_switch": 30,
+          "post_query": 26,
+          "ended_before_post_query": 4,
+          "last_pre_within": 2,
+          "first_within": 26,
+          "first_exact": 26,
+          "pre_and_first_within": 2,
+          "pre_and_ever_within": 2,
+          "first_moves_toward_new": 0,
+          "median_signed_change_toward_new_steps": 0.0,
+          "first_MAE_ms": 0.0,
+          "post_query_weighted_MAE_ms": 0.0,
+          "ever_within": 26,
+          "never_within_given_post": 0,
+          "median_wait_for_first_decision_ms": 106.25,
+          "median_first_hit_from_switch_ms": 106.25,
+          "next_query_after_hit_available": 15,
+          "next_query_still_within": 15,
+          "hit_seeds": [
+            12100,
+            12101,
+            12102,
+            12103,
+            12104,
+            12105,
+            12106,
+            12107,
+            12109,
+            12110,
+            12111,
+            12112,
+            12113,
+            12114,
+            12115,
+            12116,
+            12118,
+            12119,
+            12120,
+            12121,
+            12122,
+            12123,
+            12124,
+            12125,
+            12126,
+            12129
+          ]
+        },
+        "matcher": {
+          "schedules": 30,
+          "physical_switch": 28,
+          "post_query": 21,
+          "ended_before_post_query": 9,
+          "last_pre_within": 21,
+          "first_within": 2,
+          "first_exact": 0,
+          "pre_and_first_within": 2,
+          "pre_and_ever_within": 5,
+          "first_moves_toward_new": 2,
+          "median_signed_change_toward_new_steps": -2.0,
+          "first_MAE_ms": 185.11904761904762,
+          "post_query_weighted_MAE_ms": 133.61111111111111,
+          "ever_within": 5,
+          "never_within_given_post": 16,
+          "median_wait_for_first_decision_ms": 87.5,
+          "median_first_hit_from_switch_ms": 212.5,
+          "next_query_after_hit_available": 5,
+          "next_query_still_within": 0,
+          "hit_seeds": [
+            12100,
+            12105,
+            12106,
+            12118,
+            12121
+          ]
+        },
+        "oracle": {
+          "schedules": 30,
+          "physical_switch": 28,
+          "post_query": 20,
+          "ended_before_post_query": 10,
+          "last_pre_within": 20,
+          "first_within": 20,
+          "first_exact": 20,
+          "pre_and_first_within": 20,
+          "pre_and_ever_within": 20,
+          "first_moves_toward_new": 18,
+          "median_signed_change_toward_new_steps": 16.0,
+          "first_MAE_ms": 0.0,
+          "post_query_weighted_MAE_ms": 0.0,
+          "ever_within": 20,
+          "never_within_given_post": 0,
+          "median_wait_for_first_decision_ms": 87.5,
+          "median_first_hit_from_switch_ms": 87.5,
+          "next_query_after_hit_available": 5,
+          "next_query_still_within": 5,
+          "hit_seeds": [
+            12100,
+            12101,
+            12102,
+            12104,
+            12105,
+            12106,
+            12107,
+            12110,
+            12111,
+            12112,
+            12113,
+            12115,
+            12118,
+            12120,
+            12121,
+            12123,
+            12124,
+            12125,
+            12126,
+            12129
+          ]
+        }
+      },
+      "single_command": {
+        "available": 20,
+        "all_three_near": 1,
+        "unreached": 10,
+        "success": {
+          "fixed": 18,
+          "matcher": 18,
+          "oracle": 18
+        },
+        "pairs": {
+          "matcher_vs_fixed": {
+            "median_max_abs_raw": 0.4044474959373474,
+            "median_max_abs_clipped": 0.3125467002391815,
+            "near": 1,
+            "different": 19,
+            "first_only": 0,
+            "second_only": 0,
+            "flips_near": 0,
+            "flips_different": 0
+          },
+          "matcher_vs_oracle": {
+            "median_max_abs_raw": 0.4044474959373474,
+            "median_max_abs_clipped": 0.3125467002391815,
+            "near": 1,
+            "different": 19,
+            "first_only": 0,
+            "second_only": 0,
+            "flips_near": 0,
+            "flips_different": 0
+          },
+          "fixed_vs_oracle": {
+            "median_max_abs_raw": 0.0,
+            "median_max_abs_clipped": 0.0,
+            "near": 20,
+            "different": 0,
+            "first_only": 0,
+            "second_only": 0,
+            "flips_near": 0,
+            "flips_different": 0
+          }
+        },
+        "per_seed": [
+          {
+            "seed": 12100,
+            "switch": 47,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.087977886199951,
+                0.5421557426452637,
+                0.6976155638694763,
+                1.0140104293823242
+              ],
+              "matcher": [
+                2.7452287673950195,
+                0.8175675868988037,
+                0.11478731036186218,
+                0.9877945184707642
+              ],
+              "oracle": [
+                2.087977886199951,
+                0.5421557426452637,
+                0.6976155638694763,
+                1.0140104293823242
+              ]
+            },
+            "successes": {
+              "fixed": false,
+              "matcher": false,
+              "oracle": false
+            }
+          },
+          {
+            "seed": 12101,
+            "switch": 54,
+            "step": 64,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 24,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                3.0320944786071777,
+                0.9048817157745361,
+                0.12138663232326508,
+                1.0031237602233887
+              ],
+              "matcher": [
+                3.184443712234497,
+                1.7647109031677246,
+                0.16610689461231232,
+                1.000976324081421
+              ],
+              "oracle": [
+                3.0320944786071777,
+                0.9048817157745361,
+                0.12138663232326508,
+                1.0031237602233887
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12102,
+            "switch": 48,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 33,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.4390101432800293,
+                0.32125693559646606,
+                -0.10092433542013168,
+                0.9792478084564209
+              ],
+              "matcher": [
+                2.4823856353759766,
+                0.7399894595146179,
+                -0.06991904973983765,
+                0.9822239279747009
+              ],
+              "oracle": [
+                2.4390101432800293,
+                0.32125693559646606,
+                -0.10092433542013168,
+                0.9792478084564209
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12104,
+            "switch": 51,
+            "step": 64,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.9120519161224365,
+                0.9086551070213318,
+                0.19696800410747528,
+                0.9745060205459595
+              ],
+              "matcher": [
+                2.6971585750579834,
+                1.718738079071045,
+                0.0460648387670517,
+                0.9776617884635925
+              ],
+              "oracle": [
+                2.9120519161224365,
+                0.9086551070213318,
+                0.19696800410747528,
+                0.9745060205459595
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12105,
+            "switch": 38,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.5209665298461914,
+                0.3151050806045532,
+                -0.003210723400115967,
+                0.9845150113105774
+              ],
+              "matcher": [
+                2.8287882804870605,
+                1.088393211364746,
+                0.3264812231063843,
+                0.9824678897857666
+              ],
+              "oracle": [
+                2.5209665298461914,
+                0.3151050806045532,
+                -0.003210723400115967,
+                0.9845150113105774
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12106,
+            "switch": 32,
+            "step": 32,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 19,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                0.11211490631103516,
+                -0.08779597282409668,
+                -1.5442959070205688,
+                0.9728809595108032
+              ],
+              "matcher": [
+                0.08312009274959564,
+                -0.15435099601745605,
+                -1.3967247009277344,
+                0.9804855585098267
+              ],
+              "oracle": [
+                0.11211490631103516,
+                -0.08779597282409668,
+                -1.5442959070205688,
+                0.9728809595108032
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12107,
+            "switch": 40,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 31,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.055607318878174,
+                0.20637860894203186,
+                0.2712637782096863,
+                0.9642603993415833
+              ],
+              "matcher": [
+                2.6694812774658203,
+                0.7597721815109253,
+                0.22923298180103302,
+                0.9792848825454712
+              ],
+              "oracle": [
+                2.055607318878174,
+                0.20637860894203186,
+                0.2712637782096863,
+                0.9642603993415833
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12110,
+            "switch": 46,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.686988353729248,
+                0.5899770259857178,
+                0.15032337605953217,
+                0.9684197306632996
+              ],
+              "matcher": [
+                2.975850820541382,
+                0.7753289937973022,
+                0.24457786977291107,
+                0.9969788193702698
+              ],
+              "oracle": [
+                2.686988353729248,
+                0.5899770259857178,
+                0.15032337605953217,
+                0.9684197306632996
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12111,
+            "switch": 43,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.46036696434021,
+                0.5783133506774902,
+                -0.21838340163230896,
+                0.9760662913322449
+              ],
+              "matcher": [
+                2.393141031265259,
+                0.7235962152481079,
+                -0.14766959846019745,
+                0.9894009232521057
+              ],
+              "oracle": [
+                2.46036696434021,
+                0.5783133506774902,
+                -0.21838340163230896,
+                0.9760662913322449
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12112,
+            "switch": 33,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 32,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.6260647773742676,
+                0.48984697461128235,
+                0.27611440420150757,
+                0.9916584491729736
+              ],
+              "matcher": [
+                2.9782869815826416,
+                0.7378958463668823,
+                0.3531365394592285,
+                1.0059013366699219
+              ],
+              "oracle": [
+                2.6260647773742676,
+                0.48984697461128235,
+                0.27611440420150757,
+                0.9916584491729736
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12113,
+            "switch": 40,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 33,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.480741262435913,
+                0.45540371537208557,
+                -0.19732755422592163,
+                0.9678115248680115
+              ],
+              "matcher": [
+                2.4612674713134766,
+                0.5973172783851624,
+                -0.1998111754655838,
+                0.9676032662391663
+              ],
+              "oracle": [
+                2.480741262435913,
+                0.45540371537208557,
+                -0.19732755422592163,
+                0.9678115248680115
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12115,
+            "switch": 33,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 32,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.546229600906372,
+                0.4653446674346924,
+                0.12752322852611542,
+                0.9900543689727783
+              ],
+              "matcher": [
+                2.842426300048828,
+                0.8555071353912354,
+                0.1606970876455307,
+                0.9969974160194397
+              ],
+              "oracle": [
+                2.546229600906372,
+                0.4653446674346924,
+                0.12752322852611542,
+                0.9900543689727783
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12118,
+            "switch": 37,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.436793804168701,
+                0.47397664189338684,
+                0.07639016211032867,
+                1.041646957397461
+              ],
+              "matcher": [
+                2.684401512145996,
+                0.7774035930633545,
+                0.1520402878522873,
+                1.0003361701965332
+              ],
+              "oracle": [
+                2.436793804168701,
+                0.47397664189338684,
+                0.07639016211032867,
+                1.041646957397461
+              ]
+            },
+            "successes": {
+              "fixed": false,
+              "matcher": false,
+              "oracle": false
+            }
+          },
+          {
+            "seed": 12120,
+            "switch": 41,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 33,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.337407112121582,
+                0.4357079863548279,
+                0.024492576718330383,
+                1.0019875764846802
+              ],
+              "matcher": [
+                2.8697617053985596,
+                0.854838490486145,
+                0.19943906366825104,
+                0.996168315410614
+              ],
+              "oracle": [
+                2.337407112121582,
+                0.4357079863548279,
+                0.024492576718330383,
+                1.0019875764846802
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12121,
+            "switch": 32,
+            "step": 32,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 18,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                0.12085410952568054,
+                -0.016959309577941895,
+                -1.545549750328064,
+                0.9731526970863342
+              ],
+              "matcher": [
+                0.07204827666282654,
+                -0.03480154275894165,
+                -1.4767358303070068,
+                0.9648537635803223
+              ],
+              "oracle": [
+                0.12085410952568054,
+                -0.016959309577941895,
+                -1.545549750328064,
+                0.9731526970863342
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12123,
+            "switch": 47,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 31,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.565840721130371,
+                0.3902114927768707,
+                0.16482050716876984,
+                0.9662553071975708
+              ],
+              "matcher": [
+                3.035344362258911,
+                0.7118779420852661,
+                0.1674051731824875,
+                0.9913546442985535
+              ],
+              "oracle": [
+                2.565840721130371,
+                0.3902114927768707,
+                0.16482050716876984,
+                0.9662553071975708
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12124,
+            "switch": 48,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.662569999694824,
+                0.4943311810493469,
+                0.10525891184806824,
+                0.9701933860778809
+              ],
+              "matcher": [
+                2.920699119567871,
+                1.0200581550598145,
+                0.14999432861804962,
+                0.9766829013824463
+              ],
+              "oracle": [
+                2.662569999694824,
+                0.4943311810493469,
+                0.10525891184806824,
+                0.9701933860778809
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12125,
+            "switch": 42,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 34,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.9807300567626953,
+                0.5849655270576477,
+                0.1953577846288681,
+                0.9842174649238586
+              ],
+              "matcher": [
+                2.9886667728424072,
+                0.93300461769104,
+                0.14835934340953827,
+                0.9830771684646606
+              ],
+              "oracle": [
+                2.9807300567626953,
+                0.5849655270576477,
+                0.1953577846288681,
+                0.9842174649238586
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12126,
+            "switch": 41,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 32,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.622026205062866,
+                0.30930376052856445,
+                0.23953671753406525,
+                0.9911695718765259
+              ],
+              "matcher": [
+                2.980750799179077,
+                0.7470166683197021,
+                0.09313029050827026,
+                0.9915874600410461
+              ],
+              "oracle": [
+                2.622026205062866,
+                0.30930376052856445,
+                0.23953671753406525,
+                0.9911695718765259
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          },
+          {
+            "seed": 12129,
+            "switch": 38,
+            "step": 48,
+            "shifts": {
+              "fixed": 16,
+              "matcher": 31,
+              "oracle": 16
+            },
+            "commands": {
+              "fixed": [
+                2.6571457386016846,
+                0.4898392856121063,
+                0.05164754390716553,
+                0.9881173372268677
+              ],
+              "matcher": [
+                3.0460774898529053,
+                0.7244800329208374,
+                -0.06842458248138428,
+                0.9789817333221436
+              ],
+              "oracle": [
+                2.6571457386016846,
+                0.4898392856121063,
+                0.05164754390716553,
+                0.9881173372268677
+              ]
+            },
+            "successes": {
+              "fixed": true,
+              "matcher": true,
+              "oracle": true
+            }
+          }
+        ]
+      }
+    },
+    "32-32": {
+      "success": {
+        "fixed": 23,
+        "matcher": 26,
+        "oracle": 27
+      },
+      "seeds": [
+        12100,
+        12101,
+        12102,
+        12103,
+        12104,
+        12105,
+        12106,
+        12107,
+        12108,
+        12109,
+        12110,
+        12111,
+        12112,
+        12113,
+        12114,
+        12115,
+        12116,
+        12117,
+        12118,
+        12119,
+        12120,
+        12121,
+        12122,
+        12123,
+        12124,
+        12125,
+        12126,
+        12127,
+        12128,
+        12129
+      ],
+      "discordance": {
+        "matcher_vs_fixed": {
+          "first_only": 5,
+          "second_only": 2
+        },
+        "matcher_vs_oracle": {
+          "first_only": 0,
+          "second_only": 1
+        },
+        "fixed_vs_oracle": {
+          "first_only": 1,
+          "second_only": 5
+        }
+      },
+      "success_by_seed": {
+        "fixed": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "matcher": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "oracle": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "min_camera_std": 40.923435375869445,
+  "original_evaluator_constant_oracle": {
+    "16": {
+      "original_success": 27,
+      "paired_success": 27,
+      "original_vs_paired": {
+        "first_only": 0,
+        "second_only": 0
+      }
+    },
+    "32": {
+      "original_success": 27,
+      "paired_success": 27,
+      "original_vs_paired": {
+        "first_only": 0,
+        "second_only": 0
+      }
+    }
+  },
+  "matcher_minus_fixed_switch_interaction_pp": {
+    "estimate": -1.6666666666666667,
+    "paired_seed_percentile_bootstrap_95": [
+      -5.0,
+      0.0
+    ]
+  },
+  "constant_paired_success_difference_pp": {
+    "matcher_vs_fixed": {
+      "estimate": -5.0,
+      "paired_seed_percentile_bootstrap_95": [
+        -18.333333333333332,
+        6.666666666666667
+      ]
+    },
+    "matcher_vs_oracle": {
+      "estimate": -11.666666666666666,
+      "paired_seed_percentile_bootstrap_95": [
+        -21.666666666666668,
+        -3.3333333333333335
+      ]
+    },
+    "fixed_vs_oracle": {
+      "estimate": -6.666666666666667,
+      "paired_seed_percentile_bootstrap_95": [
+        -15.0,
+        0.0
+      ]
+    }
+  },
+  "switch_paired_success_difference_pp": {
+    "matcher_vs_fixed": {
+      "estimate": -6.666666666666667,
+      "paired_seed_percentile_bootstrap_95": [
+        -20.0,
+        5.0
+      ]
+    },
+    "matcher_vs_oracle": {
+      "estimate": -11.666666666666666,
+      "paired_seed_percentile_bootstrap_95": [
+        -21.666666666666668,
+        -3.3333333333333335
+      ]
+    },
+    "fixed_vs_oracle": {
+      "estimate": -5.0,
+      "paired_seed_percentile_bootstrap_95": [
+        -13.333333333333334,
+        3.3333333333333335
+      ]
+    }
+  }
+}
