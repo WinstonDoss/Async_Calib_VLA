@@ -17,12 +17,16 @@ from .estimator_data import (
     K,
     digest,
     records,
-    resize,
     save_atomic,
     save_json,
     window,
 )
-from .estimator_models import DelayMatcher, PositionMatcher, VisualFeatures
+from .estimator_models import (
+    DelayMatcher,
+    PositionMatcher,
+    VisualFeatures,
+    receive_frames,
+)
 
 MODELS = {"position": PositionMatcher, "matcher": DelayMatcher}
 DEVICE = "cuda"
@@ -258,7 +262,7 @@ class OnlineEstimator:
         h, mask = window(rows, len(rows) - 1)
         hist = (torch.from_numpy(h).cuda() - self.ck["mean"]) / self.ck["std"]
         hist[: max(HISTORY - t - 1, 0)] = 0
-        x = self.encoder(torch.from_numpy(resize(image)[None]).cuda()).half().float()
+        x = self.encoder(receive_frames(image).cuda()).half().float()
         scores, _ = self.model(x, hist[None], torch.from_numpy(mask[None]).cuda())
         shift = int(scores.argmax(1))
         audit = {}
