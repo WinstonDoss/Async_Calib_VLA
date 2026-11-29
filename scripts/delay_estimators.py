@@ -13,8 +13,9 @@ import numpy as np
 
 from lerobot_metaworld_baseline.runner import build_runtime_environment
 from lerobot_metaworld_delay.estimator_data import (
+    ENCODERS,
     MAX_DELAY,
-    PROTOCOL,
+    PROTOCOLS,
     REVISION,
     SPLITS,
     TASK,
@@ -30,7 +31,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class Controller:
-    def __init__(self, checkpoint, task=TASK):
+    def __init__(self, checkpoint, task=TASK, raw_frames=False):
+        # raw_frames: record full-resolution frames when collecting (schema 2).
+        self.raw_frames = raw_frames
         from lerobot.envs.metaworld import MetaworldEnv
         from lerobot.policies.factory import make_pre_post_processors
         from lerobot.policies.smolvla.modeling_smolvla import SmolVLAPolicy
@@ -72,6 +75,9 @@ class Controller:
         assert aligned.equal(native[0, shift : shift + K])
         return self.post(aligned).cpu().numpy()
 
+    def record(self, image):
+        return image.copy() if self.raw_frames else resize(image)
+
     def episode(self, seed, delay=0, condition="sync", estimate=None, collect=False):
         import torch
 
@@ -87,7 +93,7 @@ class Controller:
                 states.append(obs["agent_pos"].copy())
                 images.append(obs["pixels"])
                 if collect:
-                    frames.append(resize(images[-1]))
+                    frames.append(self.record(images[-1]))
                 if t % K == 0:
                     age = min(t, delay)
                     received = images[-1 - age]
@@ -115,7 +121,7 @@ class Controller:
                     break
         states.append(obs["agent_pos"].copy())
         if collect:
-            frames.append(resize(obs["pixels"]))
+            frames.append(self.record(obs["pixels"]))
         result = {
             "seed": seed,
             "steps": len(actions),
@@ -127,14 +133,15 @@ class Controller:
         return result, (np.asarray(frames), np.array(states), np.array(actions))
 
 
-def collect(controller, out, limit):
+def collect(controller, out, limit, frames="128"):
+    protocol = PROTOCOLS[frames]
     manifest_path = out / "dataset.json"
     manifest = (
         json.loads(manifest_path.read_text())
         if manifest_path.exists()
-        else {"protocol": PROTOCOL, "episodes": {}}
+        else {"protocol": protocol, "episodes": {}}
     )
-    if manifest["protocol"] != PROTOCOL:
+    if manifest["protocol"] != protocol:
         raise ValueError("dataset protocol mismatch")
     for split, seeds in SPLITS.items():
         for seed in seeds:
@@ -174,7 +181,24 @@ def collect(controller, out, limit):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["collect", "train", "evaluate", "pilot"])
-    parser.add_argument("--out", type=Path, default=ROOT / "artifacts/estimators/v1")
+    parser.add_argument(
+        "--out",
+        type=Path,
+        help="dataset and checkpoint directory; default artifacts/estimators/v1, or "
+        "artifacts/estimators/v2-raw with --frames raw or a raw-frame encoder",
+    )
+    parser.add_argument(
+        "--encoder",
+        choices=list(ENCODERS),
+        default="resnet18",
+        help="image encoder for train, evaluate and pilot (siglip-mw needs raw frames)",
+    )
+    parser.add_argument(
+        "--frames",
+        choices=list(PROTOCOLS),
+        default="128",
+        help="collect: store 128 x 128 frames (schema 1) or raw 480 x 480 (schema 2)",
+    )
     parser.add_argument(
         "--runtime-root", type=Path, default=ROOT / ".worktrees/metaworld-single-camera"
     )
@@ -182,6 +206,9 @@ def main():
         "--limit", type=int, help="stop collection after this many total shards"
     )
     args = parser.parse_args()
+    if args.out is None:
+        raw = args.frames == "raw" or ENCODERS[args.encoder]["raw_frames"]
+        args.out = ROOT / "artifacts/estimators" / ("v2-raw" if raw else "v1")
     args.out.mkdir(parents=True, exist_ok=True)
     with (args.out / ".lock").open("a") as lock:
         try:
@@ -199,21 +226,21 @@ def run(args):
     if args.command in ("train", "evaluate"):
         from lerobot_metaworld_delay.estimator_training import evaluate, train
 
-        (train if args.command == "train" else evaluate)(args.out)
+        (train if args.command == "train" else evaluate)(args.out, args.encoder)
         return
     checkpoint = (
         Path(os.environ["HF_HOME"])
         / "hub/models--lerobot--smolvla_metaworld/snapshots"
         / REVISION
     )
-    controller = Controller(checkpoint)
+    controller = Controller(checkpoint, raw_frames=args.frames == "raw")
     try:
         if args.command == "collect":
-            collect(controller, args.out, args.limit)
+            collect(controller, args.out, args.limit, args.frames)
         else:
             from lerobot_metaworld_delay.estimator_training import pilot
 
-            pilot(controller, args.out)
+            pilot(controller, args.out, args.encoder)
     finally:
         controller.env.close()
         assert digest(controller.weights) == WEIGHTS

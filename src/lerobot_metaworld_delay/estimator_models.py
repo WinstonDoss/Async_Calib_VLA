@@ -97,10 +97,10 @@ class VisualFeatures(nn.Module):
 
 
 class PositionMatcher(nn.Module):
-    def __init__(self):
+    def __init__(self, feature_size=FEATURE_SIZE):
         super().__init__()
         self.position = nn.Sequential(
-            nn.Linear(FEATURE_SIZE, 128), nn.ReLU(), nn.Linear(128, 3)
+            nn.Linear(feature_size, 128), nn.ReLU(), nn.Linear(128, 3)
         )
 
     def forward(self, features, history, mask):
@@ -115,20 +115,21 @@ class CameraProjection(nn.Sequential):
 
     Linear, then LayerNorm, then ReLU. As an ``nn.Sequential`` its parameters are
     named ``0.*`` (linear) and ``1.*`` (LayerNorm), the names the committed
-    checkpoints use under ``visual.``.
+    checkpoints use under ``visual.``. ``feature_size`` is 8,192 for ResNet-18
+    and ``siglip_camera.SIGLIP_FEATURE_SIZE`` for the SigLIP path.
     """
 
-    def __init__(self):
+    def __init__(self, feature_size=FEATURE_SIZE):
         super().__init__(
-            nn.Linear(FEATURE_SIZE, PICTURE_SIZE), nn.LayerNorm(PICTURE_SIZE), nn.ReLU()
+            nn.Linear(feature_size, PICTURE_SIZE), nn.LayerNorm(PICTURE_SIZE), nn.ReLU()
         )
 
 
 class DelayMatcher(nn.Module):
-    def __init__(self):
+    def __init__(self, feature_size=FEATURE_SIZE):
         super().__init__()
         # Camera path: one picture vector per query, shared by all 35 ages.
-        self.visual = CameraProjection()
+        self.visual = CameraProjection(feature_size)
         # Training-only branch: predict the gripper's XYZ at capture time from v.
         self.xyz = nn.Linear(PICTURE_SIZE, 3)
         self.state = nn.Linear(12, 128)
@@ -193,6 +194,10 @@ class CameraPath(nn.Module):
         ck = torch.load(checkpoint, map_location="cpu", weights_only=True)
         if ck.get("name") != "matcher":
             raise ValueError(f"expected a matcher checkpoint, got {ck.get('name')!r}")
+        if ck.get("encoder", "resnet18") != "resnet18":
+            raise ValueError(
+                f"{ck['encoder']!r} checkpoint: use siglip_camera.SigLIPCameraPath"
+            )
         matcher = DelayMatcher()
         matcher.load_state_dict(ck["model"])
         # The XYZ target is the standardized state; columns 0-2 are the gripper.

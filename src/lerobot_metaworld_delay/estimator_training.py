@@ -10,46 +10,85 @@ import torch
 from torch.nn import functional as F
 
 from .estimator_data import (
+    ENCODERS,
     HISTORY,
     MAX_DELAY,
     PROTOCOL,
+    PROTOCOLS,
     SPLITS,
     K,
+    checkpoint_path,
     digest,
+    encoder_suffix,
     records,
     save_atomic,
     save_json,
     window,
 )
 from .estimator_models import (
+    FEATURE_SIZE,
+    IMAGE_SIZE,
     DelayMatcher,
     PositionMatcher,
     VisualFeatures,
     receive_frames,
 )
+from .siglip_camera import SIGLIP_FEATURE_SIZE, receive_frames_siglip
 
 MODELS = {"position": PositionMatcher, "matcher": DelayMatcher}
 DEVICE = "cuda"
 MODEL_SEED = 1729
 
 
-def visual_encoder():
+FEATURE_SIZES = {"resnet18": FEATURE_SIZE, "siglip-mw": SIGLIP_FEATURE_SIZE}
+
+
+def visual_encoder(encoder="resnet18"):
+    if encoder == "siglip-mw":
+        from .siglip_camera import SigLIPFeatures
+
+        return SigLIPFeatures().to(DEVICE)
+    if encoder != "resnet18":
+        raise ValueError(f"unknown encoder {encoder!r}; choose from {list(ENCODERS)}")
     path = Path.home() / ".cache/torch/hub/checkpoints/resnet18-f37072fd.pth"
     if not digest(path).startswith("f37072fd"):
         raise ValueError("unexpected ImageNet ResNet-18 weights")
     return VisualFeatures(path).to(DEVICE)
 
 
+def receive(encoder, frames):
+    """Camera frame(s) as numpy -> the encoder's uint8 input tensor on the GPU."""
+    if encoder == "siglip-mw":
+        return receive_frames_siglip(frames).to(DEVICE)
+    frames = np.asarray(frames)
+    if frames.shape[-3:] == (IMAGE_SIZE, IMAGE_SIZE, 3):
+        # Already resized when the dataset was collected (schema 1).
+        return torch.from_numpy(frames).to(DEVICE)
+    return receive_frames(frames).to(DEVICE)
+
+
+def build_model(name, encoder="resnet18"):
+    return MODELS[name](feature_size=FEATURE_SIZES[encoder])
+
+
 class Dataset:
-    def __init__(self, out):
+    def __init__(self, out, encoder="resnet18"):
         manifest = json.loads((out / "dataset.json").read_text())
         expected = {
             str(seed): split for split, seeds in SPLITS.items() for seed in seeds
         }
         actual = {key: row["split"] for key, row in manifest["episodes"].items()}
-        if expected != actual or manifest["protocol"] != PROTOCOL:
+        if expected != actual or manifest["protocol"] not in PROTOCOLS.values():
             raise ValueError("incomplete dataset or incompatible split/protocol")
-        encoder = visual_encoder()
+        if ENCODERS[encoder]["raw_frames"] and manifest["protocol"] == PROTOCOL:
+            raise ValueError(
+                f"{encoder} needs raw frames, but {out} stores 128 x 128 frames; "
+                "collect a schema-2 dataset with --frames raw"
+            )
+        self.protocol = manifest["protocol"]
+        size = FEATURE_SIZES[encoder]
+        tag = ENCODERS[encoder]["cache"]
+        encoder_net = None
         rows, maps = [], []
         self.episodes = {split: [] for split in SPLITS}
         start = 0
@@ -58,20 +97,26 @@ class Dataset:
             sha = digest(shard)
             if sha != manifest["episodes"][seed]["sha256"]:
                 raise ValueError(f"shard digest mismatch: {seed}")
-            cache = out / "features" / f"res18-v1-{sha}.npy"
+            cache = out / "features" / f"{tag}-{sha}.npy"
             with np.load(shard, allow_pickle=False) as episode:
                 r = records(episode["state"], episode["action"])
                 if not cache.exists():
+                    encoder_net = encoder_net or visual_encoder(encoder)
                     with torch.no_grad():
-                        rgb = torch.from_numpy(episode["rgb"])
+                        rgb = episode["rgb"]
                         features = torch.cat(
-                            [encoder(x.cuda()).half().cpu() for x in rgb.split(32)]
+                            [
+                                encoder_net(receive(encoder, rgb[i : i + 32]))
+                                .half()
+                                .cpu()
+                                for i in range(0, len(rgb), 32)
+                            ]
                         )
                     save_atomic(
                         cache, lambda f, features=features: np.save(f, features.numpy())
                     )
             features = np.load(cache, allow_pickle=False)
-            if features.shape != (len(r), 8192):
+            if features.shape != (len(r), size):
                 raise ValueError(f"invalid features: {seed}")
             self.episodes[split].append((start, len(r)))
             rows.append(r)
@@ -141,15 +186,15 @@ def temperature(scores, ages):
     return float(grid[torch.stack(losses).argmin()])
 
 
-def train(out):
-    data = Dataset(out)
+def train(out, encoder="resnet18"):
+    data = Dataset(out, encoder)
     validation = data.grid("validation")
     post = validation[:, 1] >= MAX_DELAY
     manifest_hash = digest(out / "dataset.json")
     for name, factory in MODELS.items():
         torch.manual_seed(MODEL_SEED)
         rng = np.random.default_rng(MODEL_SEED)
-        model = factory().cuda()
+        model = build_model(name, encoder).cuda()
         opt = torch.optim.AdamW(model.parameters(), lr=3e-4)
         best = float("inf")
         log = []
@@ -175,6 +220,7 @@ def train(out):
                 best = mae
                 checkpoint = {
                     "name": name,
+                    "encoder": encoder,
                     "model": model.state_dict(),
                     "mean": data.mean.cpu(),
                     "std": data.std.cpu(),
@@ -185,18 +231,22 @@ def train(out):
                     else 1.0,
                 }
                 save_atomic(
-                    out / f"{name}.pt",
+                    checkpoint_path(out, name, encoder),
                     lambda f, checkpoint=checkpoint: torch.save(checkpoint, f),
                 )
             print(name, epoch, "validation MAE", round(mae, 3), flush=True)
-        save_json(out / f"{name}-training.json", log)
+        save_json(out / f"{name}{encoder_suffix(encoder)}-training.json", log)
 
 
-def load_model(out, name):
-    ck = torch.load(out / f"{name}.pt", map_location=DEVICE, weights_only=True)
+def load_model(out, name, encoder="resnet18"):
+    path = checkpoint_path(out, name, encoder)
+    ck = torch.load(path, map_location=DEVICE, weights_only=True)
     if ck["manifest_hash"] != digest(out / "dataset.json") or ck["name"] != name:
         raise ValueError("incompatible dataset/checkpoint")
-    model = MODELS[name]().cuda().eval()
+    # Checkpoints from before the encoder option are ResNet-18.
+    if ck.setdefault("encoder", "resnet18") != encoder:
+        raise ValueError(f"{path} was trained with {ck['encoder']}, not {encoder}")
+    model = build_model(name, encoder).cuda().eval()
     model.load_state_dict(ck["model"])
     return model, ck
 
@@ -223,13 +273,13 @@ def metrics(scores, ages, temp, probabilistic):
     return result
 
 
-def evaluate(out):
-    data = Dataset(out)
+def evaluate(out, encoder="resnet18"):
+    data = Dataset(out, encoder)
     grid = data.grid("test")
     post = grid[:, 1] >= MAX_DELAY
     result = {}
     for name in MODELS:
-        model, ck = load_model(out, name)
+        model, ck = load_model(out, name, encoder)
         scores, ages = predictions(model, data, grid)
         groups = {
             "startup": ~post,
@@ -241,13 +291,20 @@ def evaluate(out):
             key: metrics(scores[m], ages[m], ck["temperature"], name == "matcher")
             for key, m in groups.items()
         }
-    save_json(out / "offline.json", result)
+    save_json(out / f"offline{encoder_suffix(encoder)}.json", result)
     print(json.dumps(result, indent=2))
 
 
 class OnlineEstimator:
     def __init__(self, encoder, model, checkpoint):
         self.encoder, self.model, self.ck = encoder, model, checkpoint
+        self.encoder_name = checkpoint.get("encoder", "resnet18")
+        expected = {"resnet18": "VisualFeatures", "siglip-mw": "SigLIPFeatures"}
+        if type(encoder).__name__ != expected[self.encoder_name]:
+            raise ValueError(
+                f"checkpoint needs {expected[self.encoder_name]}, "
+                f"got {type(encoder).__name__}"
+            )
 
     @torch.inference_mode()
     def __call__(self, image, states, actions):
@@ -262,7 +319,10 @@ class OnlineEstimator:
         h, mask = window(rows, len(rows) - 1)
         hist = (torch.from_numpy(h).cuda() - self.ck["mean"]) / self.ck["std"]
         hist[: max(HISTORY - t - 1, 0)] = 0
-        x = self.encoder(receive_frames(image).cuda()).half().float()
+        if self.encoder_name == "resnet18":
+            x = self.encoder(receive_frames(image).cuda()).half().float()
+        else:
+            x = self.encoder(receive(self.encoder_name, image)).half().float()
         scores, _ = self.model(x, hist[None], torch.from_numpy(mask[None]).cuda())
         shift = int(scores.argmax(1))
         audit = {}
@@ -275,33 +335,35 @@ class OnlineEstimator:
         return shift, audit
 
 
-def pilot(controller, out):
-    encoder = visual_encoder()
+def pilot(controller, out, encoder="resnet18"):
+    suffix = encoder_suffix(encoder)
+    protocol = json.loads((out / "dataset.json").read_text())["protocol"]
+    net = visual_encoder(encoder)
     estimators = {
-        name: OnlineEstimator(encoder, *load_model(out, name)) for name in MODELS
+        name: OnlineEstimator(net, *load_model(out, name, encoder)) for name in MODELS
     }
-    signatures = {name: digest(out / f"{name}.pt") for name in MODELS}
+    signatures = {name: digest(checkpoint_path(out, name, encoder)) for name in MODELS}
     cells = [("sync", 0)] + [
         (c, d) for d in (16, 32) for c in ("naive", "oracle", *MODELS)
     ]
     totals = Counter()
     for seed in range(10200, 10205):
         for name, delay in cells:
-            path = out / "pilot" / f"{seed}-{name}-{delay}.json"
+            path = out / f"pilot{suffix}" / f"{seed}-{name}-{delay}.json"
             if path.exists():
                 row = json.loads(path.read_text())
-                if row["checkpoints"] != signatures or row["protocol"] != PROTOCOL:
+                if row["checkpoints"] != signatures or row["protocol"] != protocol:
                     raise ValueError("existing pilot is for another model or protocol")
             else:
                 row, _ = controller.episode(seed, delay, name, estimators.get(name))
-                row.update(checkpoints=signatures, protocol=PROTOCOL)
+                row.update(checkpoints=signatures, protocol=protocol, encoder=encoder)
                 save_json(path, row)
             totals[f"{name}-{delay}"] += int(row["success"])
             print("pilot", seed, name, delay, row["success"], row["steps"], flush=True)
     save_json(
-        out / "pilot-summary.json",
+        out / f"pilot-summary{suffix}.json",
         {"successes": dict(totals), "seeds": list(range(10200, 10205))},
     )
     from .estimator_report import write_report
 
-    write_report(out)
+    write_report(out, suffix)

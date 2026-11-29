@@ -29,6 +29,31 @@ PROTOCOL = {
     "resize": "PIL bilinear 128x128 RGB uint8",
     "schema": 1,
 }
+# Schema 2 stores the raw corner2 frames (480 x 480) instead of 128 x 128, for
+# encoders that need full resolution. Trajectories are the same as schema 1;
+# ResNet-18 reads these shards by applying the same 128 x 128 resize.
+RAW_PROTOCOL = {**PROTOCOL, "resize": "none: raw corner2 RGB uint8", "schema": 2}
+PROTOCOLS = {"128": PROTOCOL, "raw": RAW_PROTOCOL}
+
+# Image encoders for the delay estimators. "suffix" names their checkpoints and
+# outputs next to the ResNet-18 ones; "cache" prefixes the feature cache files.
+ENCODERS = {
+    "resnet18": {"suffix": "", "cache": "res18-v1", "raw_frames": False},
+    "siglip-mw": {
+        "suffix": "-siglip-mw",
+        "cache": f"siglip-mw-v1-{WEIGHTS[:12]}",
+        "raw_frames": True,
+    },
+}
+
+
+def encoder_suffix(encoder):
+    return ENCODERS[encoder]["suffix"]
+
+
+def checkpoint_path(out, name, encoder="resnet18"):
+    """``matcher.pt`` for ResNet-18, ``matcher-siglip-mw.pt`` for SigLIP, etc."""
+    return Path(out) / f"{name}{encoder_suffix(encoder)}.pt"
 
 
 def resize(image):

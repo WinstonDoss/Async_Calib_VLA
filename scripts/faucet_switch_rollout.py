@@ -7,7 +7,7 @@ from copy import deepcopy
 import mujoco
 import numpy as np
 import torch
-from faucet_switch import OUT, SOURCE, SWITCHES, TEST, read
+from faucet_switch import ENCODER, OUT, SOURCE, SWITCHES, TEST, read
 
 from lerobot_metaworld_baseline.audit import hash_array
 from lerobot_metaworld_delay.estimator_data import MAX_DELAY, K, save_json
@@ -181,7 +181,9 @@ def rollout(ctl, estimate, fixed, seed, before, after, arm, start):
 
 def test_worker(ctl, worker):
     fixed = read(OUT / "selection.json")["offset"]
-    estimate = OnlineEstimator(visual_encoder(), *load_model(SOURCE, "matcher"))
+    estimate = OnlineEstimator(
+        visual_encoder(ENCODER), *load_model(SOURCE, "matcher", ENCODER)
+    )
     for seed in list(TEST)[worker::3]:
         start = FaucetStart(ctl, seed)
         for before, after in ((16, 16), (32, 32), (16, 32), (32, 16)):
