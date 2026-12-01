@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Timing and cadence · Camera Delay Lab</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #17212b; --muted: #5a6572; --line: #d9dee5; --soft: #eef1f5;
+  --accent: #0f5a6b; --accent-ink: #ffffff; --callout: #e7f1f3; --band: rgba(15, 90, 107, 0.10);
+  --s-naive: #2a78d6; --s-oracle: #eb6834; --s-state: #1baf7a; --s-sync: #17212b;
+  --s-d16: #0e7c86; --s-d32: #6250d6;
+  --font-display: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181d; --surface: #1c2127; --fg: #e8ebef; --muted: #a4adb8; --line: #333b45; --soft: #232a32;
+    --accent: #7cc6d6; --accent-ink: #0f1a1e; --callout: #1f2c31; --band: rgba(124, 198, 214, 0.12);
+    --s-naive: #3987e5; --s-oracle: #d95926; --s-state: #199e70; --s-sync: #e8ebef;
+    --s-d16: #4fb8c4; --s-d32: #9085e9;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14181d; --surface: #1c2127; --fg: #e8ebef; --muted: #a4adb8; --line: #333b45; --soft: #232a32;
+  --accent: #7cc6d6; --accent-ink: #0f1a1e; --callout: #1f2c31; --band: rgba(124, 198, 214, 0.12);
+  --s-naive: #3987e5; --s-oracle: #d95926; --s-state: #199e70; --s-sync: #e8ebef;
+  --s-d16: #4fb8c4; --s-d32: #9085e9;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 80px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 3.1rem); font-weight: 600; }
+h2 { font-size: 1.7rem; font-weight: 600; margin-top: 0.4rem; }
+h3 { font-size: 1.15rem; font-weight: 600; font-family: var(--font-body); margin-top: 1.4rem; margin-bottom: 0.4rem; }
+p, li { max-width: 68ch; }
+p { margin: 0 0 1rem; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.stand { font-size: 1.15rem; color: var(--muted); max-width: 60ch; margin-top: 1rem; }
+header { display: flex; flex-direction: column; gap: 0.6rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+nav.toc { margin: 1.6rem 0 0; }
+nav.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; font-size: 0.95rem; }
+nav.toc li { break-inside: avoid; margin-bottom: 0.25rem; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+section.lesson { padding-top: 2.6rem; margin-top: 2.6rem; border-top: 1px solid var(--line); }
+section.lesson .eyebrow { margin-bottom: 0.4rem; }
+code, .mono { font-family: var(--font-mono); font-size: 0.92em; }
+.notation { font-family: var(--font-mono); background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; white-space: nowrap; }
+.callout { background: var(--callout); border-left: 4px solid var(--accent); padding: 0.9rem 1.1rem; margin: 1.2rem 0; border-radius: 0 8px 8px 0; }
+.callout p:last-child { margin-bottom: 0; }
+.callout .eyebrow { color: var(--accent); margin-bottom: 0.3rem; }
+.rule { border: 1px dashed var(--muted); border-radius: 8px; padding: 0.8rem 1.1rem; margin: 1.2rem 0; background: var(--surface); }
+.rule .eyebrow { margin-bottom: 0.3rem; }
+.rule p:last-child { margin-bottom: 0; }
+details.predict { margin: 1.2rem 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+details.predict summary { cursor: pointer; padding: 0.8rem 1.1rem; font-weight: 600; list-style: none; display: flex; gap: 0.6rem; align-items: center; }
+details.predict summary::-webkit-details-marker { display: none; }
+details.predict summary::before { content: "▸"; color: var(--accent); transition: transform 0.15s; }
+details.predict[open] summary::before { transform: rotate(90deg); }
+details.predict .body { padding: 0 1.1rem 1rem; }
+details.predict .body p:last-child { margin-bottom: 0; }
+figure { margin: 1.6rem 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1rem 0.8rem; }
+figure .ftitle { font-weight: 600; margin: 0 0 0.2rem; }
+figure .fsub { color: var(--muted); font-size: 0.92rem; margin: 0 0 0.8rem; }
+figure svg { width: 100%; height: auto; display: block; overflow: visible; }
+figure .chart { position: relative; }
+figure .panel + .panel { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+figure .ptitle { font-size: 0.92rem; font-weight: 600; margin: 0 0 0.3rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; font-size: 0.9rem; margin-top: 0.7rem; color: var(--muted); }
+.legend span.item { display: inline-flex; align-items: center; gap: 0.45rem; }
+.legend svg { width: 22px; height: 14px; }
+figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 0.8rem; max-width: 70ch; }
+details.table { margin-top: 0.7rem; font-size: 0.9rem; }
+details.table summary { cursor: pointer; color: var(--accent); }
+details.table .scroll { overflow-x: auto; margin-top: 0.5rem; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 100%; }
+th, td { text-align: left; padding: 0.35rem 0.6rem; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 600; color: var(--muted); font-size: 0.85rem; }
+td.num, th.num { text-align: right; }
+.tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); padding: 0.4rem 0.6rem; border-radius: 6px; font-size: 0.82rem; line-height: 1.35; white-space: nowrap; transform: translate(-50%, calc(-100% - 10px)); opacity: 0; transition: opacity 0.1s; z-index: 2; }
+.tip.on { opacity: 1; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.9rem; margin: 1.2rem 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0.9rem 1rem; min-width: 0; }
+.card .k { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.card .v { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; margin: 0.15rem 0; }
+.card p { font-size: 0.92rem; color: var(--muted); margin: 0; }
+.verdict .card .v { font-size: 1.15rem; }
+.explorer { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; margin: 1.4rem 0; position: relative; }
+.controls { display: flex; flex-wrap: wrap; gap: 0.8rem 1.6rem; align-items: center; margin-bottom: 0.6rem; font-size: 0.95rem; }
+.controls label { display: inline-flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.controls input[type=range] { width: 160px; accent-color: var(--accent); }
+.readout { background: var(--soft); border-radius: 8px; padding: 0.8rem 1rem; font-size: 0.97rem; margin-top: 0.6rem; }
+.readout b { font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+.chips button { font: inherit; font-size: 0.85rem; padding: 0.2rem 0.6rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chips button:hover { border-color: var(--accent); }
+ol.steps { padding-left: 1.3rem; }
+ol.steps li { margin-bottom: 0.5rem; }
+.small { font-size: 0.9rem; color: var(--muted); }
+.glossary dt { font-weight: 600; margin-top: 0.8rem; }
+.glossary dd { margin: 0.2rem 0 0; color: var(--muted); max-width: 68ch; }
+.done { color: var(--accent); font-weight: 600; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } body { font-size: 16px; } .controls input[type=range] { width: 130px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<link rel="stylesheet" href="../lab.css"><link rel="icon" href="../mark.svg"></head>
+<body class="lab-lesson"><a href="#lab-reading" class="lab-skip">Skip to lesson</a><div class="lab-head"><div class="lab-bar"><a class="lab-name" href="../index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i></span>Camera Delay Lab</a><nav class="lab-global" aria-label="Project navigation"><a href="../index.html">Overview</a><a href="../smoke/first.html" aria-current="true">Smoke experiments</a><a href="../estimator/architecture.html">Delay estimator</a><a href="../transfer/index.html">Transfer experiment</a><a href="../collected-data/index.html">Collected data</a><a href="../ablations/index.html">Ablations</a></nav></div></div><nav class="lab-strip" aria-label="Lessons in this chapter"><a href="../smoke/first.html">Delayed camera, frozen policy</a><a href="../smoke/controls.html" aria-current="page">Timing and cadence</a></nav><div id="lab-reading"></div>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">IDL project · temporal misalignment · October 23, 2026 · part two, in five lessons</div>
+  <h1>Delayed Camera, Part Two</h1>
+  <p class="stand">Part One ended with a fix that worked and three loose ends. Was the fix really about timing? Does its strongest claim survive a fairer test? And how wrong can our delay estimate be before the fix stops working? This page runs all three experiments and shows you how to read them.</p>
+  <p class="small">Start with <a href="first.html">Part One: Delayed Camera, Frozen Policy</a> if you have not read it. Lesson 0 below is a short recap.</p>
+  <nav class="toc" aria-label="Lessons">
+    <ol start="0">
+      <li><a href="#l0">Where Part One left us</a></li>
+      <li><a href="#l1">Was it the timing or the schedule?</a></li>
+      <li><a href="#l2">Does the matched state matter at a fixed cadence?</a></li>
+      <li><a href="#l3">How wrong can the estimate be? (drag it)</a></li>
+      <li><a href="#l4">What we learned</a></li>
+    </ol>
+  </nav>
+</header>
+
+<section class="lesson" id="l0">
+  <div class="eyebrow">Lesson 0</div>
+  <h2>Where Part One left us</h2>
+  <p>A quick reminder of the setup. The policy is SmolVLA with frozen Meta-World weights. From one camera image and four numbers of body state it plans a <em>chunk</em> of 50 future actions, then the controller executes some of them without looking again. The simulator runs at 80 Hz, so one step is 12.5 ms. The camera image arrives <span class="notation">d</span> steps late; the body state does not.</p>
+  <p>Part One found that matching the state to the old image (the <em>oracle</em>) recovered nothing on its own. What worked was the <em>shift</em>: skip the first <span class="notation">d</span> actions of each chunk, because they describe time that has already passed, and execute from index <span class="notation">d</span>. On button-press at 400 ms, the shift with the current state scored 3 of 30, and the shift with the matched state scored 30 of 30.</p>
+  <div class="cards">
+    <div class="card"><div class="k">Loose end 1</div><div class="v">The schedule</div><p>The shifted runs also replanned earlier than the unshifted ones. Was the recovery timing, or just more frequent replanning?</p></div>
+    <div class="card"><div class="k">Loose end 2</div><div class="v">One cadence</div><p>The "matched state matters at 400 ms" result came from k=50 only. Does it hold when every condition replans on the same schedule?</p></div>
+    <div class="card"><div class="k">Open question</div><div class="v">Error budget</div><p>The shift used the true delay. A real robot only has an estimate. How accurate must it be?</p></div>
+  </div>
+  <p>All three experiments below use button-press-topdown, the task that degrades, on the same 30 seeds as Part One. New runs are paired seed by seed with the earlier ones. The rule for every verdict was written into the protocol before the first episode ran, and all 690 new episodes passed every audit check with zero errors.</p>
+</section>
+
+<section class="lesson" id="l1">
+  <div class="eyebrow">Lesson 1</div>
+  <h2>Was it the timing or the schedule?</h2>
+  <p>Start with why the schedule changed at all. A chunk has exactly 50 actions. If you skip the first 16 because they are stale, only 34 are left. Rather than pad the end with made-up actions, the shifted runs executed those 34 and then asked the model for a new plan. So the shifted runs replanned after 50 − d steps, while the unshifted ones replanned after 50.</p>
+  <figure>
+    <p class="ftitle">One chunk of 50 actions at a delay of 16 steps</p>
+    <p class="fsub">Each box is one planned action. Filled boxes are executed; the marker shows where the model is asked again.</p>
+    <div class="chart" id="c-chunk"></div>
+    <figcaption>The shifted row differs from the original row in two ways at once: which actions run, and when the next query happens. To separate them we need the middle row: the original input, no skipping, but the same early requery.</figcaption>
+  </figure>
+  <p>That middle row is the control. We call it <span class="notation">naive_h</span> or <span class="notation">oracle_h</span>: the same input as naive or oracle, executing 50 − d actions per chunk with no shift. We also ran synchronized input at those shorter horizons, <span class="notation">sync_h</span>, to check that replanning sooner is harmless when nothing is delayed.</p>
+  <div class="rule">
+    <div class="eyebrow">The rule, written before the data</div>
+    <p>Compare the shifted run with its control at the same horizon. Call the control's loss against sync_h <span class="notation">D_h</span>, and the shift's gain over the control <span class="notation">T</span>. Timing survives if the control lost at least 6 of 30 and the shift wins back at least half of that loss: <span class="notation">D_h ≥ 6</span> and <span class="notation">T ≥ ceil(D_h / 2)</span>.</p>
+  </div>
+  <details class="predict">
+    <summary>Before you look: what should the control score if the schedule was the real reason?</summary>
+    <div class="body"><p>If replanning sooner were doing the work, the control would score close to the shifted run, near 30 of 30. If timing is doing the work, the control should score close to the original naive or oracle numbers, because it runs the same late plan. Make your guess for the oracle input at 400 ms, where the original oracle scored 12.</p></div>
+  </details>
+  <figure>
+    <p class="ftitle">Same horizon, with and without the shift</p>
+    <p class="fsub">Successes of 30 paired seeds, button-press at k=50. Color is the input; fill is what was done with the chunk. Error bars are Wilson 95% intervals.</p>
+    <div class="panel"><p class="ptitle">Oracle input: stale image, matched state</p><div class="chart" id="c-e1-oracle"></div></div>
+    <div class="panel"><p class="ptitle">Naive input: stale image, current state</p><div class="chart" id="c-e1-naive"></div></div>
+  </figure>
+  <p>Read the oracle panel first, because it is the clean case. The outlined bars, the controls, sit right where the original oracle did: 12, 13 and 2 of 30, against 14, 12 and 12. Replanning sooner did nothing for them, and at 400 ms it made things much worse. The striped bars, same horizon plus the shift, are 30, 29 and 30. In every one of those three cells, the shift solved between 16 and 28 seeds the control failed, and the control solved none that the shift failed.</p>
+  <p>The naive panel tells the same story at 200 ms: the control scores 12, the shift 29. At 100 ms there is nothing to explain, because naive lost only 3 seeds to begin with. At 400 ms the shift with the current state fails at either horizon, 3 against 5, which is the result Part One already reported. Lesson 2 comes back to it.</p>
+  <p>The synchronized controls scored 30 of 30 at every shorter horizon. Replanning sooner is harmless when the input is fresh, and it hurts when the input is stale, the same lesson Part One drew from k=10.</p>
+  <div class="cards verdict">
+    <div class="card"><div class="k">Oracle input · 100 / 200 / 400 ms</div><div class="v">Timing survives</div><p>T = 18, 16, 28; each at least half the control's loss.</p></div>
+    <div class="card"><div class="k">Naive input · 200 ms</div><div class="v">Timing survives</div><p>T = 17 of a loss of 18.</p></div>
+    <div class="card"><div class="k">Naive · 100 ms and 400 ms</div><div class="v">Not testable / fails</div><p>No loss to recover at 100 ms. At 400 ms the shift alone fails, as before.</p></div>
+  </div>
+  <div class="callout">
+    <div class="eyebrow">Takeaway</div>
+    <p>The confound is gone. Wherever the shift recovered a loss, the recovery comes from executing the plan on time, not from asking for a new plan sooner.</p>
+  </div>
+</section>
+
+<section class="lesson" id="l2">
+  <div class="eyebrow">Lesson 2</div>
+  <h2>Does the matched state matter at a fixed cadence?</h2>
+  <p>Part One's most interesting result was the 400 ms contrast: same timing, same image, only the state differs, and the score goes from 3 to 30. It was also the shakiest, because it came from k=50 cells whose horizon depends on the delay. The fair version runs every condition at k=10: query every 10 steps, execute 10 actions, no matter what. With 50 actions per chunk and at most 40 skipped, 10 are always available, so nothing about the schedule changes between conditions.</p>
+  <div class="rule">
+    <div class="eyebrow">The rule, written before the data</div>
+    <p>Let <span class="notation">S</span> be shift with the matched state minus shift with the current state. The 400 ms claim replicates if <span class="notation">S ≥ 4</span> at 400 ms and <span class="notation">S &lt; 4</span> at 200 ms. In words: the state matters at the long delay and not at the short one.</p>
+  </div>
+  <details class="predict">
+    <summary>Prediction before data</summary>
+    <div class="body"><p>Part One showed that at k=10 the shift with the current state already scored 30 of 30 at 200 ms. So the interesting question is only the 400 ms cell. If the k=50 result was an artifact of its short 18-action horizon, shift with the current state should recover here too, and S should be near zero.</p></div>
+  </details>
+  <figure>
+    <p class="ftitle">At a fixed cadence, the matched state still decides the 400 ms case</p>
+    <p class="fsub">Successes of 30, button-press at k=10 (query every 10 steps for every condition). Striped bars execute the chunk from index d. Dashed line: synchronized at k=10, 30 of 30.</p>
+    <div class="chart" id="c-e2"></div>
+  </figure>
+  <p>At 200 ms both shifted versions are at ceiling, 30 and 29, so S is −1: the state's age does not matter there. At 400 ms the shift with the current state reaches 17 of 30 and the shift with the matched state 30 of 30, so S is 13. All 13 of those seeds were solved only with the matched state; none went the other way. The claim replicates.</p>
+  <p>Notice one thing the rule did not ask about. The shift with the current state did far better here than at k=50: 17 against 3. Those two runs differ in cadence and in horizon at the same time, so we cannot say which change helped. What we can say is that the size of the penalty for a stale state depends on how the plan is executed, while its direction does not.</p>
+  <div class="callout">
+    <div class="eyebrow">Takeaway</div>
+    <p>Up to about 200 ms, re-timing the plan is enough. At 400 ms you also need to hand the policy the state from the image's moment. That now holds at two different cadences.</p>
+  </div>
+</section>
+
+<section class="lesson" id="l3">
+  <div class="eyebrow">Lesson 3</div>
+  <h2>How wrong can the estimate be?</h2>
+  <p>Everything so far used the true delay. A real robot does not know it; the whole project is about estimating it. So suppose the estimator says <span class="notation">d̂</span> while the camera is really <span class="notation">d</span> steps late. The correction uses the estimate everywhere it can: it fetches the state from <span class="notation">t − d̂</span> and executes the chunk from index <span class="notation">d̂</span>. The image is still <span class="notation">d</span> steps old, because that is a fact of the camera.</p>
+  <p>Try it below. Set a true delay, then move the estimate away from it and watch two things go wrong at once: the state no longer comes from the image's moment, and the executed action is no longer the one planned for now.</p>
+  <div class="explorer" id="est">
+    <div class="controls">
+      <label for="est-d">True delay d <input type="range" id="est-d" min="4" max="40" value="32" step="4"> <span class="mono" id="est-d-val"></span></label>
+      <label for="est-e">Estimate d̂ <input type="range" id="est-e" min="0" max="40" value="24" step="4"> <span class="mono" id="est-e-val"></span></label>
+    </div>
+    <svg id="est-svg" viewBox="0 0 760 230" role="img" aria-label="Timeline of the image, the state and the executed chunk action under a true delay and an estimated delay"></svg>
+    <div class="readout" id="est-readout" aria-live="polite"></div>
+    <div class="chips" aria-label="Measured settings">
+      <span class="small" style="align-self:center">Jump to a measured setting:</span>
+      <button type="button" data-d="16" data-e="8">200 ms, guess 100</button>
+      <button type="button" data-d="16" data-e="40">200 ms, guess 500</button>
+      <button type="button" data-d="32" data-e="16">400 ms, guess 200</button>
+      <button type="button" data-d="32" data-e="28">400 ms, guess 350</button>
+      <button type="button" data-d="32" data-e="40">400 ms, guess 500</button>
+    </div>
+  </div>
+  <p>We ran this at k=10 for two true delays, 200 ms and 400 ms, sweeping the estimate across a grid. An estimate of 0 is the uncorrected naive policy; an estimate equal to the truth is the matched-state shift from Lesson 2.</p>
+  <div class="rule">
+    <div class="eyebrow">The rule, written before the data</div>
+    <p>An estimate <em>passes</em> if it wins back at least half of what naive lost. It is <em>near sync</em> if it scores within 3 of the synchronized 30, so at least 27. The error budget is the run of grid points around the true delay where every point meets the bar. If the run reaches the largest estimate we could test (40 steps, 500 ms), that end is <em>censored</em>: the real limit may lie further out.</p>
+  </div>
+  <details class="predict">
+    <summary>Before you look: is guessing too high as bad as guessing too low?</summary>
+    <div class="body"><p>It is tempting to expect a symmetric V: the further from the truth, the worse, in either direction. Ask yourself what each mistake does to the executed action. A low guess executes an action planned for a moment that has already passed, the failure Part One diagnosed. A high guess executes an action planned for a moment that has not arrived yet, which no earlier experiment tested.</p></div>
+  </details>
+  <figure>
+    <p class="ftitle">Underestimating costs much more than overestimating</p>
+    <p class="fsub">Successes of 30 against the estimate's error in ms, k=10. Filled points are near sync (27 or more). The shaded band is the near-sync zone. The leftmost point of each line is the uncorrected naive policy.</p>
+    <div class="chart" id="c-e3"></div>
+  </figure>
+  <p>Read the chart from the middle outwards. Around zero error, both lines sit at 29 to 30. Move left, toward guessing too low, and they fall fast: at 400 ms, guessing 100 ms short costs 6 seeds and guessing 200 ms short costs 16. Move right, toward guessing too high, and nothing happens for a while: both lines stay at 30 out to +100 ms, and at 200 ms they stay there out to +200 ms. Only at +300 ms does the 200 ms line dip, to 26.</p>
+  <div class="cards">
+    <div class="card"><div class="k">True delay 200 ms</div><div class="v">−50 to +200 ms</div><p>Near sync. Passes from −100 to +300 ms; the upper end hit the edge of the grid.</p></div>
+    <div class="card"><div class="k">True delay 400 ms</div><div class="v">−50 to +100 ms</div><p>Near sync, upper end censored. Passes from −100 to +100 ms, also censored.</p></div>
+    <div class="card"><div class="k">Requirement</div><div class="v">−4 / +8 steps</div><p>Errors within −50 ms and +100 ms kept success near sync at both delays tested.</p></div>
+  </div>
+  <p>Why the asymmetry? The data show it; they do not explain it. A low estimate puts us back in the failure mode Part One already understood, a correct plan executed late. A high estimate runs the plan slightly ahead of time with a slightly older state, and on this task the policy tolerates that well. Whether it does on faster or contact-rich tasks is an open question.</p>
+  <div class="callout">
+    <div class="eyebrow">Takeaway</div>
+    <p>On this task, the estimator needs to be within 50 ms on the low side, and can be up to 100 ms high without cost. If it is uncertain, it should round up. That matches what latency-aware methods for inference delay already do: Real-Time Chunking estimates the delay conservatively, and VLASH picks an offset larger than the measured latency.</p>
+  </div>
+</section>
+
+<section class="lesson" id="l4">
+  <div class="eyebrow">Lesson 4</div>
+  <h2>What we learned</h2>
+  <div class="cards verdict">
+    <div class="card"><div class="k">Question 1 · timing or schedule</div><div class="v">Timing</div><p>At the same horizon, the shift recovers what the control loses. Replanning sooner alone does not help.</p></div>
+    <div class="card"><div class="k">Question 2 · matched state at 400 ms</div><div class="v">Replicates</div><p>At k=10 the matched state adds 13 seeds at 400 ms and nothing at 200 ms.</p></div>
+    <div class="card"><div class="k">Question 3 · estimator accuracy</div><div class="v">−50 / +100 ms</div><p>Asymmetric: guessing low is costly, guessing high is cheap up to the tested limit.</p></div>
+  </div>
+  <p>Put the two pages together and the sentence from Part One gets sharper. <strong>The camera delay has two consumers, and both now have a tolerance.</strong> The action index to execute from fixes everything up to about 200 ms. Beyond that, the policy also needs the state from the image's moment. And the estimate feeding both can be off by about 50 ms low or 100 ms high before the policy notices, on this task. That turns the project's estimator from "useful in principle" into a component with a concrete accuracy target.</p>
+  <h3>Part One's to-do list</h3>
+  <ol class="steps">
+    <li><span class="done">Done.</span> Naive and oracle at the shortened horizon without the shift. Lesson 1.</li>
+    <li><span class="done">Done.</span> The matched-state shift at k=10. Lesson 2.</li>
+    <li><span class="done">Done.</span> A sweep of estimated delay against true delay. Lesson 3.</li>
+    <li>The shift on LIBERO. Still open.</li>
+  </ol>
+  <h3>What to run next</h3>
+  <ol class="steps">
+    <li>The shift on LIBERO, the benchmark where the delay problem was first seen.</li>
+    <li>The error-budget sweep at a realistic cadence. k=10 replans every 125 ms, faster than SmolVLA's roughly 200 ms inference, so it fixes the schedule for a fair comparison but is not real time.</li>
+    <li>Separate errors for the state and the shift. Lesson 3 used one estimate for both.</li>
+    <li>Overestimates beyond +100 ms at 400 ms, which the chunk length did not allow at k=10.</li>
+    <li>A second task that degrades under delay.</li>
+  </ol>
+  <h3>Caveats a careful reader keeps</h3>
+  <p>One task, one checkpoint, one seed set. The comparisons pair new runs with cells from the two earlier runs, which used the same checkpoint, code path and seeds; those earlier cells were reused, not re-run, so run-to-run reproducibility is assumed. The estimate grid is capped at 40 steps because the skipped actions plus the 10 executed ones must fit in a 50-action chunk. The rules were written before the data and every first attempt was kept, but no significance claim is made.</p>
+  <h3>Glossary additions</h3>
+  <dl class="glossary">
+    <dt>Horizon <span class="notation">n</span></dt><dd>How many actions of each chunk are executed before the model is asked again. At k=50 without a shift, n is 50; with a shift of d, n is 50 − d.</dd>
+    <dt>Horizon control <span class="notation">naive_h</span>, <span class="notation">oracle_h</span>, <span class="notation">sync_h</span></dt><dd>The original input executed for 50 − d actions per chunk with no shift. Same schedule as the shifted run, different timing.</dd>
+    <dt>Estimate <span class="notation">d̂</span></dt><dd>The delay the correction believes. It sets which past state is fetched and which chunk index is executed first. The image is always d steps old.</dd>
+    <dt>Discordant seeds</dt><dd>Seeds solved under one condition and not the other. With paired seeds they say whether a difference comes from many seeds moving one way, or from noise in both directions.</dd>
+    <dt>Censored</dt><dd>An interval that reaches the edge of what was tested. The true limit is at least that far, and possibly further.</dd>
+  </dl>
+  <h3>Where the evidence lives</h3>
+  <p class="small">Every count on this page comes from <code>comparison.json</code> in <code>results/metaworld_delay_followup</code> (run <code>20261023Tfollow01</code>), paired with <code>metaworld_delay_sweep</code> and <code>metaworld_delay_diagnostics</code>. Each of the 690 new episodes carries a per-step audit proving which image and state the policy consumed and which chunk index it executed. The written summary is <code>followup-findings.md</code> in the project's delay task folder.</p>
+</section>
+</div>
+
+<script>
+(function () {
+  const N = 30;
+  const e1 = { delays: [8, 16, 32], sync: 28, sync_h: [30, 30, 30],
+    naive: [25, 10, 11], naive_h: [26, 12, 5], shift_naive: [30, 29, 3],
+    oracle: [14, 12, 12], oracle_h: [12, 13, 2], shift_oracle: [30, 29, 30] };
+  const e2 = { delays: [16, 32], sync: 30, naive: [7, 4], oracle: [3, 3], shift_naive: [30, 17], shift_oracle: [29, 30] };
+  const e3 = [
+    { d: 16, key: "d16", label: "true delay 200 ms", sync: 30, grid: [0, 8, 12, 16, 20, 24, 32, 40], s: [7, 22, 29, 29, 30, 30, 30, 26] },
+    { d: 32, key: "d32", label: "true delay 400 ms", sync: 30, grid: [0, 16, 24, 28, 32, 36, 40], s: [4, 14, 24, 30, 30, 30, 30] } ];
+
+  const COLOR = { naive: "var(--s-naive)", naive_h: "var(--s-naive)", shift_naive: "var(--s-naive)",
+                  oracle: "var(--s-oracle)", oracle_h: "var(--s-oracle)", shift_oracle: "var(--s-oracle)",
+                  sync: "var(--s-sync)", d16: "var(--s-d16)", d32: "var(--s-d32)" };
+  const LABEL = { naive: "naive (n=50)", naive_h: "naive_h (n=50−d, no shift)", shift_naive: "naive + shift (n=50−d)",
+                  oracle: "oracle (n=50)", oracle_h: "oracle_h (n=50−d, no shift)", shift_oracle: "oracle + shift (n=50−d)" };
+  const ms = d => d * 12.5;
+
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  function wilson(k, n) { const z = 1.959963984540054, p = k / n, d = 1 + z * z / n; const c = (p + z * z / (2 * n)) / d; const h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d; return [Math.max(0, c - h), Math.min(1, c + h)]; }
+  const pct = x => `${(100 * x).toFixed(0)}%`;
+  let tipEl = null;
+  function tip(host, mark, html) {
+    mark.addEventListener("mouseenter", e => { if (!tipEl) { tipEl = document.createElement("div"); tipEl.className = "tip"; } host.appendChild(tipEl); tipEl.innerHTML = html; tipEl.classList.add("on"); move(e); });
+    mark.addEventListener("mousemove", move);
+    mark.addEventListener("mouseleave", () => tipEl && tipEl.classList.remove("on"));
+    function move(e) { const r = host.getBoundingClientRect(); tipEl.style.left = (e.clientX - r.left) + "px"; tipEl.style.top = (e.clientY - r.top) + "px"; }
+  }
+  function hatch(svg, id, color) {
+    const defs = el("defs", {}, svg);
+    const p = el("pattern", { id, width: 6, height: 6, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" }, defs);
+    el("rect", { width: 6, height: 6, fill: "var(--surface)" }, p);
+    el("rect", { width: 2.4, height: 6, fill: color }, p);
+  }
+  function swatch(color, style) {
+    const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 22 14");
+    if (style === "striped") { const id = "sw" + Math.random().toString(36).slice(2, 8); hatch(s, id, color); el("rect", { x: 1, y: 1, width: 20, height: 12, rx: 2, fill: `url(#${id})`, stroke: color, "stroke-width": 1 }, s); }
+    else if (style === "outline") el("rect", { x: 1.5, y: 1.5, width: 19, height: 11, rx: 2, fill: "var(--surface)", stroke: color, "stroke-width": 2 }, s);
+    else el("rect", { x: 1, y: 1, width: 20, height: 12, rx: 2, fill: color }, s);
+    return s;
+  }
+  function legend(container, items) {
+    const l = document.createElement("div"); l.className = "legend";
+    items.forEach(it => {
+      const sp = document.createElement("span"); sp.className = "item";
+      if (it.line) { const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 22 14"); el("line", { x1: 1, y1: 7, x2: 21, y2: 7, stroke: it.color, "stroke-width": 2, "stroke-dasharray": it.dash || "" }, s); if (it.marker) el("circle", { cx: 11, cy: 7, r: 3.5, fill: it.color }, s); sp.appendChild(s); }
+      else if (it.band) { const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 22 14"); el("rect", { x: 1, y: 1, width: 20, height: 12, rx: 2, fill: "var(--band)", stroke: "var(--line)" }, s); sp.appendChild(s); }
+      else sp.appendChild(swatch(it.color, it.style));
+      sp.appendChild(document.createTextNode(it.label)); l.appendChild(sp);
+    });
+    container.appendChild(l);
+  }
+  function table(container, headers, rows) {
+    const d = document.createElement("details"); d.className = "table"; d.innerHTML = "<summary>Show the numbers</summary>";
+    const wrap = document.createElement("div"); wrap.className = "scroll";
+    const t = document.createElement("table"); const thead = t.createTHead().insertRow(); headers.forEach((h, i) => { const th = document.createElement("th"); th.textContent = h; if (i) th.className = "num"; thead.appendChild(th); });
+    const tb = t.createTBody(); rows.forEach(r => { const tr = tb.insertRow(); r.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i) td.className = "num"; }); });
+    wrap.appendChild(t); d.appendChild(wrap); container.appendChild(d);
+  }
+  const axisStyle = { stroke: "var(--line)", "stroke-width": 1 };
+  const textStyle = (size, anchor) => ({ fill: "var(--muted)", "font-size": size, "text-anchor": anchor || "middle", "font-family": "IBM Plex Sans, sans-serif" });
+
+  function groupedBars(host, opt) {
+    const W = 720, H = opt.height || 280, m = { l: 44, r: 12, t: 30, b: 46 }; const n = opt.n;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opt.aria }, host);
+    const pw = W - m.l - m.r, ph = H - m.t - m.b; const y = v => m.t + ph - (v / n) * ph;
+    opt.series.forEach(s => { if (s.style === "striped") hatch(svg, `h-${opt.id}-${s.key}`, COLOR[s.key]); });
+    [0, 10, 20, 30].forEach(v => { el("line", Object.assign({ x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, axisStyle), svg); el("text", Object.assign({ x: m.l - 8, y: y(v) + 4 }, textStyle(11, "end")), svg).textContent = v; });
+    el("text", Object.assign({ x: m.l - 8, y: m.t - 18 }, textStyle(10, "end")), svg).textContent = `of ${n}`;
+    (opt.refs || []).forEach(r => el("line", { x1: m.l, x2: W - m.r, y1: y(r.value), y2: y(r.value), stroke: COLOR.sync, "stroke-width": 1.5, "stroke-dasharray": r.dash || "", opacity: r.opacity || 1 }, svg));
+    const gw = pw / opt.groups.length, bw = Math.min(46, (gw - 24) / opt.series.length - 4);
+    opt.groups.forEach((g, gi) => {
+      const gx = m.l + gi * gw + gw / 2; const total = opt.series.length * (bw + 4) - 4; let x = gx - total / 2;
+      opt.series.forEach(s => {
+        const v = g.values[s.key];
+        const [lo, hi] = wilson(v, n); const top = y(v), base = y(0); const h = Math.max(base - top, 0);
+        const fill = s.style === "striped" ? `url(#h-${opt.id}-${s.key})` : s.style === "outline" ? "var(--surface)" : COLOR[s.key];
+        const stroke = s.style === "solid" || !s.style ? "none" : COLOR[s.key];
+        const sw = s.style === "outline" ? 2 : s.style === "striped" ? 1 : 0;
+        if (v === 0) el("line", { x1: x, x2: x + bw, y1: base, y2: base, stroke: COLOR[s.key], "stroke-width": 3 }, svg);
+        else el("path", { d: `M${x + sw / 2},${base}v${-(h - 4)}a4,4,0,0,1,4,-4h${bw - 8 - sw}a4,4,0,0,1,4,4v${h - 4}z`, fill, stroke, "stroke-width": sw }, svg);
+        el("line", { x1: x + bw / 2, x2: x + bw / 2, y1: y(hi * n), y2: y(lo * n), stroke: "var(--fg)", "stroke-width": 1.2, opacity: 0.65 }, svg);
+        [hi, lo].forEach(q => el("line", { x1: x + bw / 2 - 4, x2: x + bw / 2 + 4, y1: y(q * n), y2: y(q * n), stroke: "var(--fg)", "stroke-width": 1.2, opacity: 0.65 }, svg));
+        el("text", Object.assign({ x: x + bw / 2, y: Math.min(top, y(hi * n)) - 7 }, textStyle(12), { fill: "var(--fg)", "font-weight": 600 }), svg).textContent = v;
+        const hit = el("rect", { x: x - 2, y: m.t, width: bw + 4, height: ph, fill: "transparent" }, svg);
+        tip(host, hit, `<b>${s.label || LABEL[s.key]}</b> · ${g.label} (${g.sub})<br>${v} of ${n} (${pct(v / n)}) · Wilson ${pct(lo)}–${pct(hi)}`);
+        x += bw + 4;
+      });
+      el("text", Object.assign({ x: gx, y: H - m.b + 18 }, textStyle(12), { fill: "var(--fg)" }), svg).textContent = g.label;
+      if (g.sub) el("text", Object.assign({ x: gx, y: H - m.b + 33 }, textStyle(11)), svg).textContent = g.sub;
+    });
+    el("line", Object.assign({ x1: m.l, x2: W - m.r, y1: y(0), y2: y(0) }, axisStyle, { stroke: "var(--muted)" }), svg);
+    legend(host, opt.legend);
+    table(host, ["", ...opt.series.map(s => s.label || LABEL[s.key])], opt.groups.map(g => [`${g.label} · ${g.sub}`, ...opt.series.map(s => `${g.values[s.key]}/${n}`)]));
+  }
+
+  (function () {
+    const host = document.getElementById("c-chunk");
+    const W = 760, H = 236, x0 = 20, per = 14.4;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Three rows of 50 chunk actions at a delay of 16 steps: the original run executes all 50, the horizon control executes the first 34, the shifted run skips 16 and executes the remaining 34" }, host);
+    hatch(svg, "h-chunk", "var(--s-oracle)");
+    const rows = [
+      { y: 46, name: "original (naive / oracle)", note: "runs actions 0–49, asks again after 50 steps", from: 0, to: 50, style: "solid", q: 50 },
+      { y: 118, name: "horizon control (_h)", note: "runs actions 0–33, asks again after 34 steps", from: 0, to: 34, style: "outline", q: 34 },
+      { y: 190, name: "shifted", note: "skips 0–15, runs 16–49, asks again after 34 steps", from: 16, to: 50, style: "striped", q: 50 } ];
+    for (let i = 0; i <= 50; i += 10) el("text", Object.assign({ x: x0 + i * per, y: 12 }, textStyle(10)), svg).textContent = i;
+    rows.forEach(r => {
+      const t = el("text", Object.assign({ x: x0, y: r.y }, textStyle(12, "start"), { fill: "var(--fg)", "font-weight": 600 }), svg);
+      t.textContent = r.name;
+      const nt = el("tspan", { fill: "var(--muted)", "font-weight": 400, "font-size": 11 }, t); nt.textContent = "  ·  " + r.note;
+      for (let i = 0; i < 50; i++) {
+        const on = i >= r.from && i < r.to, skipped = i < r.from;
+        const fill = !on ? "var(--soft)" : r.style === "striped" ? "url(#h-chunk)" : r.style === "outline" ? "var(--surface)" : "var(--s-oracle)";
+        el("rect", { x: x0 + i * per + 1, y: r.y + 8, width: per - 2, height: 18, rx: 2, fill, stroke: on && r.style !== "solid" ? "var(--s-oracle)" : "var(--line)", "stroke-width": on && r.style !== "solid" ? 1.2 : 0.6, opacity: skipped ? 0.45 : 1 }, svg);
+      }
+      if (r.from > 0) el("text", Object.assign({ x: x0 + (r.from / 2) * per, y: r.y + 40 }, textStyle(10)), svg).textContent = "stale, skipped";
+      const qx = x0 + r.q * per;
+      el("path", { d: `M${qx},${r.y + 4}v26`, stroke: "var(--accent)", "stroke-width": 2.5 }, svg);
+      if (r.q < 50) el("text", Object.assign({ x: qx, y: r.y + 42 }, textStyle(10), { fill: "var(--accent)", "font-weight": 600 }), svg).textContent = "query";
+      else el("text", Object.assign({ x: qx, y: r.y + 42 }, textStyle(10, "end"), { fill: "var(--accent)", "font-weight": 600 }), svg).textContent = "query";
+    });
+  })();
+
+  function e1Chart(id, x, title) {
+    groupedBars(document.getElementById(id), { id, n: N, aria: `Successes of 30 for ${x}, ${x}_h and ${x} with shift at 100, 200 and 400 ms`,
+      refs: [{ value: e1.sync, dash: "6 4" }, { value: 30, opacity: 0.35 }],
+      groups: e1.delays.map((d, i) => ({ label: `d = ${d} · n = ${50 - d}`, sub: `${ms(d)} ms`, values: { [x]: e1[x][i], [`${x}_h`]: e1[`${x}_h`][i], [`shift_${x}`]: e1[`shift_${x}`][i] } })),
+      series: [{ key: x, style: "solid" }, { key: `${x}_h`, style: "outline" }, { key: `shift_${x}`, style: "striped" }],
+      legend: [{ color: COLOR[x], label: `${x} as in Part One (n=50)`, style: "solid" }, { color: COLOR[x], label: "horizon control (n=50−d, no shift)", style: "outline" }, { color: COLOR[x], label: "shifted (n=50−d)", style: "striped" },
+               { color: COLOR.sync, label: "sync at n=50 · 28/30", line: true, dash: "6 4" }, { color: COLOR.sync, label: "sync at n=50−d · 30/30 at all three", line: true }] });
+  }
+  e1Chart("c-e1-oracle", "oracle");
+  e1Chart("c-e1-naive", "naive");
+
+  groupedBars(document.getElementById("c-e2"), { id: "e2", n: N, aria: "Successes of 30 at k=10 for naive, naive with shift, oracle and oracle with shift at 200 and 400 ms",
+    refs: [{ value: e2.sync, dash: "6 4" }],
+    groups: e2.delays.map((d, i) => ({ label: `d = ${d}`, sub: `${ms(d)} ms`, values: { naive: e2.naive[i], shift_naive: e2.shift_naive[i], oracle: e2.oracle[i], shift_oracle: e2.shift_oracle[i] } })),
+    series: [{ key: "naive", style: "solid", label: "naive" }, { key: "shift_naive", style: "striped", label: "naive + shift (current state)" }, { key: "oracle", style: "solid", label: "oracle" }, { key: "shift_oracle", style: "striped", label: "oracle + shift (matched state)" }],
+    legend: [{ color: COLOR.naive, label: "naive", style: "solid" }, { color: COLOR.naive, label: "naive + shift (current state)", style: "striped" }, { color: COLOR.oracle, label: "oracle", style: "solid" }, { color: COLOR.oracle, label: "oracle + shift (matched state)", style: "striped" }, { color: COLOR.sync, label: "sync at k=10 · 30/30", line: true, dash: "6 4" }] });
+
+  (function () {
+    const host = document.getElementById("c-e3");
+    const W = 720, H = 320, m = { l: 44, r: 16, t: 30, b: 52 };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Successes of 30 against the delay estimate error in milliseconds for true delays of 200 and 400 ms" }, host);
+    const pw = W - m.l - m.r, ph = H - m.t - m.b; const xmin = -400, xmax = 300;
+    const X = v => m.l + 10 + ((v - xmin) / (xmax - xmin)) * (pw - 20); const Y = v => m.t + ph - (v / N) * ph;
+    el("rect", { x: m.l, y: Y(30), width: pw, height: Y(27) - Y(30), fill: "var(--band)" }, svg);
+    el("text", Object.assign({ x: m.l + 6, y: Y(27) - 4 }, textStyle(10, "start")), svg).textContent = "near sync (27–30)";
+    [0, 10, 20, 30].forEach(v => { el("line", Object.assign({ x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v) }, axisStyle), svg); el("text", Object.assign({ x: m.l - 8, y: Y(v) + 4 }, textStyle(11, "end")), svg).textContent = v; });
+    el("text", Object.assign({ x: m.l - 8, y: m.t - 18 }, textStyle(10, "end")), svg).textContent = "of 30";
+    for (let v = -400; v <= 300; v += 100) el("text", Object.assign({ x: X(v), y: H - m.b + 18 }, textStyle(11)), svg).textContent = v > 0 ? `+${v}` : v;
+    el("text", Object.assign({ x: X(-50), y: H - m.b + 38 }, textStyle(11)), svg).textContent = "estimate error d̂ − d (ms)";
+    el("text", Object.assign({ x: X(-210), y: H - m.b + 38 }, textStyle(11, "end"), { fill: "var(--fg)" }), svg).textContent = "← guessed too low";
+    el("text", Object.assign({ x: X(110), y: H - m.b + 38 }, textStyle(11, "start"), { fill: "var(--fg)" }), svg).textContent = "guessed too high →";
+    el("line", { x1: X(0), x2: X(0), y1: m.t, y2: Y(0), stroke: "var(--muted)", "stroke-width": 1, "stroke-dasharray": "3 3" }, svg);
+    el("text", Object.assign({ x: X(0) + 4, y: Y(12) }, textStyle(10, "start")), svg).textContent = "exact";
+    el("line", Object.assign({ x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0) }, axisStyle, { stroke: "var(--muted)" }), svg);
+    e3.forEach(series => {
+      const pts = series.grid.map((e, i) => ({ x: ms(e - series.d), v: series.s[i], e }));
+      el("path", { d: pts.map((p, i) => (i ? "L" : "M") + X(p.x) + "," + Y(p.v)).join(" "), fill: "none", stroke: COLOR[series.key], "stroke-width": 2 }, svg);
+      pts.forEach(p => {
+        const [lo, hi] = wilson(p.v, N);
+        el("line", { x1: X(p.x), x2: X(p.x), y1: Y(hi * N), y2: Y(lo * N), stroke: COLOR[series.key], "stroke-width": 1.2, opacity: 0.5 }, svg);
+        const near = p.v >= 27;
+        el("circle", { cx: X(p.x), cy: Y(p.v), r: 5.5, fill: near ? COLOR[series.key] : "var(--surface)", stroke: COLOR[series.key], "stroke-width": 2 }, svg);
+        const hit = el("circle", { cx: X(p.x), cy: Y(p.v), r: 14, fill: "transparent" }, svg);
+        const what = p.e === 0 ? " (no correction: naive)" : p.e === series.d ? " (exact estimate)" : "";
+        tip(host, hit, `<b>${series.label}</b> · estimate ${ms(p.e)} ms${what}<br>error ${p.x > 0 ? "+" : ""}${p.x} ms · ${p.v} of 30 · Wilson ${wilson(p.v, N).map(pct).join("–")}`);
+      });
+      const first = pts[0];
+      el("text", Object.assign({ x: X(first.x) + 8, y: Y(first.v) + 18 }, textStyle(11, "start"), { fill: "var(--fg)" }), svg).textContent = `naive, ${series.label.replace("true delay ", "")}`;
+    });
+    legend(host, [{ color: COLOR.d16, label: "true delay 200 ms (16 steps)", line: true, marker: true }, { color: COLOR.d32, label: "true delay 400 ms (32 steps)", line: true, marker: true }, { band: true, label: "within 3 of sync" }]);
+    table(host, ["true delay · estimate", "error", "successes"], e3.flatMap(s => s.grid.map((e, i) => [`${ms(s.d)} ms · ${ms(e)} ms`, `${e - s.d > 0 ? "+" : ""}${ms(e - s.d)} ms`, `${s.s[i]}/30`])));
+  })();
+
+  (function () {
+    const svg = document.getElementById("est-svg"), dIn = document.getElementById("est-d"), eIn = document.getElementById("est-e");
+    const dVal = document.getElementById("est-d-val"), eVal = document.getElementById("est-e-val"), out = document.getElementById("est-readout");
+    const T = 44, STEPS = 60, x0 = 110, x1 = 740; const X = s => x0 + (s / STEPS) * (x1 - x0);
+    function measured(d, e) { const s = e3.find(r => r.d === d); if (!s) return null; const i = s.grid.indexOf(e); return i < 0 ? null : s.s[i]; }
+    function draw() {
+      const d = +dIn.value, e = +eIn.value;
+      dVal.textContent = `${d} steps (${ms(d)} ms)`; eVal.textContent = `${e} steps (${ms(e)} ms)`;
+      const imgFrom = T - d, stateFrom = T - e, planStart = imgFrom, meant = planStart + e, lateness = T - meant;
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      const rows = [{ y: 52, label: "image" }, { y: 106, label: "state" }, { y: 172, label: "chunk" }];
+      rows.forEach(r => { el("text", Object.assign({ x: 8, y: r.y + 4 }, textStyle(12, "start"), { fill: "var(--fg)", "font-weight": 600 }), svg).textContent = r.label; el("line", { x1: x0, x2: x1, y1: r.y, y2: r.y, stroke: "var(--line)", "stroke-width": 1 }, svg); });
+      for (let st = 0; st <= STEPS; st += 10) { el("line", { x1: X(st), x2: X(st), y1: 34, y2: 200, stroke: "var(--line)", "stroke-width": 1, opacity: 0.5 }, svg); el("text", Object.assign({ x: X(st), y: 222 }, textStyle(10)), svg).textContent = st; }
+      el("text", Object.assign({ x: x1, y: 14 }, textStyle(10, "end")), svg).textContent = "wall-clock step";
+      el("line", { x1: X(T), x2: X(T), y1: 32, y2: 205, stroke: "var(--accent)", "stroke-width": 2, "stroke-dasharray": "4 3" }, svg);
+      el("text", Object.assign({ x: X(T), y: 28 }, textStyle(11), { fill: "var(--accent)", "font-weight": 600 }), svg).textContent = `now · t=${T}`;
+      function mark(y, from, color, label) {
+        el("circle", { cx: X(from), cy: y, r: 7, fill: color, stroke: "var(--surface)", "stroke-width": 2 }, svg);
+        if (from !== T) { el("line", { x1: X(from) + 8, x2: X(T) - 3, y1: y, y2: y, stroke: color, "stroke-width": 2 }, svg); el("path", { d: `M${X(T) - 9},${y - 5}L${X(T) - 2},${y}L${X(T) - 9},${y + 5}z`, fill: color }, svg); }
+        el("text", Object.assign({ x: X(from), y: y - 13 }, textStyle(11), { fill: "var(--fg)" }), svg).textContent = label;
+      }
+      mark(52, imgFrom, "var(--s-naive)", `image from step ${imgFrom} (true delay)`);
+      mark(106, stateFrom, "var(--s-state)", stateFrom === T ? "current state" : `state from step ${stateFrom} (estimate)`);
+      const per = (x1 - x0) / STEPS, bx = X(planStart), shown = Math.min(50, Math.floor((x1 - bx) / per));
+      for (let i = 0; i < shown; i++) { const run = i >= e && i < e + 10; el("rect", { x: bx + i * per + 0.5, y: 162, width: Math.max(per - 1, 1), height: 20, rx: 1.5, fill: i === e ? "var(--s-oracle)" : run ? "var(--accent)" : "var(--soft)", stroke: "var(--line)", "stroke-width": 0.5, opacity: i < e ? 0.45 : 1 }, svg); }
+      el("text", Object.assign({ x: bx, y: 154 }, textStyle(11, "start"), { fill: "var(--fg)" }), svg).textContent = `planned for steps ${planStart} onward`;
+      const ax = bx + e * per + per / 2;
+      el("text", Object.assign({ x: Math.min(Math.max(ax, x0 + 70), x1 - 70), y: 200 }, textStyle(11), { fill: "var(--s-oracle)", "font-weight": 600 }), svg).textContent = `runs action #${e} now`;
+      const timing = lateness > 0 ? `<b>The action running now was planned for step ${meant}: ${lateness} steps (${ms(lateness)} ms) late.</b>`
+        : lateness < 0 ? `<b>The action running now was planned for step ${meant}: ${-lateness} steps (${ms(-lateness)} ms) early.</b>` : "<b>The action running now was planned for now: on time.</b>";
+      const state = e === d ? "The state comes from the same moment as the image, a consistent pair." : e < d ? `The state is ${d - e} steps newer than the image.` : `The state is ${e - d} steps older than the image.`;
+      const m3 = measured(d, e);
+      const res = m3 == null ? `<span class="small">This exact pair was not in the experiment; the measured settings are true 200 or 400 ms with the estimates shown in the chart.</span>`
+        : `In the experiment this setting scored <b>${m3} of 30</b>${m3 >= 27 ? ", near sync" : ""}.`;
+      out.innerHTML = `True delay ${ms(d)} ms, estimate ${ms(e)} ms (error ${e - d > 0 ? "+" : ""}${ms(e - d)} ms). ${state} ${timing} ${res}`;
+    }
+    [dIn, eIn].forEach(i => i.addEventListener("input", draw));
+    document.querySelectorAll("#est .chips button").forEach(b => b.addEventListener("click", () => { dIn.value = b.dataset.d; eIn.value = b.dataset.e; draw(); }));
+    draw();
+  })();
+})();
+</script>
+<nav class="lab-pager" aria-label="Reading sequence"><a href="../smoke/first.html"><small>Previous</small><strong>Delayed camera, frozen policy <span aria-hidden="true">←</span></strong></a><a href="../estimator/architecture.html"><small>Next</small><strong>Estimator architecture <span aria-hidden="true">→</span></strong></a></nav></body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f1"><title>History encoder ablation · Camera Delay Lab</title><meta name="description" content="Five state history encoders for the v2 delay matcher: state-only MLP, causal CNNs, a bidirectional CNN and a small Transformer."><link rel="icon" href="../mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="style.css"></head>
+<body class="lab-lesson abl"><a class="lab-skip" href="#main">Skip to content</a><div class="lab-head"><div class="lab-bar"><a class="lab-name" href="../index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i></span>Camera Delay Lab</a><nav class="lab-global" aria-label="Project navigation"><a href="../index.html">Overview</a><a href="../smoke/first.html">Smoke experiments</a><a href="../estimator/architecture.html">Delay estimator</a><a href="../transfer/index.html">Transfer experiment</a><a href="../collected-data/index.html">Collected data</a><a href="index.html" aria-current="true">Ablations</a></nav></div></div><nav class="lab-strip" aria-label="Pages in this chapter"><a href="index.html">Overview</a><a href="image-encoder.html">Image encoder</a><a href="history-encoder.html" aria-current="page">History encoder</a><a href="matcher.html">Matcher</a><a href="success.html">Task success</a></nav>
+<main id="main" class="abl-page">
+
+<header class="abl-intro">
+  <p class="eyebrow">Ablation 2 · State history encoder</p>
+  <h1>Look both ways<br><em>in time.</em></h1>
+  <p class="lede">Each candidate age gets a feature vector from the robot's recorded state history. We tried five encoders for that history. The large gain came from letting each candidate see the motion after it, up to the current query, and not only the motion before it.</p>
+  <dl class="figures">
+    <div><dt>Post-startup test error</dt><dd>42.11 <small>vs 58.47 ms</small></dd><p>Bidirectional CNN against the original causal CNN</p></div>
+    <div><dt>Tasks improved</dt><dd>27 <small>of 34</small></dd><p>All queries, mean over three seeds</p></div>
+    <div><dt>Matcher latency</dt><dd>0.63 <small>ms</small></dd><p>Batch of one, cached image features</p></div>
+  </dl>
+</header>
+
+<section aria-labelledby="results">
+  <div class="section-head">
+    <p class="eyebrow">Held-out results</p>
+    <h2 id="results">Direction mattered, depth did not</h2>
+  </div>
+  <div class="chart" data-chart="bars">
+    <div><p class="chart-title">Test camera-age error after startup, by history encoder</p><p class="chart-sub">Mean absolute error in milliseconds, 34 tasks, mean of three seeds. Lower is better.</p></div>
+    <script type="application/json">{"min":0,"max":70,"ticks":[0,10,20,30,40,50,60,70],"unit":"ms","rows":[
+      {"label":"State-only MLP","sub":"No time mixing","value":60.12,"muted":true,"tip":"Two residual pointwise layers per candidate"},
+      {"label":"Original causal CNN","sub":"Baseline · 5 samples","value":58.47,"muted":true,"tip":"Two width-3 causal convolutions"},
+      {"label":"Dilated causal CNN","sub":"39 samples, past only","value":58.42,"muted":true,"tip":"Four width-3 convolutions, dilations 1, 3, 6, 9"},
+      {"label":"Bidirectional CNN","sub":"Adopted · 39 samples, centered","value":42.11,"tip":"Same layers as the dilated causal CNN, centered padding"},
+      {"label":"Small Transformer","sub":"One layer, 4 heads","value":42.44,"tip":"Learned positions, padding mask"}
+    ]}</script>
+  </div>
+  <div class="table-wrap"><table>
+    <caption>Camera-age MAE (ms) by history encoder</caption>
+    <thead><tr><th>History encoder</th><th class="num">Validation</th><th class="num">Test, post-startup queries</th><th class="num">Test, all queries</th><th class="num">Test, all steps</th><th class="num">Median latency</th></tr></thead>
+    <tbody>
+      <tr><td>State-only MLP</td><td class="num">57.37</td><td class="num">60.12</td><td class="num">60.91</td><td class="num">48.67</td><td class="num">0.35</td></tr>
+      <tr class="base"><td>Original two-layer causal CNN<span class="sub">Baseline</span></td><td class="num">56.86</td><td class="num">58.47</td><td class="num">60.82</td><td class="num">48.26</td><td class="num">0.46</td></tr>
+      <tr><td>Dilated causal CNN</td><td class="num">58.27</td><td class="num">58.42</td><td class="num">61.35</td><td class="num">49.75</td><td class="num">0.63</td></tr>
+      <tr class="best"><td>Bidirectional CNN<span class="sub">Adopted</span></td><td class="num">41.19</td><td class="num">42.11</td><td class="num">49.84</td><td class="num">38.20</td><td class="num">0.63</td></tr>
+      <tr><td>Small Transformer</td><td class="num">41.59</td><td class="num">42.44</td><td class="num">49.80</td><td class="num">38.76</td><td class="num">0.55</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The dilated causal CNN and the bidirectional CNN have the same layers, parameter count and receptive-field width. Only the padding differs. That isolates direction as the cause. Across all queries, the bidirectional CNN beat the original by 9.15, 12.44 and 11.37 ms on the three paired seeds. The Transformer improved 29 of 34 tasks.</p>
+</section>
+
+<section aria-labelledby="ages">
+  <div class="section-head">
+    <p class="eyebrow">Where the gain came from</p>
+    <h2 id="ages">Older frames improved most</h2>
+  </div>
+  <div class="table-wrap"><table>
+    <caption>Pooled post-startup MAE (ms) by labeled age, seed 1729</caption>
+    <thead><tr><th>Labeled age</th><th class="num">Queries</th><th class="num">Original CNN</th><th class="num">Dilated causal</th><th class="num">Bidirectional</th><th class="num">Transformer</th></tr></thead>
+    <tbody>
+      <tr><td>0–100 ms</td><td class="num">6,717</td><td class="num">84.19</td><td class="num">80.41</td><td class="num">84.80</td><td class="num">80.40</td></tr>
+      <tr><td>112.5–200 ms</td><td class="num">7,450</td><td class="num">96.59</td><td class="num">106.71</td><td class="num">44.13</td><td class="num">52.17</td></tr>
+      <tr><td>212.5–300 ms</td><td class="num">2,035</td><td class="num">106.79</td><td class="num">116.31</td><td class="num">45.57</td><td class="num">39.20</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">This diagnostic pools individual queries, so its weights differ from the main table. For frames older than 100 ms, the bidirectional encoder roughly halved the error. The oldest bin includes labels at the 24-step cap.</p>
+</section>
+
+<section aria-labelledby="design">
+  <div class="section-head">
+    <p class="eyebrow">Experiment design</p>
+    <h2 id="design">What changed and what did not</h2>
+  </div>
+  <div class="notes">
+    <div><h3>Fixed parts</h3><p>The frozen ResNet-18, image projection, four-way scoring head, XYZ loss, history normalization and data split followed the archived v2 protocol. The original CNN reused its three checkpoints.</p></div>
+    <div><h3>Inputs</h3><p>Each history row holds the state, the incoming state change and the previous action. All encoders receive up to 128 rows that end at the query. Nothing after the query enters.</p></div>
+    <div><h3>Reach</h3><p>The original CNN sees 4 intervals before a candidate (50 ms). The dilated causal CNN sees 38 before it (475 ms). The bidirectional CNN sees 19 on each side (237.5 ms), bounded by the query.</p></div>
+    <div><h3>No future leak</h3><p>We replaced every state row after the query with a constant in one test episode. For queries at steps 0, 34 and 150, all model inputs stayed bit-identical.</p></div>
+  </div>
+  <p class="sources">Report: <code>results/history-ablation/report.md</code>. Training wrapper: <code>run_ablation.py</code>. Checkpoints are on dtc-3090 under <code>artifacts/estimators/v2-history-ablation/scores</code>.</p>
+</section>
+
+</main>
+<nav class="lab-pager" aria-label="Reading sequence"><a href="image-encoder.html"><small>Previous</small><strong><span aria-hidden="true">←</span> Image encoder</strong></a><a href="matcher.html"><small>Next</small><strong>Matcher <span aria-hidden="true">→</span></strong></a></nav>
+<script src="charts.js"></script></body></html>

@@ -1,0 +1,128 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f1"><title>Task success · Camera Delay Lab</title><meta name="description" content="Closed-loop task success of the ablated delay estimators on six delay-sensitive Meta-World tasks."><link rel="icon" href="../mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="style.css"></head>
+<body class="lab-lesson abl"><a class="lab-skip" href="#main">Skip to content</a><div class="lab-head"><div class="lab-bar"><a class="lab-name" href="../index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i></span>Camera Delay Lab</a><nav class="lab-global" aria-label="Project navigation"><a href="../index.html">Overview</a><a href="../smoke/first.html">Smoke experiments</a><a href="../estimator/architecture.html">Delay estimator</a><a href="../transfer/index.html">Transfer experiment</a><a href="../collected-data/index.html">Collected data</a><a href="index.html" aria-current="true">Ablations</a></nav></div></div><nav class="lab-strip" aria-label="Pages in this chapter"><a href="index.html">Overview</a><a href="image-encoder.html">Image encoder</a><a href="history-encoder.html">History encoder</a><a href="matcher.html">Matcher</a><a href="success.html" aria-current="page">Task success</a></nav>
+<main id="main" class="abl-page">
+
+<header class="abl-intro">
+  <p class="eyebrow">Ablation 4 · Closed-loop task success</p>
+  <h1>Any estimator<br><em>beats none.</em></h1>
+  <p class="lede">The first three ablations scored age estimates on recorded episodes. Here each estimator drives the robot. Every learned estimator raised success from 62.7% to about 86%. The three estimators were within one percentage point of each other.</p>
+  <dl class="figures">
+    <div><dt>Success, all six tasks</dt><dd>87.0% <small>vs 62.7%</small></dd><p>Bidirectional + M6 against no correction</p></div>
+    <div><dt>Learned estimators</dt><dd>86.0–87.0%</dd><p>Original stack, bidirectional + M0 and bidirectional + M6</p></div>
+    <div><dt>At 200 ms delay</dt><dd>78.3% <small>vs 30.0%</small></dd><p>Bidirectional + M6 against no correction</p></div>
+    <div><dt>Unseen tasks, M6 − M0</dt><dd>+2.0 <small>points</small></dd><p>95% interval +0.7 to +3.7, 6 paired wins and 0 losses</p></div>
+  </dl>
+</header>
+
+<section aria-labelledby="overall">
+  <div class="section-head">
+    <p class="eyebrow">Success rate</p>
+    <h2 id="overall">Estimating the delay matters, the estimator less so</h2>
+  </div>
+  <div class="chart" data-chart="bars">
+    <div><p class="chart-title">Task success by controller, mean of six tasks</p><p class="chart-sub">Percent of 600 paired episodes per controller: 20 seeds × 5 delays × 6 tasks. Higher is better.</p></div>
+    <script type="application/json">{"min":0,"max":100,"ticks":[0,20,40,60,80,100],"unit":"%","digits":1,"rows":[
+      {"label":"No correction","sub":"Delayed image, current state","value":62.7,"muted":true,"tip":"Policy sees the delayed frame and plans from now"},
+      {"label":"Fixed 100 ms","sub":"Always shifts 8 steps","value":66.0,"muted":true,"tip":"The middle of the five delays"},
+      {"label":"True-age oracle","sub":"Not an upper bound here","value":61.3,"muted":true,"tip":"Shifts by the true age, also at step 0. See below."},
+      {"label":"Original stack","sub":"ResNet-18 · causal CNN · M0","value":86.0,"tip":"Offline unseen-task MAE 88.82 ms"},
+      {"label":"Bidirectional + M0","sub":"History ablation winner","value":86.3,"tip":"Offline unseen-task MAE 69.63 ms"},
+      {"label":"Bidirectional + M6","sub":"Matcher ablation winner","value":87.0,"tip":"Offline unseen-task MAE 59.60 ms"}
+    ]}</script>
+  </div>
+  <div class="chart" data-chart="pairs">
+    <div><p class="chart-title">Success per task, no correction against bidirectional + M6</p><p class="chart-sub">Percent of 100 paired episodes per task. The first three tasks were seen in training. The last three come from the held-out door and window families.</p></div>
+    <script type="application/json">{"min":0,"max":100,"ticks":[0,20,40,60,80,100],"unit":"%","digits":0,"series":["No correction","Bidirectional + M6"],"rows":[
+      {"label":"button-press-wall","sub":"Seen","a":42,"b":96},
+      {"label":"button-press-topdown","sub":"Seen","a":65,"b":99},
+      {"label":"push","sub":"Seen","a":74,"b":61},
+      {"label":"window-open","sub":"Held out","a":55,"b":79},
+      {"label":"window-close","sub":"Held out","a":72,"b":100},
+      {"label":"door-open","sub":"Held out","a":68,"b":87}
+    ]}</script>
+  </div>
+  <div class="table-wrap"><table class="named">
+    <caption>Success rate per task (100 paired episodes per cell)</caption>
+    <thead><tr><th>Task</th><th class="num">No correction</th><th class="num">Fixed 100 ms</th><th class="num">True-age oracle</th><th class="num">Original stack</th><th class="num">Bidir. + M0</th><th class="num">Bidir. + M6</th></tr></thead>
+    <tbody>
+      <tr><td>button-press-wall<span class="sub">Seen</span></td><td class="num">42%</td><td class="num">79%</td><td class="num">75%</td><td class="num">95%</td><td class="num">99%</td><td class="num">96%</td></tr>
+      <tr><td>button-press-topdown<span class="sub">Seen</span></td><td class="num">65%</td><td class="num">97%</td><td class="num">75%</td><td class="num">100%</td><td class="num">99%</td><td class="num">99%</td></tr>
+      <tr><td>push<span class="sub">Seen</span></td><td class="num">74%</td><td class="num">38%</td><td class="num">36%</td><td class="num">57%</td><td class="num">60%</td><td class="num">61%</td></tr>
+      <tr><td>window-open<span class="sub">Held out</span></td><td class="num">55%</td><td class="num">54%</td><td class="num">56%</td><td class="num">77%</td><td class="num">77%</td><td class="num">79%</td></tr>
+      <tr><td>window-close<span class="sub">Held out</span></td><td class="num">72%</td><td class="num">100%</td><td class="num">97%</td><td class="num">100%</td><td class="num">100%</td><td class="num">100%</td></tr>
+      <tr><td>door-open<span class="sub">Held out</span></td><td class="num">68%</td><td class="num">28%</td><td class="num">29%</td><td class="num">87%</td><td class="num">83%</td><td class="num">87%</td></tr>
+      <tr class="base"><td>Mean, seen tasks</td><td class="num">60.3%</td><td class="num">71.3%</td><td class="num">62.0%</td><td class="num">84.0%</td><td class="num">86.0%</td><td class="num">85.3%</td></tr>
+      <tr class="base"><td>Mean, held-out tasks</td><td class="num">65.0%</td><td class="num">60.7%</td><td class="num">60.7%</td><td class="num">88.0%</td><td class="num">86.7%</td><td class="num">88.7%</td></tr>
+      <tr class="best"><td>Mean, all six tasks</td><td class="num">62.7%</td><td class="num">66.0%</td><td class="num">61.3%</td><td class="num">86.0%</td><td class="num">86.3%</td><td class="num">87.0%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Push is the exception. Uncorrected control succeeded more often there (74%) than any shifted controller. On the held-out tasks every learned estimator was trained without the door and window families.</p>
+</section>
+
+<section aria-labelledby="delay">
+  <div class="section-head">
+    <p class="eyebrow">By delay</p>
+    <h2 id="delay">The gap opens above 50 ms</h2>
+  </div>
+  <div class="table-wrap"><table class="named">
+    <caption>Success rate by baseline delay, mean of six tasks</caption>
+    <thead><tr><th>Baseline delay</th><th class="num">No correction</th><th class="num">Fixed 100 ms</th><th class="num">True-age oracle</th><th class="num">Original stack</th><th class="num">Bidir. + M0</th><th class="num">Bidir. + M6</th></tr></thead>
+    <tbody>
+      <tr><td>0 ms</td><td class="num">92.5%</td><td class="num">84.2%</td><td class="num">93.3%</td><td class="num">91.7%</td><td class="num">92.5%</td><td class="num">95.0%</td></tr>
+      <tr><td>50 ms</td><td class="num">90.8%</td><td class="num">79.2%</td><td class="num">80.0%</td><td class="num">87.5%</td><td class="num">89.2%</td><td class="num">90.0%</td></tr>
+      <tr><td>100 ms</td><td class="num">62.5%</td><td class="num">63.3%</td><td class="num">60.8%</td><td class="num">90.0%</td><td class="num">88.3%</td><td class="num">88.3%</td></tr>
+      <tr><td>150 ms</td><td class="num">37.5%</td><td class="num">59.2%</td><td class="num">49.2%</td><td class="num">83.3%</td><td class="num">81.7%</td><td class="num">83.3%</td></tr>
+      <tr><td>200 ms</td><td class="num">30.0%</td><td class="num">44.2%</td><td class="num">23.3%</td><td class="num">77.5%</td><td class="num">80.0%</td><td class="num">78.3%</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="pairs">
+  <div class="section-head">
+    <p class="eyebrow">Paired comparisons</p>
+    <h2 id="pairs">The matcher gain is small and only on unseen tasks</h2>
+  </div>
+  <div class="table-wrap"><table class="named">
+    <caption>Success difference in percentage points, with 95% seed-bootstrap interval</caption>
+    <thead><tr><th>Comparison</th><th>All six tasks</th><th>Seen tasks</th><th>Held-out tasks</th><th class="num">Only A / only B</th></tr></thead>
+    <tbody>
+      <tr class="best"><td>M6 − M0</td><td>+0.7 [−0.2, +1.7]</td><td>−0.7 [−2.0, +0.7]</td><td>+2.0 [+0.7, +3.7]</td><td class="num">10 / 6</td></tr>
+      <tr><td>M6 − original stack</td><td>+1.0 [−0.3, +2.5]</td><td>+1.3 [−1.0, +4.0]</td><td>+0.7 [0.0, +1.7]</td><td class="num">12 / 6</td></tr>
+      <tr><td>M0 − original stack</td><td>+0.3 [−1.2, +1.8]</td><td>+2.0 [−0.3, +4.3]</td><td>−1.3 [−3.3, +0.7]</td><td class="num">13 / 11</td></tr>
+      <tr><td>M6 − no correction</td><td>+24.3 [+18.5, +30.0]</td><td>+25.0 [+17.3, +33.3]</td><td>+23.7 [+16.0, +31.0]</td><td class="num">182 / 36</td></tr>
+      <tr><td>M6 − fixed 100 ms</td><td>+21.0 [+15.7, +26.0]</td><td>+14.0 [+7.3, +20.0]</td><td>+28.0 [+23.0, +33.3]</td><td class="num">137 / 11</td></tr>
+      <tr><td>Oracle − M6</td><td>−25.7 [−30.0, −20.8]</td><td>−23.3 [−28.3, −18.0]</td><td>−28.0 [−34.3, −21.7]</td><td class="num">5 / 159</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The interval resamples the 20 seeds 20,000 times and keeps every task, delay and controller of a seed together. "Only A / only B" counts paired episodes over all six tasks that only one controller solved.</p>
+</section>
+
+<section aria-labelledby="oracle">
+  <div class="section-head">
+    <p class="eyebrow">Reading the oracle</p>
+    <h2 id="oracle">Why the true age is not an upper bound</h2>
+  </div>
+  <div class="prose">
+    <p>The oracle matched the learned estimators at 0 ms and fell behind as the delay grew. The difference sits in the first decision. Before step 0 the simulator idles for the delay, as in data collection. The first frame is old, but it shows the current pose.</p>
+    <p>The oracle still shifts by the full age, 12 steps at 150 ms, and skips the start of the first plan. The learned estimators can only answer 0 at step 0, because their history starts there. From the second decision on, they tracked the true age within about half a step. The faucet closed-loop follow-up showed the same effect.</p>
+    <p>Camera-age error during control kept the offline order: 49.3 ms for the original stack, 42.8 ms for M0 and 40.6 ms for M6. All three already land within a few steps of the true age, so the lower error did not buy more successes.</p>
+  </div>
+</section>
+
+<section aria-labelledby="design">
+  <div class="section-head">
+    <p class="eyebrow">Experiment design</p>
+    <h2 id="design">Controls and checks</h2>
+  </div>
+  <div class="notes">
+    <div><h3>Tasks</h3><p>We chose six tasks where recorded success fell with delay. Window-open, window-close and door-open come from the held-out families. The other three were seen in training.</p></div>
+    <div><h3>Pairing</h3><p>New seeds 47100–47119 ran all five delays and all six controllers from one restored start, with the same camera drops and policy noise. Success is the first simulator success within 500 steps.</p></div>
+    <div><h3>Reproduces collection</h3><p>With no correction, four recorded window-open test episodes replayed with pixel-identical first frames and the recorded outcomes, at 0 and 100 ms.</p></div>
+    <div><h3>Frozen-camera check</h3><p>While testing, replacing one environment with another in a process froze the camera. Each process now runs one task and counts repeated frames. One of 3,600 episodes had one repeat, from a motionless scene.</p></div>
+  </div>
+  <p class="sources">Report: <code>results/success-ablation/report.md</code>. Script: <code>experiment.py</code>. The 3,600 episode records are on dtc-3090 under <code>artifacts/estimators/v2-success-ablation</code>. This study covers six tasks and one policy.</p>
+</section>
+
+</main>
+<nav class="lab-pager" aria-label="Reading sequence"><a href="matcher.html"><small>Previous</small><strong><span aria-hidden="true">←</span> Matcher</strong></a><a href="index.html"><small>Back to</small><strong>Ablations overview <span aria-hidden="true">↑</span></strong></a></nav>
+<script src="charts.js"></script></body></html>
