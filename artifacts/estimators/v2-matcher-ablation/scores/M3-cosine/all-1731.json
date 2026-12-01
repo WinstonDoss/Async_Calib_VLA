@@ -1,0 +1,34 @@
+{
+  "arm": "all",
+  "seed": 1731,
+  "examples": 245760,
+  "train_episodes": 6114,
+  "eligible_of": 6120,
+  "dev_episodes": 2040,
+  "history": [
+    {
+      "step": 320,
+      "dev_mae_ms": 58.88823843654163
+    },
+    {
+      "step": 640,
+      "dev_mae_ms": 55.38967182334209
+    },
+    {
+      "step": 960,
+      "dev_mae_ms": 48.35793867856098
+    },
+    {
+      "step": 1280,
+      "dev_mae_ms": 45.94577610595914
+    },
+    {
+      "step": 1600,
+      "dev_mae_ms": 45.08740559851064
+    },
+    {
+      "step": 1920,
+      "dev_mae_ms": 46.99250788030495
+    }
+  ]
+}

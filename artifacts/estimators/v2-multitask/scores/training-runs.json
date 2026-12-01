@@ -1,0 +1,308 @@
+{
+  "all-1729": {
+    "arm": "all",
+    "seed": 1729,
+    "examples": 245760,
+    "train_episodes": 6114,
+    "eligible_of": 6120,
+    "dev_episodes": 2040,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 80.5744452439374
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 69.59693173360796
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 62.690490839994624
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 59.98752191390765
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 58.083044236025245
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 56.00192685784728
+      }
+    ]
+  },
+  "all-1730": {
+    "arm": "all",
+    "seed": 1730,
+    "examples": 245760,
+    "train_episodes": 6114,
+    "eligible_of": 6120,
+    "dev_episodes": 2040,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 82.17671403776241
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 72.33132592833685
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 65.88962006888289
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 61.69922734167504
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 60.97651431437311
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 57.943148566438595
+      }
+    ]
+  },
+  "all-1731": {
+    "arm": "all",
+    "seed": 1731,
+    "examples": 245760,
+    "train_episodes": 6114,
+    "eligible_of": 6120,
+    "dev_episodes": 2040,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 76.91425992601013
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 72.23524577377
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 65.71232666674723
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 61.7150105317601
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 60.758021082505685
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 56.62381303724597
+      }
+    ]
+  },
+  "button-1729": {
+    "arm": "button",
+    "seed": 1729,
+    "examples": 245760,
+    "train_episodes": 180,
+    "eligible_of": 180,
+    "dev_episodes": 60,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 54.059816045762446
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 53.32534666034885
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 45.98369809780098
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 46.40077266590971
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 47.83110049201481
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 46.63655925634538
+      }
+    ]
+  },
+  "button-1730": {
+    "arm": "button",
+    "seed": 1730,
+    "examples": 245760,
+    "train_episodes": 180,
+    "eligible_of": 180,
+    "dev_episodes": 60,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 53.869713485556936
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 56.09017806853639
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 52.02011792263059
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 46.04314647349646
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 43.93281527987627
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 47.67475224178162
+      }
+    ]
+  },
+  "button-1731": {
+    "arm": "button",
+    "seed": 1731,
+    "examples": 245760,
+    "train_episodes": 180,
+    "eligible_of": 180,
+    "dev_episodes": 60,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 53.31765427242303
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 50.89755545969561
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 49.29307327474453
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 42.784684474265326
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 46.86298646437735
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 47.310639671413966
+      }
+    ]
+  },
+  "without-faucet-1729": {
+    "arm": "without-faucet",
+    "seed": 1729,
+    "examples": 245760,
+    "train_episodes": 5934,
+    "eligible_of": 5940,
+    "dev_episodes": 1980,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 77.7689053037219
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 69.641286081126
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 64.7673882342334
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 61.10272376521636
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 59.65649887561622
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 56.47514535705068
+      }
+    ]
+  },
+  "without-faucet-1730": {
+    "arm": "without-faucet",
+    "seed": 1730,
+    "examples": 245760,
+    "train_episodes": 5934,
+    "eligible_of": 5940,
+    "dev_episodes": 1980,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 81.48847215555024
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 69.62095774662883
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 64.52097202894876
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 60.97886845445423
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 60.070662717668114
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 58.73725100152099
+      }
+    ]
+  },
+  "without-faucet-1731": {
+    "arm": "without-faucet",
+    "seed": 1731,
+    "examples": 245760,
+    "train_episodes": 5934,
+    "eligible_of": 5940,
+    "dev_episodes": 1980,
+    "history": [
+      {
+        "step": 320,
+        "dev_mae_ms": 79.88661074164482
+      },
+      {
+        "step": 640,
+        "dev_mae_ms": 68.79412902217652
+      },
+      {
+        "step": 960,
+        "dev_mae_ms": 65.2806637315218
+      },
+      {
+        "step": 1280,
+        "dev_mae_ms": 60.66043857427375
+      },
+      {
+        "step": 1600,
+        "dev_mae_ms": 59.49349402904148
+      },
+      {
+        "step": 1920,
+        "dev_mae_ms": 57.80612628030745
+      }
+    ]
+  }
+}

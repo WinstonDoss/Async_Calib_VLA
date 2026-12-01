@@ -1,0 +1,110 @@
+{
+  "tasks": {
+    "seen": [
+      "button-press-wall-v3",
+      "button-press-topdown-v3",
+      "push-v3"
+    ],
+    "heldout": [
+      "window-open-v3",
+      "window-close-v3",
+      "door-open-v3"
+    ]
+  },
+  "seeds": [
+    47100,
+    47101,
+    47102,
+    47103,
+    47104,
+    47105,
+    47106,
+    47107,
+    47108,
+    47109,
+    47110,
+    47111,
+    47112,
+    47113,
+    47114,
+    47115,
+    47116,
+    47117,
+    47118,
+    47119
+  ],
+  "baselines_ms": [
+    0,
+    50,
+    100,
+    150,
+    200
+  ],
+  "arms": [
+    "none",
+    "fixed",
+    "oracle",
+    "original",
+    "bidir-m0",
+    "bidir-m6"
+  ],
+  "fixed_steps": 8,
+  "checkpoints": {
+    "original": {
+      "seen": {
+        "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/artifacts/estimators/v2-multitask/scores/all-1729.pt",
+        "sha256": "03896d6c167ea9f73ea0f9040cdb87a2621b7f84f1ac3a898d79d07fc52a6256",
+        "seed": 1729,
+        "dev_mae_ms": 56.00192685784728
+      },
+      "heldout": {
+        "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/artifacts/estimators/v2-matcher-ablation/scores/O-original/heldout-1729.pt",
+        "sha256": "70a82c7f761e0dbb0268d62132c9d2dc8ba00d84a78ee4417aa39b1d862f5eb5",
+        "seed": 1729,
+        "dev_mae_ms": 55.839101012397094
+      }
+    },
+    "bidir-m0": {
+      "seen": {
+        "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/artifacts/estimators/v2-history-ablation/scores/bidirectional/all-1731.pt",
+        "sha256": "826a1e200226192b8340e5dbdcdaf702b02deea24c25bd1eeaeec6e9ee96c620",
+        "seed": 1731,
+        "dev_mae_ms": 39.35469933007861
+      },
+      "heldout": {
+        "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/artifacts/estimators/v2-matcher-ablation/scores/M0-current/heldout-1731.pt",
+        "sha256": "2b82db40673b336dd51c6a5288daf4dca69a091d9c999d0803dabb9bd8e31400",
+        "seed": 1731,
+        "dev_mae_ms": 40.05775570302279
+      }
+    },
+    "bidir-m6": {
+      "seen": {
+        "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/artifacts/estimators/v2-matcher-ablation/scores/M6-contextual/all-1731.pt",
+        "sha256": "0742167972401674833b99e7903dcf3a6d7d6329e050b7bce4959987a2daad5b",
+        "seed": 1731,
+        "dev_mae_ms": 34.7137550381062
+      },
+      "heldout": {
+        "path": "/home/dtc/Academics/Fall_2026/IDL_code/Project/Async_Calib_VLA/artifacts/estimators/v2-matcher-ablation/scores/M6-contextual/heldout-1730.pt",
+        "sha256": "5e027460b539ec50a35fed53789a064582ef870dcee279bf3d5cc68b8bf9be83",
+        "seed": 1730,
+        "dev_mae_ms": 36.145135476929255
+      }
+    }
+  },
+  "kinds": {
+    "original": "original",
+    "bidir-m0": "M0-current",
+    "bidir-m6": "M6-contextual"
+  },
+  "selection": "Per estimator and task group, the training seed with the lowest development MAE.",
+  "smolvla_revision": "cd6778d2cfa724c1bf5fc637490548e54d81dc4c",
+  "smolvla_sha256": "6d3ce9f40627a247fa1c289517ec67da495810a58305c9bb1ec8588dfda0a736",
+  "hz": 80,
+  "k": 16,
+  "horizon": 500,
+  "camera": "v2 collection model: idle for the baseline steps, arrivals every 3 steps, seeded 1/500 drops. Learned estimators see history from recorded step zero. The oracle uses the true frame age.",
+  "endpoint": "First simulator success within 500 steps. Every seed counts for every baseline.",
+  "analysis": "Success averaged over seeds and baselines per task. Paired seed bootstrap, 20000 replicates."
+}
