@@ -15,7 +15,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-from .adopted_stack import StackConfig, build_stack
+from .delay_stack import StackConfig, build_stack
 from .estimator_data import digest, save_atomic, save_json
 from .estimator_models import VisualFeatures
 from .history_encoder import EncoderConfig, LiveDelayModel, fact_configs, with_name

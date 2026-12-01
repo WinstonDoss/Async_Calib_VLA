@@ -3,8 +3,8 @@
 
 Examples:
   python scripts/train_history_encoder.py --config facts-state
-  python scripts/train_history_encoder.py --config adopted --seed 1729
-  python scripts/train_history_encoder.py --config adopted --steps 3
+  python scripts/train_history_encoder.py --config age-estimator --seed 1729
+  python scripts/train_history_encoder.py --config age-estimator --steps 3
   python scripts/train_history_encoder.py --sweep
 """
 
@@ -13,7 +13,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from lerobot_metaworld_delay.adopted_stack import named_stacks
+from lerobot_metaworld_delay.delay_stack import named_stacks
 from lerobot_metaworld_delay.history_encoder import fact_configs
 from lerobot_metaworld_delay.history_training import evaluate_split, run_sweep, train_config
 

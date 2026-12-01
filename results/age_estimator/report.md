@@ -2,7 +2,7 @@
 
 A frozen SmolVLA policy commits to a chunk of actions from the latest image. When that image is late, the chunk is the plan from an earlier moment, and entering it at the current step runs the wrong part. This submission trains one age estimator on the 10,200-episode delay dataset and measures how often that estimate saves an episode the true age could have saved.
 
-On held-out starts, the estimate saved 103 of 112 such episodes (92%). At a 200 ms baseline the share is 40/43 (93%). The selected checkpoint has a test age error of 3.444 steps (43.1 ms). The weights are in [checkpoints/adopted](../../checkpoints/adopted).
+On held-out starts, the estimate saved 103 of 112 such episodes (92%). At a 200 ms baseline the share is 40/43 (93%). The selected checkpoint has a test age error of 3.444 steps (43.1 ms). The weights are in [checkpoints/age-estimator](../../checkpoints/age-estimator).
 
 ## Problem
 
@@ -18,11 +18,12 @@ Twenty starts are used for each task. Positions 0–11 train the model, position
 
 Each episode keeps one baseline for its whole length. The baseline is already present on the first frame. The camera refreshes every 3 simulator steps, about 30 Hz. One step is 12.5 ms. While a frame is held, the age grows by one step, and an on-time arrival returns the age to the baseline. A scheduled arrival is dropped with probability 1/500, and the next arrival is on time. The age is capped at 24 steps, which is 300 ms. The stored image is the held frame. The stored arm reading is the current end-effector position and gripper value.
 
-These frames are test position 16 of door-close, baseline 200 ms, cadence 200 ms. The age on each frame is 16, 17, and 17 steps.
+Figure 1 is that camera on a held-out episode: test position 16 of door-close, baseline 200 ms, cadence 200 ms. The policy closes the door. The label under the frame is the age of the image being shown, and it ticks up while the same pixels are held.
 
-![Step 0, age 16](figures/door-close-pos16-step0-age16.png)
-![Step 10, age 17](figures/door-close-pos16-step10-age17.png)
-![Step 40, age 17](figures/door-close-pos16-step40-age17.png)
+<figure>
+<img src="figures/door-close.gif" alt="The robot closing a door, with the age of the delayed frame written under the image.">
+<figcaption>Figure 1. Uncorrected rollout of door-close at test position 16, baseline 200 ms. The camera is the delayed view stored with the episode.</figcaption>
+</figure>
 
 Before the history encoder sees the arm reading, each of its four numbers is shifted by the training-set mean and divided by the training-set standard deviation. Those statistics are stored in the checkpoint and reused at test time. The image is passed through a frozen ImageNet ResNet-18. The ResNet weights are not trained.
 
@@ -30,7 +31,7 @@ Before the history encoder sees the arm reading, each of its four numbers is shi
 
 The estimator has three pieces, chosen from earlier ablations and trained together here for the first time. The loss is cross-entropy on the age. There is no pose head.
 
-The late image becomes one 128-dimensional vector. The history encoder reads the recent arm state and writes one 128-dimensional vector for each candidate age from 0 through 24 steps. Those 25 candidates attend to each other. The age is the candidate with the highest score.
+The late image becomes one 128-dimensional vector. The history encoder reads the recent arm state and writes one 128-dimensional vector for each candidate age from 0 through 24 steps. Those 25 candidates attend to each other. The age is the candidate with the highest score. Figure 2 shows the path from the image and the state tail to that age.
 
 ```mermaid
 flowchart LR
@@ -42,6 +43,8 @@ flowchart LR
   slots --> matcher
   matcher --> age[Age]
 ```
+
+*Figure 2. The age estimator. The ResNet weights stay frozen. The history encoder and the matcher are trained.*
 
 Three seeds, 1729, 1730, and 1731, are trained for 30 epochs. Training does not stop early. For each seed the saved checkpoint is the epoch with the lowest development error. The closed-loop result uses the seed with the lowest development error of the three, which is seed 1731 at epoch 29.
 
@@ -55,11 +58,19 @@ The success claim is a fraction. An episode is recoverable when the uncorrected 
 
 ## Results
 
-The training loss fell for all three seeds. Development error also fell, and the best epoch was near the end of the 30-epoch budget.
+The training loss fell for all three seeds, as Figure 3 shows. Development error also fell, and Figure 4 shows that the best epoch was near the end of the 30-epoch budget.
 
-![Training loss by epoch](figures/train-loss.svg)
+<figure>
+<img src="figures/train-loss.svg" alt="Training loss over 30 epochs for seeds 1729, 1730, and 1731.">
+<figcaption>Figure 3. Training loss at each epoch. Each curve is one seed.</figcaption>
+</figure>
 
-![Development age error by epoch](figures/dev-mae.svg)
+<figure>
+<img src="figures/dev-mae.svg" alt="Development age error over 30 epochs for seeds 1729, 1730, and 1731.">
+<figcaption>Figure 4. Development age error at each epoch. The saved checkpoint for a seed is the lowest point on its curve.</figcaption>
+</figure>
+
+Table 1 reports the selected epoch and the test error. Seed 1731 has the lowest development error, 3.485 steps, and its test error is 3.444 steps. The other two seeds are within 0.3 steps of that test error.
 
 | Seed | Best epoch | Development error | Test error |
 | --- | --- | --- | --- |
@@ -67,9 +78,9 @@ The training loss fell for all three seeds. Development error also fell, and the
 | 1730 | 27 | 3.513 steps (43.9 ms) | 3.695 steps (46.2 ms) |
 | 1731 | 29 | 3.485 steps (43.6 ms) | 3.444 steps (43.1 ms) |
 
-Seed 1731 is the closed-loop checkpoint. Its test error is 3.444 steps. The other two seeds are within 0.3 steps of that number.
+*Table 1. Age error for the three seeds. Development error selects the epoch. Test error is the mean over every valid query on positions 16–19.*
 
-The estimate saved 103 of 112 recoverable episodes (92%).
+The estimate saved 103 of 112 recoverable episodes (92%). Table 2 breaks that fraction out by baseline, and Figure 5 plots it.
 
 | Baseline | Estimate saves / Recoverable |
 | --- | --- |
@@ -79,9 +90,21 @@ The estimate saved 103 of 112 recoverable episodes (92%).
 | 150 ms | 32/34 (94%) |
 | 200 ms | 40/43 (93%) |
 
-![Estimate saves divided by recoverable episodes, by baseline](figures/save-rate.svg)
+*Table 2. Estimate saves divided by recoverable episodes, for cadence 200 ms. The 0 ms row has three recoverable episodes.*
 
-The 0 ms cell is a check. The image is already current, and only 3 episodes were recoverable. The claim is the delayed baselines. At 200 ms the estimate saved 40 of 43 recoverable episodes (93%).
+<figure>
+<img src="figures/save-rate.svg" alt="Bar chart of estimate saves over recoverable episodes at each baseline.">
+<figcaption>Figure 5. Estimate saves / Recoverable at each baseline. The count above a bar is the fraction in Table 2.</figcaption>
+</figure>
+
+Figure 6 returns to the door-close episode in Figure 1 and adds the two traces from the dataset viewer: the age of the held frame, and the estimate against the true age at each time the policy looks.
+
+<figure>
+<img src="figures/age-trace.gif" alt="The door-close camera playing beside the age of the frame and the estimate versus the true age.">
+<figcaption>Figure 6. Door-close, test position 16, baseline 200 ms. The upper trace is the age of the camera frame. The lower trace is the estimate in orange and the true age in blue. The white line is the current step.</figcaption>
+</figure>
+
+The 0 ms row of Table 2 is a check. The image is already current, and only 3 episodes were recoverable. The claim is the delayed baselines. At 200 ms the estimate saved 40 of 43 recoverable episodes (93%).
 
 The 112 recoverable episodes are the ones in which knowing the age can change the outcome. Of the other 568 pairs, 381 already succeeded with no correction, 136 failed for both the uncorrected policy and the true age, and the true age lost 51 episodes the uncorrected policy had solved.
 
@@ -95,13 +118,13 @@ On new starts of the same 34 tasks, with the same delay process used in training
 
 ## Running the released checkpoint
 
-The file to load is [checkpoints/adopted/1731.pt](../../checkpoints/adopted/1731.pt). Seeds 1729 and 1730 are in the same directory. Each file contains the weights, the config, and the state statistics. From the repository root, with the `idl-vla-metaworld` environment active:
+The file to load is [checkpoints/age-estimator/1731.pt](../../checkpoints/age-estimator/1731.pt). Seeds 1729 and 1730 are in the same directory. Each file contains the weights, the config, and the state statistics. From the repository root, with the `idl-vla-metaworld` environment active:
 
 ```bash
 export PYTHONPATH="$PWD/src"
 python scripts/eval_delay_control.py --grid \
-  --checkpoint checkpoints/adopted/1731.pt \
-  --control-out artifacts/delay_control/adopted \
+  --checkpoint checkpoints/age-estimator/1731.pt \
+  --control-out artifacts/delay_control/age-estimator \
   --cadence 16
 ```
 

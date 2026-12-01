@@ -1,9 +1,9 @@
 """Selectable delay stack.
 
 ResNet-18 supplies the 8192-d image features. A stack config chooses the
-history encoder, the matcher, and whether a pose head is attached. The report
-config is ``adopted``: facts-state, the M6 self-attention matcher, and no pose
-head.
+history encoder, the matcher, and whether a pose head is attached. The
+submission config is ``age-estimator``: facts-state, the self-attention
+matcher, and no pose head.
 """
 
 from __future__ import annotations
@@ -76,10 +76,10 @@ class StackConfig:
         )
 
 
-def adopted_config() -> StackConfig:
-    """The report run: facts-state history, self-attention, no pose head."""
+def age_estimator_config() -> StackConfig:
+    """The submission run: facts-state history, self-attention, no pose head."""
     return StackConfig(
-        name="adopted",
+        name="age-estimator",
         facts=("state",),
         direction="bidirectional",
         context=24,
@@ -92,7 +92,7 @@ def adopted_config() -> StackConfig:
 
 
 def named_stacks() -> dict[str, StackConfig]:
-    config = adopted_config()
+    config = age_estimator_config()
     return {config.name: config}
 
 

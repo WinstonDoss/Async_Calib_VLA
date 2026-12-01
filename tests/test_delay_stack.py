@@ -3,7 +3,7 @@ from dataclasses import replace
 
 import pytest
 
-from lerobot_metaworld_delay.adopted_stack import adopted_config, build_stack
+from lerobot_metaworld_delay.delay_stack import age_estimator_config, build_stack
 from lerobot_metaworld_delay.history_rows import N_SLOTS, tail_length
 
 
@@ -15,8 +15,9 @@ def _batch(config):
     return features, rows, mask
 
 
-def test_adopted_config_is_facts_state_attention_without_pose():
-    config = adopted_config()
+def test_age_estimator_is_facts_state_attention_without_pose():
+    config = age_estimator_config()
+    assert config.name == "age-estimator"
     assert config.facts == ("state",)
     assert config.direction == "bidirectional"
     assert config.context == 24
@@ -28,7 +29,7 @@ def test_adopted_config_is_facts_state_attention_without_pose():
 
 
 def test_attention_without_pose_returns_scores_only():
-    config = adopted_config()
+    config = age_estimator_config()
     model = build_stack(config).eval()
     features, rows, mask = _batch(config)
     scores = model(features, rows, mask)
@@ -40,7 +41,7 @@ def test_attention_without_pose_returns_scores_only():
 
 
 def test_mlp_with_pose_returns_xyz():
-    config = replace(adopted_config(), name="mlp-pose", matcher="mlp", pose=True)
+    config = replace(age_estimator_config(), name="mlp-pose", matcher="mlp", pose=True)
     model = build_stack(config).eval()
     features, rows, mask = _batch(config)
     logits, xyz = model(features, rows, mask)
@@ -52,4 +53,4 @@ def test_mlp_with_pose_returns_xyz():
 
 def test_unknown_matcher_is_rejected():
     with pytest.raises(ValueError, match="unknown matcher"):
-        replace(adopted_config(), matcher="none")
+        replace(age_estimator_config(), matcher="none")
