@@ -1,10 +1,12 @@
-# Estimating camera delay for SmolVLA in Meta-World
+# Estimating the age of a late camera image
 
-When a camera frame arrives late, the frozen policy is looking at an earlier moment. The estimator reads that image and the arm's recent state and picks the age of the image. The policy then enters its action chunk at that age.
+When a camera frame arrives late, a frozen SmolVLA policy in Meta-World plans from that older picture and then plays the plan from the beginning. The estimator reads the late image and the arm's recent state, picks the age of the image, and the policy enters its action sequence at that age.
 
 ## Current result
 
-The trained model uses a frozen ResNet-18 feature, a history encoder on the arm's recent state, and a matcher that scores the possible ages. It is trained on the [10,200-episode dataset](docs/delay-dataset.md). On held-out starts, with the camera 200 ms late, the estimate saved 40 of the 43 episodes that the true age could save. The submission is the [report](results/age_estimator/report.md). The weights for that run are [checkpoints/age-estimator/1731.pt](checkpoints/age-estimator/1731.pt).
+On held-out starts of 34 tasks, the estimate saved 103 of the 112 episodes that failed with no correction and succeeded when the delay was known (92%). At a 200 ms baseline, the share is 40 of 43 (93%). This is not the overall success rate of the robot. The test age error is 3.444 steps, about 43 ms.
+
+The writeup, with the baseline clips, is the [report](results/age_estimator/report.md). The checkpoint is [checkpoints/age-estimator/1731.pt](checkpoints/age-estimator/1731.pt). Training used the [10,200-episode dataset](docs/delay-dataset.md).
 
 From the repository root, with `idl-vla-metaworld` active:
 
@@ -30,9 +32,11 @@ Two estimators learn from synchronized `button-press-topdown-v3` rollouts. The p
 
 For a closer look at one decision, open the [interactive faucet walkthrough](results/faucet_switch/index.html) locally. It shows the frame the controllers received and the commands they chose after the delay switched.
 
-## Reproduce the experiments
+## Reproduce the earlier experiments
 
-Use Linux with Git, Conda, an NVIDIA GPU with CUDA and EGL support, and internet access for the initial downloads. Start from a fresh checkout of this branch.
+The commands below replay the faucet experiments from their original branch. The age-estimator checkpoint above is already on this branch.
+
+Use Linux with Git, Conda, an NVIDIA GPU with CUDA and EGL support, and internet access for the initial downloads.
 
 ```bash
 git clone --branch winston-2026-11-21-delay-estimation https://github.com/WinstonDoss/Async_Calib_VLA.git
