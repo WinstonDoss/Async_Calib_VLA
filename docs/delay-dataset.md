@@ -77,3 +77,7 @@ Each step stores the delivered 128×128 image, the current 4-vector, the 4-vecto
 ## Disk
 
 About 305 GB was free when this spec was written. One step is about 49 KB at 128×128 RGB. The 34 kept tasks are 10,200 episodes. If every episode ran to 500 steps and the images were stored uncompressed, that would be about 251 GB. `savez_compressed` collapses the repeated held frames, so the expected size is about 40–95 GB. 256×256 would be about four times larger and would not leave a safe margin. Collection must stop if free space falls below 120 GB.
+
+## Trained model
+
+The adopted stack is trained on this dataset. Its result is the [report](../results/adopted_stack/report.md). Train it from the repository root with `python scripts/train_history_encoder.py --config adopted --seed 1731`.

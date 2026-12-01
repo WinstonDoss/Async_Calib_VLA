@@ -1,5 +1,20 @@
 # Estimating camera delay for SmolVLA in Meta-World
 
+When a camera frame arrives late, the frozen policy is looking at an earlier moment. The estimator reads that image and the arm's recent state and picks the age of the image. The policy then enters its action chunk at that age.
+
+## Current result
+
+The trained model uses a frozen ResNet-18 feature, a history encoder on the arm's recent state, and a matcher that scores the possible ages. It is trained on the [10,200-episode dataset](docs/delay-dataset.md). On held-out starts, with the camera 200 ms late, the estimate saved 40 of the 43 episodes that the true age could save. The curves and the other baselines are in the [report](results/adopted_stack/report.md).
+
+From the repository root, with `idl-vla-metaworld` active:
+
+```bash
+export PYTHONPATH="$PWD/src"
+python scripts/train_history_encoder.py --config adopted --seed 1731
+```
+
+## Earlier experiments
+
 When a camera frame arrives late, the robot may already have moved. This branch tests whether a frozen SmolVLA policy can use a single delayed image by estimating its age from the robot's state and action history. A controller pairs the image with the estimated capture-time state, skips ahead by the estimated delay in SmolVLA's action sequence, and executes the next 16 actions. At 80 Hz, those actions cover 200 ms of simulated time.
 
 Two estimators learn from synchronized `button-press-topdown-v3` rollouts. The position baseline predicts the gripper's 3D position from the image and looks for the closest recorded position. The learned matcher scores 35 possible image ages (0–34 steps) using the image, state history, and previously executed actions. Both use a frozen ResNet-18 image encoder. The [camera path guide](docs/camera-path.md) shows how a received frame becomes the matcher's picture vector, module by module. As an alternative to ResNet-18, the matcher can also use SmolVLA's own frozen SigLIP vision encoder (`--encoder siglip-mw`); see the [SigLIP camera path guide](docs/camera-path-siglip.md) or its [web version](https://claude.ai/artifact/CQfeucQ1QLkZD2tM7BrPS3). It is not trained or evaluated yet.
