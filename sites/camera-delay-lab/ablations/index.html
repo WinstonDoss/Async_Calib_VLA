@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f1"><title>Ablations · Camera Delay Lab</title><meta name="description" content="Three controlled ablations of the v2 camera-delay estimator: image encoder, state history encoder and matcher."><link rel="icon" href="../mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="style.css"></head>
+<body class="lab-lesson abl"><a class="lab-skip" href="#main">Skip to content</a><div class="lab-head"><div class="lab-bar"><a class="lab-name" href="../index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i></span>Camera Delay Lab</a><nav class="lab-global" aria-label="Project navigation"><a href="../index.html">Overview</a><a href="../smoke/first.html">Smoke experiments</a><a href="../estimator/architecture.html">Delay estimator</a><a href="../transfer/index.html">Transfer experiment</a><a href="../collected-data/index.html">Collected data</a><a href="index.html" aria-current="true">Ablations</a></nav></div></div><nav class="lab-strip" aria-label="Pages in this chapter"><a href="index.html" aria-current="page">Overview</a><a href="image-encoder.html">Image encoder</a><a href="history-encoder.html">History encoder</a><a href="matcher.html">Matcher</a><a href="success.html">Task success</a></nav>
+<main id="main" class="abl-page">
+
+<header class="abl-intro">
+  <p class="eyebrow">Ablations · v2 delay benchmark</p>
+  <h1>Three changes,<br><em>one estimator.</em></h1>
+  <p class="lede">We changed one part of the delay estimator at a time and kept everything else fixed. A larger image encoder did not help. Two changes did: a history encoder that looks both ways in time, and a matcher that compares the candidate ages with each other. In closed loop, any learned estimator raised task success from 62.7% to about 86%.</p>
+  <dl class="figures">
+    <div><dt>Starting point</dt><dd>58.47 <small>ms</small></dd><p>ResNet-18, causal history CNN, four-way MLP matcher</p></div>
+    <div><dt>After history encoder</dt><dd>42.11 <small>ms</small></dd><p>Bidirectional history CNN</p></div>
+    <div><dt>After matcher</dt><dd>37.83 <small>ms</small></dd><p>Candidate self-attention matcher</p></div>
+    <div><dt>Unseen task families</dt><dd>59.60 <small>ms</small></dd><p>Same stack, door and window tasks held out. The current matcher scores 69.63 ms.</p></div>
+  </dl>
+</header>
+
+<section aria-labelledby="stack">
+  <div class="section-head">
+    <p class="eyebrow">Progress</p>
+    <h2 id="stack">How the error came down</h2>
+  </div>
+  <div class="chart" data-chart="bars">
+    <div><p class="chart-title">Test camera-age error after startup, 34 tasks</p><p class="chart-sub">Mean absolute error in milliseconds. One simulator step is 12.5 ms. Lower is better.</p></div>
+    <script type="application/json">{"min":0,"max":70,"ticks":[0,10,20,30,40,50,60,70],"unit":"ms","rows":[
+      {"label":"Original stack","sub":"ResNet-18 · causal CNN · four-way MLP","value":58.47,"tip":"Archived v2 multitask matcher"},
+      {"label":"SigLIP image encoder","sub":"Not adopted","value":59.57,"muted":true,"tip":"Same matcher, SmolVLA vision encoder. 3.2× slower."},
+      {"label":"Bidirectional history","sub":"ResNet-18 · four-way MLP","value":42.11,"tip":"Each candidate sees motion before and after it"},
+      {"label":"Candidate self-attention","sub":"Bidirectional history · M6 matcher","value":37.83,"tip":"Candidates exchange information before scoring"}
+    ]}</script>
+  </div>
+  <p class="note">The values average episodes within a task, give each task equal weight, and then average three training seeds. The test set holds 16,202 post-startup policy queries from 1,644 episodes. The image encoder study used the original history encoder and matcher.</p>
+</section>
+
+<section aria-labelledby="studies">
+  <div class="section-head">
+    <p class="eyebrow">The studies</p>
+    <h2 id="studies">Read each ablation</h2>
+  </div>
+  <div class="studies">
+    <a class="study" href="image-encoder.html">
+      <span class="tag">Image encoder</span>
+      <span class="verdict">Keep frozen ResNet-18</span>
+      <p>SmolVLA's SigLIP encoder was 0.94 ms worse over all policy queries and 3.2 times slower. ResNet-18 was better on 23 of 34 tasks.</p>
+      <span class="go">ResNet-18 against SigLIP →</span>
+    </a>
+    <a class="study" href="history-encoder.html">
+      <span class="tag kept">History encoder · adopted</span>
+      <span class="verdict">Look both ways in time</span>
+      <p>A bidirectional CNN cut post-startup error from 58.47 to 42.11 ms. A causal CNN with the same size and reach did not help.</p>
+      <span class="go">Five history encoders →</span>
+    </a>
+    <a class="study" href="matcher.html">
+      <span class="tag kept">Matcher · adopted</span>
+      <span class="verdict">Let the candidates compare</span>
+      <p>Self-attention across the 35 candidate ages cut error to 37.83 ms on seen tasks and from 69.63 to 59.60 ms on unseen task families.</p>
+      <span class="go">Seven matchers →</span>
+    </a>
+    <a class="study" href="success.html">
+      <span class="tag">Closed loop</span>
+      <span class="verdict">Any estimator beats none</span>
+      <p>Driving the robot on six delay-sensitive tasks, every learned estimator lifted success from 62.7% to 86–87%. The three were within one point.</p>
+      <span class="go">Task success →</span>
+    </a>
+  </div>
+</section>
+
+<section aria-labelledby="protocol">
+  <div class="section-head">
+    <p class="eyebrow">Shared protocol</p>
+    <h2 id="protocol">What stayed fixed</h2>
+  </div>
+  <div class="notes">
+    <div><h3>Data</h3><p>The pinned v2 dataset has 10,200 recorded episodes from 34 Meta-World tasks. Start positions 0–11 train, 12–15 select checkpoints, and 16–19 test. Ages are capped at 24 steps (300 ms).</p></div>
+    <div><h3>Training</h3><p>Each model gets 1,920 AdamW updates at batch size 128 and learning rate 0.0003. The checkpoint with the lowest development error, checked every 320 updates, is kept. Seeds are 1729, 1730 and 1731.</p></div>
+    <div><h3>Metric</h3><p>The main score is the camera-age MAE on policy queries from step 34 on, when all 35 candidate ages have history. Episodes count equally within a task and tasks count equally.</p></div>
+    <div><h3>Scope</h3><p>The three architecture studies score age estimates on recorded trajectories. The task-success study then lets each estimator drive the robot on six tasks.</p></div>
+  </div>
+  <p class="sources">Reports in the project repository: <code>results/encoder-comparison/report.md</code>, <code>results/history-ablation/report.md</code> and <code>results/matcher-ablation/report.md</code>. Dataset: <a href="https://huggingface.co/datasets/pmishra3/async-calib-vla-delay/tree/21c0fb475bcb5938b0b0400373022d6fbf027315">async-calib-vla-delay at 21c0fb4</a>.</p>
+</section>
+
+</main>
+<nav class="lab-pager" aria-label="Reading sequence"><a href="../collected-data/index.html"><small>Previous</small><strong><span aria-hidden="true">←</span> Collected data</strong></a><a href="image-encoder.html"><small>Next</small><strong>Image encoder <span aria-hidden="true">→</span></strong></a></nav>
+<script src="charts.js"></script></body></html>

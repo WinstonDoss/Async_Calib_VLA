@@ -1,0 +1,44 @@
+{
+  "M0-current": {
+    "median_ms": 0.6707674474455416,
+    "p95_ms": 1.898943673586464,
+    "parameters": 1313924,
+    "matcher_head_parameters": 65793
+  },
+  "M1-concat": {
+    "median_ms": 0.6351075135171413,
+    "p95_ms": 0.8313254918903107,
+    "parameters": 1281156,
+    "matcher_head_parameters": 33025
+  },
+  "M2-deep": {
+    "median_ms": 0.7095020264387131,
+    "p95_ms": 0.8635265810880806,
+    "parameters": 1412484,
+    "matcher_head_parameters": 164353
+  },
+  "M3-cosine": {
+    "median_ms": 0.749511003959924,
+    "p95_ms": 1.0834574233740564,
+    "parameters": 1281156,
+    "matcher_head_parameters": 33025
+  },
+  "M4-bilinear": {
+    "median_ms": 0.642277067527175,
+    "p95_ms": 0.8414344047196188,
+    "parameters": 1264516,
+    "matcher_head_parameters": 16385
+  },
+  "M5-spatial": {
+    "median_ms": 0.9227789705619216,
+    "p95_ms": 1.3694320281501837,
+    "parameters": 1448196,
+    "matcher_head_parameters": 200065
+  },
+  "M6-contextual": {
+    "median_ms": 0.9472239762544632,
+    "p95_ms": 1.3023850566241886,
+    "parameters": 1434436,
+    "matcher_head_parameters": 186305
+  }
+}

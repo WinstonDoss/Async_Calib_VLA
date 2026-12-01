@@ -1,0 +1,144 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f1"><title>Matcher ablation · Camera Delay Lab</title><meta name="description" content="Seven fusion and scoring heads for the v2 delay matcher, tested on seen tasks and on held-out task families."><link rel="icon" href="../mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="style.css"></head>
+<body class="lab-lesson abl"><a class="lab-skip" href="#main">Skip to content</a><div class="lab-head"><div class="lab-bar"><a class="lab-name" href="../index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i></span>Camera Delay Lab</a><nav class="lab-global" aria-label="Project navigation"><a href="../index.html">Overview</a><a href="../smoke/first.html">Smoke experiments</a><a href="../estimator/architecture.html">Delay estimator</a><a href="../transfer/index.html">Transfer experiment</a><a href="../collected-data/index.html">Collected data</a><a href="index.html" aria-current="true">Ablations</a></nav></div></div><nav class="lab-strip" aria-label="Pages in this chapter"><a href="index.html">Overview</a><a href="image-encoder.html">Image encoder</a><a href="history-encoder.html">History encoder</a><a href="matcher.html" aria-current="page">Matcher</a><a href="success.html">Task success</a></nav>
+<main id="main" class="abl-page">
+
+<header class="abl-intro">
+  <p class="eyebrow">Ablation 3 · Matcher</p>
+  <h1>Let the candidates<br><em>compare.</em></h1>
+  <p class="lede">The matcher turns one image vector and 35 candidate state vectors into 35 scores. We kept the image and history encoders fixed and tried seven ways to fuse and score. Self-attention across the candidates won on seen tasks and on unseen task families.</p>
+  <dl class="figures">
+    <div><dt>Seen tasks, after startup</dt><dd>37.83 <small>vs 42.11 ms</small></dd><p>Candidate self-attention (M6) against the current matcher (M0)</p></div>
+    <div><dt>Unseen task families</dt><dd>59.60 <small>vs 69.63 ms</small></dd><p>Door and window tasks held out of training</p></div>
+    <div><dt>Tasks improved</dt><dd>28 <small>of 32</small></dd><p>Seen tasks, mean over three seeds</p></div>
+    <div><dt>Matcher latency</dt><dd>0.95 <small>vs 0.67 ms</small></dd><p>Batch of one, cached image features</p></div>
+  </dl>
+</header>
+
+<section aria-labelledby="variants">
+  <div class="section-head">
+    <p class="eyebrow">The variants</p>
+    <h2 id="variants">Seven ways to score a match</h2>
+  </div>
+  <div class="table-wrap"><table>
+    <caption>Fusion and scoring heads. All share the bidirectional history CNN, the 8192→128 image projection and the XYZ head.</caption>
+    <thead><tr><th>ID</th><th>Matcher</th><th>How it scores candidate <i>d</i></th><th class="num">Head parameters</th><th class="num">Latency (ms)</th></tr></thead>
+    <tbody>
+      <tr class="base"><td>M0</td><td>Current four-way MLP</td><td>MLP 512→128→1 on [v, h<sub>d</sub>, v·h<sub>d</sub>, |v−h<sub>d</sub>|]</td><td class="num">65,793</td><td class="num">0.67</td></tr>
+      <tr><td>M1</td><td>Concatenation MLP</td><td>MLP 256→128→1 on [v, h<sub>d</sub>]</td><td class="num">33,025</td><td class="num">0.64</td></tr>
+      <tr><td>M2</td><td>Deeper MLP</td><td>Four-way input, MLP 512→256→128→1</td><td class="num">164,353</td><td class="num">0.71</td></tr>
+      <tr><td>M3</td><td>Cosine</td><td>Learned temperature × cosine of two 128×128 projections</td><td class="num">33,025</td><td class="num">0.75</td></tr>
+      <tr><td>M4</td><td>Bilinear</td><td>v<sup>T</sup>W h<sub>d</sub> + b, W is 128×128</td><td class="num">16,385</td><td class="num">0.64</td></tr>
+      <tr><td>M5</td><td>Spatial cross-attention</td><td>h<sub>d</sub> attends over 16 image tokens from the 4×4 ResNet map, then the four-way MLP</td><td class="num">200,065</td><td class="num">0.92</td></tr>
+      <tr class="best"><td>M6</td><td>Candidate self-attention</td><td>Four-way pairs projected to 128, one Transformer layer across all 35 candidates, linear score</td><td class="num">186,305</td><td class="num">0.95</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="seen">
+  <div class="section-head">
+    <p class="eyebrow">Seen tasks</p>
+    <h2 id="seen">Two variants beat the current matcher</h2>
+  </div>
+  <div class="chart" data-chart="bars">
+    <div><p class="chart-title">Test camera-age error after startup, 34 training tasks</p><p class="chart-sub">Mean absolute error in milliseconds, mean of three seeds. Lower is better.</p></div>
+    <script type="application/json">{"min":0,"max":50,"ticks":[0,10,20,30,40,50],"unit":"ms","rows":[
+      {"label":"M0 Current four-way MLP","value":42.11,"muted":true,"tip":"Baseline"},
+      {"label":"M1 Concatenation MLP","value":44.82,"muted":true,"tip":"Worse on all three seeds"},
+      {"label":"M2 Deeper MLP","value":40.92,"muted":true,"tip":"Seed gains: 2.92, −0.34, 1.00 ms"},
+      {"label":"M3 Cosine","value":46.35,"muted":true,"tip":"Worse on all three seeds"},
+      {"label":"M4 Bilinear","value":42.53,"muted":true,"tip":"Seed gains: 1.39, −2.61, −0.05 ms"},
+      {"label":"M5 Spatial cross-attention","value":39.75,"tip":"Seed gains: 1.11, 2.72, 3.27 ms · 25 of 32 tasks improved"},
+      {"label":"M6 Candidate self-attention","value":37.83,"tip":"Seed gains: 5.24, 1.67, 5.96 ms · 28 of 32 tasks improved"}
+    ]}</script>
+  </div>
+  <div class="table-wrap"><table class="named">
+    <caption>Seen-task results, mean of three seeds</caption>
+    <thead><tr><th>Matcher</th><th class="num">Validation MAE</th><th class="num">Post-startup MAE</th><th class="num">All-query MAE</th><th class="num">Within ±1 step</th><th class="num">Within ±2 steps</th><th class="num">NLL</th><th class="num">ECE</th></tr></thead>
+    <tbody>
+      <tr class="base"><td>M0 Current four-way MLP</td><td class="num">41.19</td><td class="num">42.11</td><td class="num">49.84</td><td class="num">44.6%</td><td class="num">59.1%</td><td class="num">2.581</td><td class="num">0.038</td></tr>
+      <tr><td>M1 Concatenation MLP</td><td class="num">45.06</td><td class="num">44.82</td><td class="num">52.13</td><td class="num">43.3%</td><td class="num">57.2%</td><td class="num">2.577</td><td class="num">0.024</td></tr>
+      <tr><td>M2 Deeper MLP</td><td class="num">40.51</td><td class="num">40.92</td><td class="num">49.42</td><td class="num">47.4%</td><td class="num">61.3%</td><td class="num">2.534</td><td class="num">0.033</td></tr>
+      <tr><td>M3 Cosine</td><td class="num">45.70</td><td class="num">46.35</td><td class="num">53.00</td><td class="num">37.8%</td><td class="num">54.8%</td><td class="num">2.617</td><td class="num">0.027</td></tr>
+      <tr><td>M4 Bilinear</td><td class="num">41.66</td><td class="num">42.53</td><td class="num">50.23</td><td class="num">44.1%</td><td class="num">57.9%</td><td class="num">2.605</td><td class="num">0.038</td></tr>
+      <tr><td>M5 Spatial cross-attention</td><td class="num">38.27</td><td class="num">39.75</td><td class="num">48.42</td><td class="num">50.0%</td><td class="num">61.1%</td><td class="num">2.539</td><td class="num">0.035</td></tr>
+      <tr class="best"><td>M6 Candidate self-attention</td><td class="num">36.43</td><td class="num">37.83</td><td class="num">47.78</td><td class="num">50.2%</td><td class="num">63.3%</td><td class="num">2.380</td><td class="num">0.025</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">MAE is in milliseconds. NLL is the mean negative log-likelihood of the true age. ECE is the 15-bin expected calibration error of the top probability. Both pool all 16,202 post-startup queries. Lower NLL and ECE mean better-calibrated probabilities.</p>
+</section>
+
+<section aria-labelledby="unseen">
+  <div class="section-head">
+    <p class="eyebrow">Unseen task families</p>
+    <h2 id="unseen">New tasks cost more than any matcher change</h2>
+  </div>
+  <p class="prose">A second set of models never saw the door family (close, lock, open, unlock) or the window family (close, open) during training, normalization or checkpoint selection. The chart compares the same 360 test episodes when those tasks were in training and when they were held out.</p>
+  <div class="chart" data-chart="pairs">
+    <div><p class="chart-title">Post-startup error on the six door and window tasks</p><p class="chart-sub">Mean absolute error in milliseconds, 2,702 policy queries, mean of three seeds. The axis starts at 30 ms.</p></div>
+    <script type="application/json">{"min":30,"max":80,"ticks":[30,40,50,60,70,80],"unit":"ms","series":["Tasks in training","Tasks held out"],"rows":[
+      {"label":"M0 Current four-way MLP","a":37.86,"b":69.63},
+      {"label":"M1 Concatenation MLP","a":41.75,"b":65.91},
+      {"label":"M2 Deeper MLP","a":36.66,"b":71.68},
+      {"label":"M3 Cosine","a":40.45,"b":64.84},
+      {"label":"M4 Bilinear","a":39.44,"b":71.81},
+      {"label":"M5 Spatial cross-attention","a":37.40,"b":63.86},
+      {"label":"M6 Candidate self-attention","a":34.60,"b":59.60}
+    ]}</script>
+  </div>
+  <div class="table-wrap"><table class="named">
+    <caption>Held-out door and window tasks, post-startup queries</caption>
+    <thead><tr><th>Matcher</th><th class="num">MAE, in training</th><th class="num">MAE, held out</th><th class="num">Increase</th><th>Gain over M0 by seed</th><th class="num">Within ±1</th><th class="num">Within ±2</th><th class="num">NLL</th><th class="num">ECE</th></tr></thead>
+    <tbody>
+      <tr class="base"><td>M0 Current four-way MLP</td><td class="num">37.86</td><td class="num">69.63</td><td class="num">31.77</td><td></td><td class="num">26.7%</td><td class="num">37.1%</td><td class="num">4.081</td><td class="num">0.200</td></tr>
+      <tr><td>M1 Concatenation MLP</td><td class="num">41.75</td><td class="num">65.91</td><td class="num">24.16</td><td>4.15, 0.68, 6.34</td><td class="num">26.3%</td><td class="num">37.4%</td><td class="num">3.013</td><td class="num">0.124</td></tr>
+      <tr><td>M2 Deeper MLP</td><td class="num">36.66</td><td class="num">71.68</td><td class="num">35.02</td><td>0.23, −13.16, 6.77</td><td class="num">26.5%</td><td class="num">37.2%</td><td class="num">4.171</td><td class="num">0.205</td></tr>
+      <tr><td>M3 Cosine</td><td class="num">40.45</td><td class="num">64.84</td><td class="num">24.39</td><td>5.21, 3.53, 5.62</td><td class="num">26.0%</td><td class="num">35.2%</td><td class="num">3.444</td><td class="num">0.097</td></tr>
+      <tr><td>M4 Bilinear</td><td class="num">39.44</td><td class="num">71.81</td><td class="num">32.37</td><td>0.01, −4.13, −2.43</td><td class="num">24.2%</td><td class="num">34.3%</td><td class="num">4.851</td><td class="num">0.217</td></tr>
+      <tr><td>M5 Spatial cross-attention</td><td class="num">37.40</td><td class="num">63.86</td><td class="num">26.46</td><td>7.16, −2.43, 12.58</td><td class="num">29.9%</td><td class="num">40.5%</td><td class="num">3.929</td><td class="num">0.150</td></tr>
+      <tr class="best"><td>M6 Candidate self-attention</td><td class="num">34.60</td><td class="num">59.60</td><td class="num">25.00</td><td>8.24, 10.58, 11.26</td><td class="num">27.4%</td><td class="num">40.7%</td><td class="num">3.493</td><td class="num">0.147</td></tr>
+    </tbody>
+  </table></div>
+  <div class="prose">
+    <p>Holding the families out raised every matcher's error by 24 to 35 ms. M6 was the only variant that beat M0 by more than 5 ms on all three seeds. Cosine matching was the worst on seen tasks but beat M0 on every seed here, and it had the best calibration (ECE 0.097).</p>
+    <p>The deeper MLP is the warning case. It was the second best on seen tasks and the worst on unseen ones. More parameters fit the training tasks better but did not transfer.</p>
+  </div>
+</section>
+
+<section aria-labelledby="motion">
+  <div class="section-head">
+    <p class="eyebrow">Error by motion</p>
+    <h2 id="motion">Slow motion stays hard for every matcher</h2>
+  </div>
+  <div class="table-wrap"><table class="named">
+    <caption>Pooled post-startup MAE (ms) on seen tasks, by gripper motion at capture</caption>
+    <thead><tr><th>Matcher</th><th class="num">Slow</th><th class="num">Medium</th><th class="num">Fast</th><th class="num">Revisit</th><th class="num">No revisit</th></tr></thead>
+    <tbody>
+      <tr class="base"><td>M0 Current four-way MLP</td><td class="num">70.4</td><td class="num">70.1</td><td class="num">39.7</td><td class="num">81.9</td><td class="num">59.7</td></tr>
+      <tr><td>M1 Concatenation MLP</td><td class="num">75.4</td><td class="num">75.9</td><td class="num">42.1</td><td class="num">78.5</td><td class="num">64.2</td></tr>
+      <tr><td>M2 Deeper MLP</td><td class="num">72.2</td><td class="num">70.6</td><td class="num">37.1</td><td class="num">77.2</td><td class="num">59.7</td></tr>
+      <tr><td>M3 Cosine</td><td class="num">74.9</td><td class="num">74.9</td><td class="num">44.4</td><td class="num">82.2</td><td class="num">64.4</td></tr>
+      <tr><td>M4 Bilinear</td><td class="num">69.2</td><td class="num">71.0</td><td class="num">40.1</td><td class="num">84.6</td><td class="num">59.7</td></tr>
+      <tr><td>M5 Spatial cross-attention</td><td class="num">68.7</td><td class="num">69.6</td><td class="num">36.3</td><td class="num">80.0</td><td class="num">57.9</td></tr>
+      <tr class="best"><td>M6 Candidate self-attention</td><td class="num">70.8</td><td class="num">67.7</td><td class="num">33.6</td><td class="num">75.9</td><td class="num">57.0</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Speed is the gripper displacement in the step before capture. Tertile cuts are 0.56 and 2.65 mm per step, 5,400 queries each. A revisit query has another candidate, at least 3 steps away, within 5 mm of the capture position after the path left by more than 1 cm. Only 271 queries (1.7%) are revisits, so that column is noisy. Pooling weights long episodes more, so these values are higher than the task-weighted MAE.</p>
+</section>
+
+<section aria-labelledby="design">
+  <div class="section-head">
+    <p class="eyebrow">Experiment design</p>
+    <h2 id="design">Controls and caveats</h2>
+  </div>
+  <div class="notes">
+    <div><h3>Only the head changed</h3><p>All variants share the bidirectional history CNN, the frozen ResNet-18 features, the image projection, the XYZ loss and the v2 training protocol. Each seed used the same sampled episodes.</p></div>
+    <div><h3>Baseline reproduced</h3><p>M0 on all tasks reuses the history-ablation checkpoints. Its test files, rebuilt by the new code, were byte-identical to the archive on all three seeds.</p></div>
+    <div><h3>Cosine temperature</h3><p>A raw cosine keeps logits between −1 and 1, so the softmax over 35 ages stays flat. M3 learns a temperature, started at 10 and capped at 100.</p></div>
+    <div><h3>M6 can learn a prior</h3><p>M6 adds a learned embedding for each candidate age. Part of its gain can come from a delay prior and not from better image-state matching. A run without the embedding would separate the two.</p></div>
+  </div>
+  <p class="sources">Report: <code>results/matcher-ablation/report.md</code>. Scripts: <code>run_matchers.py</code>, <code>summarize.py</code> and <code>diagnostics.py</code>. The 39 new checkpoints and per-query logits are on dtc-3090 under <code>artifacts/estimators/v2-matcher-ablation/scores</code>.</p>
+</section>
+
+</main>
+<nav class="lab-pager" aria-label="Reading sequence"><a href="history-encoder.html"><small>Previous</small><strong><span aria-hidden="true">←</span> History encoder</strong></a><a href="success.html"><small>Next</small><strong>Task success <span aria-hidden="true">→</span></strong></a></nav>
+<script src="charts.js"></script></body></html>

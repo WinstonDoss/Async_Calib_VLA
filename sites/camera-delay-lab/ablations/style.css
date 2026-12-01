@@ -1,0 +1,129 @@
+/* Ablations chapter: one reading column on the lab paper, white panels for tables and charts. */
+.abl {
+  --panel: #ffffff;
+  --muted: #56645c;
+  --rule: #dcdcd0;
+  --grid: #ecebe3;
+  --series-a: #1f8a70; /* validated pair, light surface */
+  --series-b: #d0602f;
+  --abl-sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --abl-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --abl-serif: "Instrument Serif", Georgia, serif;
+  background: var(--lab-paper);
+  color: var(--lab-ink);
+  font: 16px/1.6 var(--abl-sans);
+}
+.abl *, .abl *::before, .abl *::after { box-sizing: border-box; }
+.abl-page {
+  width: min(1040px, 100%);
+  margin: 0 auto;
+  padding: 44px 16px 24px;
+  display: grid;
+  gap: 52px;
+}
+.abl h1, .abl h2, .abl h3, .abl p, .abl figure, .abl dl, .abl dd { margin: 0; }
+.abl h1 { font: 400 clamp(2.6rem, 5.4vw, 4.2rem)/1.02 var(--abl-serif); letter-spacing: -0.035em; }
+.abl h1 em { color: var(--lab-rust); }
+.abl h2 { font: 400 clamp(1.8rem, 3vw, 2.4rem)/1.1 var(--abl-serif); letter-spacing: -0.02em; }
+.abl h3 { font: 600 1.05rem/1.3 var(--abl-sans); }
+.abl a { color: var(--lab-green); text-underline-offset: 3px; }
+.abl a:hover { color: var(--lab-rust); }
+.abl code { font: 0.88em var(--abl-mono); background: #efeee6; padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+.eyebrow { font: 500 12px/1.4 var(--abl-mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 12px; }
+.eyebrow::before { content: ""; width: 32px; height: 2px; background: var(--lab-rust); }
+.abl-intro { display: grid; gap: 18px; }
+.lede { font-size: 1.15rem; max-width: 66ch; color: #34463f; }
+.prose { display: grid; gap: 0.9em; max-width: 70ch; }
+.prose ul { margin: 0; padding-left: 1.2em; display: grid; gap: 0.4em; }
+.abl section { display: grid; gap: 20px; }
+.section-head { display: grid; gap: 8px; }
+.note { font-size: 0.92rem; color: var(--muted); max-width: 76ch; }
+
+/* Key figures */
+.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.figures div { background: var(--panel); padding: 14px 16px; display: grid; gap: 2px; align-content: start; }
+.figures dt { font: 500 11px/1.4 var(--abl-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.figures dd { font: 600 1.55rem/1.2 var(--abl-sans); font-variant-numeric: tabular-nums; }
+.figures dd small { font-size: 0.85rem; font-weight: 500; color: var(--muted); }
+.figures p { font-size: 0.88rem; color: var(--muted); }
+
+/* Study cards on the overview */
+.studies { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.study { display: grid; gap: 10px; align-content: start; background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 18px; text-decoration: none; color: inherit; }
+.abl a.study { color: inherit; }
+.study:hover { border-color: var(--lab-green); }
+.study .verdict { font: 600 1.3rem/1.25 var(--abl-sans); }
+.study p { font-size: 0.95rem; color: #43544c; }
+.study .go { font: 600 14px var(--abl-sans); color: var(--lab-green); }
+.tag { justify-self: start; font: 500 11px/1 var(--abl-mono); letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 8px; border-radius: 3px; background: #e3efe9; color: #1c5a49; }
+.tag.kept { background: #f6e4da; color: #8a3a1d; }
+
+/* Tables */
+.table-wrap { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; overflow-x: auto; }
+.abl table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.abl caption { caption-side: top; text-align: left; padding: 14px 16px 4px; font: 600 0.95rem var(--abl-sans); }
+.abl th, .abl td { padding: 9px 12px; border-bottom: 1px solid var(--grid); text-align: left; vertical-align: top; }
+.abl thead th { font: 500 11px/1.35 var(--abl-mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--rule); }
+.abl td.num, .abl th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.abl tbody tr:last-child td { border-bottom: 0; }
+.abl tr.best td { background: #f1f7f3; }
+.abl tr.base td { background: #faf8f1; }
+.abl td .sub { display: block; font-size: 0.82rem; color: var(--muted); }
+
+/* Charts */
+.chart { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 16px 18px 12px; display: grid; gap: 12px; }
+.chart-title { font: 600 0.98rem/1.35 var(--abl-sans); }
+.chart-sub { font-size: 0.86rem; color: var(--muted); margin-top: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 0.86rem; color: #3c4c45; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.key { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.key.a { background: var(--series-a); }
+.key.b { background: var(--series-b); }
+.rows { display: grid; gap: 2px; }
+.row { display: grid; grid-template-columns: minmax(130px, 30%) 1fr; align-items: center; gap: 12px; min-height: 34px; border-radius: 4px; outline: none; }
+.row:hover, .row:focus-visible { background: #f5f4ee; }
+.row:focus-visible { box-shadow: 0 0 0 2px var(--lab-green); }
+.row-label { font-size: 0.88rem; line-height: 1.25; padding-left: 4px; }
+.row-label small { display: block; color: var(--muted); font-size: 0.78rem; }
+.plot { position: relative; height: 28px; margin-right: 52px; }
+.gridline { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--grid); }
+.bar { position: absolute; top: 5px; height: 18px; left: 0; background: var(--series-a); border-radius: 0 4px 4px 0; }
+.bar.alt { background: #b9cfc6; }
+.bar-value { position: absolute; top: 4px; font: 500 0.8rem/20px var(--abl-mono); color: var(--lab-ink); padding-left: 6px; white-space: nowrap; }
+.link { position: absolute; top: 13px; height: 2px; background: #c9cfc8; }
+.dot { position: absolute; top: 9px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; box-shadow: 0 0 0 2px var(--panel); }
+.dot.a { background: var(--series-a); }
+.dot.b { background: var(--series-b); }
+.axis { display: grid; grid-template-columns: minmax(130px, 30%) 1fr; gap: 12px; }
+.axis .ticks { position: relative; height: 18px; margin-right: 52px; font: 0.74rem/18px var(--abl-mono); color: var(--muted); }
+.axis .ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.axis .ticks span:first-child { transform: none; }
+.chart-tip { position: fixed; z-index: 30; pointer-events: none; max-width: 260px; background: #1f302c; color: #fbfaf4; border-radius: 6px; padding: 8px 10px; font: 0.8rem/1.45 var(--abl-sans); box-shadow: 0 6px 18px -8px #0006; }
+.chart-tip b { font-weight: 600; }
+.chart-tip i { font-style: normal; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+
+/* Figure image */
+.figure-img { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 12px; display: grid; gap: 10px; }
+.figure-img img { width: 100%; height: auto; display: block; }
+.figure-img figcaption { font-size: 0.88rem; color: var(--muted); }
+
+/* Design notes and sources */
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.notes div { border-top: 2px solid var(--lab-ink); padding-top: 10px; display: grid; gap: 6px; align-content: start; }
+.notes p { font-size: 0.92rem; color: #3f4f48; }
+.sources { font-size: 0.86rem; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 16px; }
+
+@media (max-width: 640px) {
+  .abl-page { padding-top: 30px; gap: 40px; }
+  .row, .axis { grid-template-columns: 1fr; gap: 0; }
+  .axis > span { display: none; }
+  .row { padding-top: 4px; }
+  .plot, .axis .ticks { margin-right: 48px; }
+}
+@media (forced-colors: active) {
+  .bar, .dot, .key { forced-color-adjust: none; }
+}
+.abl table.named td:first-child { white-space: nowrap; }
+/* Grid children default to min-width:auto, which lets wide tables stretch the page on phones. */
+.abl-page > *, .abl section > *, .abl-intro > * { min-width: 0; }
+.abl tbody td:first-child { min-width: 11em; }

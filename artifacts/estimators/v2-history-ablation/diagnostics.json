@@ -1,0 +1,127 @@
+{
+  "baseline": {
+    "post_query_bins": [
+      {
+        "min_age_steps": 0,
+        "max_age_steps": 8,
+        "queries": 6717,
+        "pooled_mae_ms": 84.19495310406431
+      },
+      {
+        "min_age_steps": 9,
+        "max_age_steps": 16,
+        "queries": 7450,
+        "pooled_mae_ms": 96.59060402684564
+      },
+      {
+        "min_age_steps": 17,
+        "max_age_steps": 24,
+        "queries": 2035,
+        "pooled_mae_ms": 106.78746928746929
+      }
+    ],
+    "median_ms": 0.4600244574248791,
+    "p95_ms": 0.4695419454947114,
+    "parameters": 1215364
+  },
+  "dilated": {
+    "post_query_bins": [
+      {
+        "min_age_steps": 0,
+        "max_age_steps": 8,
+        "queries": 6717,
+        "pooled_mae_ms": 80.41164210212892
+      },
+      {
+        "min_age_steps": 9,
+        "max_age_steps": 16,
+        "queries": 7450,
+        "pooled_mae_ms": 106.71308724832215
+      },
+      {
+        "min_age_steps": 17,
+        "max_age_steps": 24,
+        "queries": 2035,
+        "pooled_mae_ms": 116.31449631449631
+      }
+    ],
+    "median_ms": 0.6262239767238498,
+    "p95_ms": 0.6377820391207933,
+    "parameters": 1313924
+  },
+  "state-mlp": {
+    "post_query_bins": [
+      {
+        "min_age_steps": 0,
+        "max_age_steps": 8,
+        "queries": 6717,
+        "pooled_mae_ms": 85.66882536846806
+      },
+      {
+        "min_age_steps": 9,
+        "max_age_steps": 16,
+        "queries": 7450,
+        "pooled_mae_ms": 101.00503355704699
+      },
+      {
+        "min_age_steps": 17,
+        "max_age_steps": 24,
+        "queries": 2035,
+        "pooled_mae_ms": 107.57371007371007
+      }
+    ],
+    "median_ms": 0.35145797301083803,
+    "p95_ms": 0.3613949695136398,
+    "parameters": 1149828
+  },
+  "bidirectional": {
+    "post_query_bins": [
+      {
+        "min_age_steps": 0,
+        "max_age_steps": 8,
+        "queries": 6717,
+        "pooled_mae_ms": 84.8034836980795
+      },
+      {
+        "min_age_steps": 9,
+        "max_age_steps": 16,
+        "queries": 7450,
+        "pooled_mae_ms": 44.13422818791946
+      },
+      {
+        "min_age_steps": 17,
+        "max_age_steps": 24,
+        "queries": 2035,
+        "pooled_mae_ms": 45.57125307125307
+      }
+    ],
+    "median_ms": 0.6292189937084913,
+    "p95_ms": 0.6422580627258867,
+    "parameters": 1313924
+  },
+  "transformer": {
+    "post_query_bins": [
+      {
+        "min_age_steps": 0,
+        "max_age_steps": 8,
+        "queries": 6717,
+        "pooled_mae_ms": 80.40047640315618
+      },
+      {
+        "min_age_steps": 9,
+        "max_age_steps": 16,
+        "queries": 7450,
+        "pooled_mae_ms": 52.171140939597315
+      },
+      {
+        "min_age_steps": 17,
+        "max_age_steps": 24,
+        "queries": 2035,
+        "pooled_mae_ms": 39.195331695331696
+      }
+    ],
+    "median_ms": 0.5458070081658661,
+    "p95_ms": 0.5555164651013911,
+    "parameters": 1249220
+  }
+}

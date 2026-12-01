@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f1"><title>Image encoder ablation · Camera Delay Lab</title><meta name="description" content="Frozen ResNet-18 against SmolVLA's SigLIP vision encoder as the image input to the v2 delay matcher."><link rel="icon" href="../mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="style.css"></head>
+<body class="lab-lesson abl"><a class="lab-skip" href="#main">Skip to content</a><div class="lab-head"><div class="lab-bar"><a class="lab-name" href="../index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i></span>Camera Delay Lab</a><nav class="lab-global" aria-label="Project navigation"><a href="../index.html">Overview</a><a href="../smoke/first.html">Smoke experiments</a><a href="../estimator/architecture.html">Delay estimator</a><a href="../transfer/index.html">Transfer experiment</a><a href="../collected-data/index.html">Collected data</a><a href="index.html" aria-current="true">Ablations</a></nav></div></div><nav class="lab-strip" aria-label="Pages in this chapter"><a href="index.html">Overview</a><a href="image-encoder.html" aria-current="page">Image encoder</a><a href="history-encoder.html">History encoder</a><a href="matcher.html">Matcher</a><a href="success.html">Task success</a></nav>
+<main id="main" class="abl-page">
+
+<header class="abl-intro">
+  <p class="eyebrow">Ablation 1 · Image encoder</p>
+  <h1>Keep frozen<br><em>ResNet-18.</em></h1>
+  <p class="lede">We replaced the ImageNet ResNet-18 with the SigLIP vision encoder from the fine-tuned SmolVLA policy. Everything else stayed the same. SigLIP was slightly less accurate and about three times slower.</p>
+  <dl class="figures">
+    <div><dt>All policy queries, 34 tasks</dt><dd>60.82 <small>vs 61.76 ms</small></dd><p>ResNet-18 against SigLIP</p></div>
+    <div><dt>Tasks where ResNet won</dt><dd>23 <small>of 34</small></dd><p>Mean over three seeds, all queries</p></div>
+    <div><dt>Median inference time</dt><dd>2.24 <small>vs 7.06 ms</small></dd><p>One image, RTX 3090 Ti</p></div>
+  </dl>
+</header>
+
+<section aria-labelledby="results">
+  <div class="section-head">
+    <p class="eyebrow">Held-out results</p>
+    <h2 id="results">The two encoders are close</h2>
+  </div>
+  <div class="chart" data-chart="pairs">
+    <div><p class="chart-title">Test camera-age error by training condition</p><p class="chart-sub">Mean absolute error in milliseconds. The axis starts at 40 ms to show the small gaps.</p></div>
+    <script type="application/json">{"min":40,"max":65,"ticks":[40,45,50,55,60,65],"unit":"ms","series":["ResNet-18","SigLIP"],"rows":[
+      {"label":"Multitask, all queries","sub":"34 tasks · 20,899 queries","a":60.82,"b":61.76},
+      {"label":"Multitask, after startup","sub":"32 tasks · 16,202 queries","a":58.47,"b":59.57},
+      {"label":"Button specialist, all queries","sub":"709 queries","a":54.19,"b":53.45},
+      {"label":"Button specialist, after startup","sub":"569 queries","a":46.17,"b":46.01}
+    ]}</script>
+  </div>
+  <div class="table-wrap"><table>
+    <caption>Held-out camera-age MAE (ms)</caption>
+    <thead><tr><th>Training and evaluation condition</th><th class="num">Held-out queries</th><th class="num">ResNet-18</th><th class="num">SigLIP</th></tr></thead>
+    <tbody>
+      <tr><td>Multitask matcher, all 34 tasks, including startup</td><td class="num">20,899</td><td class="num">60.82</td><td class="num">61.76</td></tr>
+      <tr><td>Multitask matcher, queries after startup</td><td class="num">16,202</td><td class="num">58.47</td><td class="num">59.57</td></tr>
+      <tr><td>Button specialist, button press, including startup</td><td class="num">709</td><td class="num">54.19</td><td class="num">53.45</td></tr>
+      <tr><td>Button specialist, button press, after startup</td><td class="num">569</td><td class="num">46.17</td><td class="num">46.01</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Including startup, ResNet-18 had lower error in all three multitask training runs. The button specialist favored SigLIP on two seeds and ResNet-18 on one. Its 0.16 ms average gap is small next to that variation.</p>
+</section>
+
+<section aria-labelledby="tasks">
+  <div class="section-head">
+    <p class="eyebrow">By task</p>
+    <h2 id="tasks">No task family clearly needs SigLIP</h2>
+  </div>
+  <figure class="figure-img">
+    <img src="assets/encoder-task-differences.png" alt="Bar chart of SigLIP minus ResNet-18 error for each of the 34 tasks. Eleven tasks favor SigLIP, led by sweep at 5.3 ms. Twenty-three favor ResNet-18, led by peg unplug side at 6.3 ms." width="1200" height="1500" loading="lazy">
+    <figcaption>SigLIP minus ResNet-18 MAE per task, all policy queries, mean over three seeds. Negative values favor SigLIP. The largest gains were 5.32 ms on sweep for SigLIP and 6.27 ms on peg-unplug-side for ResNet-18.</figcaption>
+  </figure>
+  <div class="table-wrap"><table>
+    <caption>MAE after startup by policy cadence (ms)</caption>
+    <thead><tr><th>Actions between decisions</th><th class="num">Button ResNet-18</th><th class="num">Button SigLIP</th><th class="num">Multitask ResNet-18</th><th class="num">Multitask SigLIP</th></tr></thead>
+    <tbody>
+      <tr><td>16</td><td class="num">53.21</td><td class="num">46.98</td><td class="num">57.82</td><td class="num">61.16</td></tr>
+      <tr><td>24</td><td class="num">40.26</td><td class="num">41.45</td><td class="num">52.86</td><td class="num">52.66</td></tr>
+      <tr><td>32</td><td class="num">44.97</td><td class="num">49.78</td><td class="num">65.65</td><td class="num">67.22</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="design">
+  <div class="section-head">
+    <p class="eyebrow">Experiment design</p>
+    <h2 id="design">How the comparison was kept fair</h2>
+  </div>
+  <div class="notes">
+    <div><h3>Same pixels</h3><p>Both encoders read the stored 128×128 RGB frames. SigLIP upsampled them to 512×512 with a bilinear resize. Upsampling does not add detail beyond the source resolution.</p></div>
+    <div><h3>Same matcher</h3><p>Both used the original causal history CNN and four-way MLP. Only the trainable input projection changed size: 8,192 ResNet features or 12,288 SigLIP features after 4×4 pooling.</p></div>
+    <div><h3>Same training</h3><p>SigLIP used the v2 protocol with the same sampled episodes, steps and seeds. ResNet-18 used the existing v2 checkpoints, which replayed byte for byte.</p></div>
+    <div><h3>Timing</h3><p>The benchmark alternated encoders on the same frames, discarded 20 warm-ups and timed 120 calls each. It includes image transfer, preprocessing, the frozen encoder and the matcher.</p></div>
+  </div>
+  <p class="sources">Report: <code>results/encoder-comparison/report.md</code>. A cache audit matched histories, age labels and frame indices for all 2,213,060 recorded steps. Checkpoints are on dtc-3090 under <code>encoder-comparison-da523b3/artifacts</code>.</p>
+</section>
+
+</main>
+<nav class="lab-pager" aria-label="Reading sequence"><a href="index.html"><small>Previous</small><strong><span aria-hidden="true">←</span> Ablations overview</strong></a><a href="history-encoder.html"><small>Next</small><strong>History encoder <span aria-hidden="true">→</span></strong></a></nav>
+<script src="charts.js"></script></body></html>

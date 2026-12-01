@@ -1,0 +1,34 @@
+{
+  "arm": "without-faucet",
+  "seed": 1729,
+  "examples": 245760,
+  "train_episodes": 5934,
+  "eligible_of": 5940,
+  "dev_episodes": 1980,
+  "history": [
+    {
+      "step": 320,
+      "dev_mae_ms": 77.7689053037219
+    },
+    {
+      "step": 640,
+      "dev_mae_ms": 69.641286081126
+    },
+    {
+      "step": 960,
+      "dev_mae_ms": 64.7673882342334
+    },
+    {
+      "step": 1280,
+      "dev_mae_ms": 61.10272376521636
+    },
+    {
+      "step": 1600,
+      "dev_mae_ms": 59.65649887561622
+    },
+    {
+      "step": 1920,
+      "dev_mae_ms": 56.47514535705068
+    }
+  ]
+}

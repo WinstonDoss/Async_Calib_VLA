@@ -1,0 +1,282 @@
+{
+  "fixed": {
+    "seed": 12107,
+    "before": 16,
+    "after": 32,
+    "switch": 40,
+    "arm": "fixed",
+    "fixed": 16,
+    "initial_hash": "0ceab862a6f426e278e139d3f9f772e496359013a407aeb6cbd10ea8d04cccbe",
+    "min_camera_std": 47.24846316650273,
+    "steps": 61,
+    "queries": [
+      {
+        "step": 0,
+        "age": 0,
+        "shift": 0
+      },
+      {
+        "step": 16,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 32,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 48,
+        "age": 32,
+        "shift": 16
+      }
+    ],
+    "probe": null,
+    "success": true
+  },
+  "matcher": {
+    "seed": 12107,
+    "before": 16,
+    "after": 32,
+    "switch": 40,
+    "arm": "matcher",
+    "fixed": 16,
+    "initial_hash": "0ceab862a6f426e278e139d3f9f772e496359013a407aeb6cbd10ea8d04cccbe",
+    "min_camera_std": 47.24846316650273,
+    "steps": 59,
+    "queries": [
+      {
+        "step": 0,
+        "age": 0,
+        "shift": 0
+      },
+      {
+        "step": 16,
+        "age": 16,
+        "shift": 15
+      },
+      {
+        "step": 32,
+        "age": 16,
+        "shift": 19
+      },
+      {
+        "step": 48,
+        "age": 32,
+        "shift": 34
+      }
+    ],
+    "probe": null,
+    "success": true
+  },
+  "oracle": {
+    "seed": 12107,
+    "before": 16,
+    "after": 32,
+    "switch": 40,
+    "arm": "oracle",
+    "fixed": 16,
+    "initial_hash": "0ceab862a6f426e278e139d3f9f772e496359013a407aeb6cbd10ea8d04cccbe",
+    "min_camera_std": 47.24846316650273,
+    "steps": 61,
+    "queries": [
+      {
+        "step": 0,
+        "age": 0,
+        "shift": 0
+      },
+      {
+        "step": 16,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 32,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 48,
+        "age": 32,
+        "shift": 32
+      }
+    ],
+    "probe": {
+      "step": 48,
+      "image_hash": "93d0944b4cab722861b8beff54e10159028e5be6fa20bf1b4e49f502228b5f0b",
+      "states_hash": "ad788d03b6682bf51ebad1459684b8b45bdc7358b62e4cff79627418842b71fe",
+      "actions_hash": "2501622f208ff9dce5a12bc2bc7e931f2e23ca5d3ba9cd4167def2e622ca0f6d",
+      "shifts": {
+        "fixed": 16,
+        "matcher": 34,
+        "oracle": 32
+      },
+      "first_commands": {
+        "fixed": [
+          2.17360520362854,
+          0.674207329750061,
+          -0.2510458827018738,
+          0.9622786045074463
+        ],
+        "matcher": [
+          2.6419143676757812,
+          0.6436793208122253,
+          0.08147862553596497,
+          0.9679558873176575
+        ],
+        "oracle": [
+          2.4018466472625732,
+          0.5273306369781494,
+          0.10215207934379578,
+          0.9668675661087036
+        ]
+      },
+      "chunk_hashes": {
+        "fixed": "37e8f6790623373261cc6f02e06e49b1a46ec08a86da7f410a7d79792cc47729",
+        "matcher": "a7170ddcebc63a2674e8b05a0881247fcad0d3de773c73aebc0045f745c9740f",
+        "oracle": "5080064f1b88964bcec5533e0218c28515ef896c4a9f239a8799bf5fc6719846"
+      }
+    },
+    "success": true
+  },
+  "probe-fixed": {
+    "seed": 12107,
+    "before": 16,
+    "after": 32,
+    "switch": 40,
+    "arm": "probe-fixed",
+    "fixed": 16,
+    "initial_hash": "0ceab862a6f426e278e139d3f9f772e496359013a407aeb6cbd10ea8d04cccbe",
+    "min_camera_std": 47.24846316650273,
+    "steps": 61,
+    "queries": [
+      {
+        "step": 0,
+        "age": 0,
+        "shift": 0
+      },
+      {
+        "step": 16,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 32,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 48,
+        "age": 32,
+        "shift": 32
+      }
+    ],
+    "probe": {
+      "step": 48,
+      "image_hash": "93d0944b4cab722861b8beff54e10159028e5be6fa20bf1b4e49f502228b5f0b",
+      "states_hash": "ad788d03b6682bf51ebad1459684b8b45bdc7358b62e4cff79627418842b71fe",
+      "actions_hash": "2501622f208ff9dce5a12bc2bc7e931f2e23ca5d3ba9cd4167def2e622ca0f6d",
+      "shifts": {
+        "fixed": 16,
+        "matcher": 34,
+        "oracle": 32
+      },
+      "first_commands": {
+        "fixed": [
+          2.17360520362854,
+          0.674207329750061,
+          -0.2510458827018738,
+          0.9622786045074463
+        ],
+        "matcher": [
+          2.6419143676757812,
+          0.6436793208122253,
+          0.08147862553596497,
+          0.9679558873176575
+        ],
+        "oracle": [
+          2.4018466472625732,
+          0.5273306369781494,
+          0.10215207934379578,
+          0.9668675661087036
+        ]
+      },
+      "chunk_hashes": {
+        "fixed": "37e8f6790623373261cc6f02e06e49b1a46ec08a86da7f410a7d79792cc47729",
+        "matcher": "a7170ddcebc63a2674e8b05a0881247fcad0d3de773c73aebc0045f745c9740f",
+        "oracle": "5080064f1b88964bcec5533e0218c28515ef896c4a9f239a8799bf5fc6719846"
+      }
+    },
+    "success": true
+  },
+  "probe-matcher": {
+    "seed": 12107,
+    "before": 16,
+    "after": 32,
+    "switch": 40,
+    "arm": "probe-matcher",
+    "fixed": 16,
+    "initial_hash": "0ceab862a6f426e278e139d3f9f772e496359013a407aeb6cbd10ea8d04cccbe",
+    "min_camera_std": 47.24846316650273,
+    "steps": 61,
+    "queries": [
+      {
+        "step": 0,
+        "age": 0,
+        "shift": 0
+      },
+      {
+        "step": 16,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 32,
+        "age": 16,
+        "shift": 16
+      },
+      {
+        "step": 48,
+        "age": 32,
+        "shift": 32
+      }
+    ],
+    "probe": {
+      "step": 48,
+      "image_hash": "93d0944b4cab722861b8beff54e10159028e5be6fa20bf1b4e49f502228b5f0b",
+      "states_hash": "ad788d03b6682bf51ebad1459684b8b45bdc7358b62e4cff79627418842b71fe",
+      "actions_hash": "2501622f208ff9dce5a12bc2bc7e931f2e23ca5d3ba9cd4167def2e622ca0f6d",
+      "shifts": {
+        "fixed": 16,
+        "matcher": 34,
+        "oracle": 32
+      },
+      "first_commands": {
+        "fixed": [
+          2.17360520362854,
+          0.674207329750061,
+          -0.2510458827018738,
+          0.9622786045074463
+        ],
+        "matcher": [
+          2.6419143676757812,
+          0.6436793208122253,
+          0.08147862553596497,
+          0.9679558873176575
+        ],
+        "oracle": [
+          2.4018466472625732,
+          0.5273306369781494,
+          0.10215207934379578,
+          0.9668675661087036
+        ]
+      },
+      "chunk_hashes": {
+        "fixed": "37e8f6790623373261cc6f02e06e49b1a46ec08a86da7f410a7d79792cc47729",
+        "matcher": "a7170ddcebc63a2674e8b05a0881247fcad0d3de773c73aebc0045f745c9740f",
+        "oracle": "5080064f1b88964bcec5533e0218c28515ef896c4a9f239a8799bf5fc6719846"
+      }
+    },
+    "success": true
+  }
+}

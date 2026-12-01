@@ -1,0 +1,4528 @@
+{
+  "all": {
+    "M0-current": {
+      "dev_mae_ms": 41.18903774455385,
+      "selected_step": 1706.6666666666667,
+      "in_distribution": {
+        "queries_mae_ms": 42.11256353440871,
+        "all_queries_mae_ms": 49.84209310989696,
+        "all_steps_mae_ms": 38.203450483556814,
+        "logit_mae_ms": 42.11256353440871,
+        "exact": 0.2226862803469021,
+        "within_1": 0.446482765368998,
+        "within_2": 0.5908983185037467,
+        "nll": 2.581497284028379,
+        "ece": 0.03792386090957113,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 70.4499166820959
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 70.10802469135803
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 39.708695920508546
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 81.87269372693726
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 59.717688782876145
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 37.85535781828695,
+        "all_queries_mae_ms": 41.02180065786836,
+        "all_steps_mae_ms": 30.686932209084944,
+        "logit_mae_ms": 37.85535781828695,
+        "exact": 0.22975541563453514,
+        "within_1": 0.4711525325013089,
+        "within_2": 0.6178858258678185,
+        "nll": 2.3490476269449103,
+        "ece": 0.060152327095026575,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 54.009433962264154
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 48.425925925925924
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 23.968738438771737
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 44.444444444444436
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 42.1064121756487
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tasks_improved_post_queries": 0,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 43.24995375409382,
+          "selected_step": 1280,
+          "in_distribution": {
+            "queries_mae_ms": 44.7200048427206,
+            "all_queries_mae_ms": 51.03669078222496,
+            "all_steps_mae_ms": 39.296562439630705,
+            "logit_mae_ms": 44.7200048427206,
+            "exact": 0.19456745727062696,
+            "within_1": 0.4153236183186819,
+            "within_2": 0.568382268390931,
+            "nll": 2.622362592861038,
+            "ece": 0.050384674448316416,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 71.39187187557859
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 70.49537037037037
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 41.64043695611924
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 80.9040590405904
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 60.839715021028184
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.67991992219642,
+            "all_queries_mae_ms": 42.01818970959596,
+            "all_steps_mae_ms": 31.973313408953654,
+            "logit_mae_ms": 39.67991992219642,
+            "exact": 0.20262709901587203,
+            "within_1": 0.4381663993301493,
+            "within_2": 0.6091788094476046,
+            "nll": 2.3989373228638273,
+            "ece": 0.07490702804401356,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 51.42896781354052
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 49.05555555555556
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 25.99889012208657
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 45.83333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 42.117327844311376
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 40.96246014948913,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 40.53383298510878,
+            "all_queries_mae_ms": 48.69753264840175,
+            "all_steps_mae_ms": 37.511041012393974,
+            "logit_mae_ms": 40.53383298510878,
+            "exact": 0.22832549926953888,
+            "within_1": 0.4566905045952154,
+            "within_2": 0.5981603283099959,
+            "nll": 2.5615165820481747,
+            "ece": 0.03159272942397516,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 67.86474726902425
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 68.6574074074074
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 38.37946676541381
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 78.55166051660517
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 57.95540141861779
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 35.9043891510829,
+            "all_queries_mae_ms": 40.383192039442044,
+            "all_steps_mae_ms": 30.513159307689577,
+            "logit_mae_ms": 35.9043891510829,
+            "exact": 0.24809360994073038,
+            "within_1": 0.49494520339054243,
+            "within_2": 0.6247455512084022,
+            "nll": 2.325606504369155,
+            "ece": 0.047031964131482626,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 59.44783573806881
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 48.0
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 21.878468368479467
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 43.75
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 43.09973802395209
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 39.35469933007861,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 41.08385277539674,
+            "all_queries_mae_ms": 49.79205589906417,
+            "all_steps_mae_ms": 37.80274799864577,
+            "logit_mae_ms": 41.08385277539674,
+            "exact": 0.24516588450054047,
+            "within_1": 0.46743417319309666,
+            "within_2": 0.6061523588103135,
+            "nll": 2.560612677175925,
+            "ece": 0.031794178856421815,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 72.09313090168487
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 71.17129629629629
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 39.10618403999259
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 86.16236162361623
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 60.35794990898249
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 37.98176438158153,
+            "all_queries_mae_ms": 40.664020224567096,
+            "all_steps_mae_ms": 29.5743239106116,
+            "logit_mae_ms": 37.98176438158153,
+            "exact": 0.23854553794700295,
+            "within_1": 0.480345994783235,
+            "within_2": 0.6197331169474487,
+            "nll": 2.322599053601748,
+            "ece": 0.058517989109583536,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 51.151498335183135
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 48.22222222222222
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 24.028856825749166
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 43.75
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 41.10217065868264
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M1-concat": {
+      "dev_mae_ms": 45.0605712432096,
+      "selected_step": 1813.3333333333333,
+      "in_distribution": {
+        "queries_mae_ms": 44.8231275738506,
+        "all_queries_mae_ms": 52.12587017718307,
+        "all_steps_mae_ms": 40.87653933992223,
+        "logit_mae_ms": 44.8231275738506,
+        "exact": 0.22856189786202022,
+        "within_1": 0.43264948762389066,
+        "within_2": 0.5717382661441329,
+        "nll": 2.5772394310433144,
+        "ece": 0.023724980041535556,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 75.4428192310066
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 75.87577160493827
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 42.07168425600198
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 78.53628536285363
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 64.22331722218736
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 41.75455259982974,
+        "all_queries_mae_ms": 44.05052457027284,
+        "all_steps_mae_ms": 34.0080206561167,
+        "logit_mae_ms": 41.75455259982974,
+        "exact": 0.24403859193911373,
+        "within_1": 0.4545093526952404,
+        "within_2": 0.5934123328902082,
+        "nll": 2.3506171383946888,
+        "ece": 0.03295929816459151,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 56.867369589345174
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 54.106481481481474
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 29.347021827598965
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 45.694444444444436
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 46.782996506986024
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        -2.6514641411001847,
+        -3.8278557518692864,
+        -1.6523722253561957
+      ],
+      "tasks_improved_post_queries": 7,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 48.00569728653602,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 47.37146898382078,
+            "all_queries_mae_ms": 53.54208661108531,
+            "all_steps_mae_ms": 42.16446606234415,
+            "logit_mae_ms": 47.37146898382078,
+            "exact": 0.21108330727438218,
+            "within_1": 0.4157790221162493,
+            "within_2": 0.5789571496050728,
+            "nll": 2.5749501461808806,
+            "ece": 0.027464765409862334,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 82.55184225143492
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 80.31018518518519
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 43.46185891501574
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 84.50184501845018
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 68.50637122591175
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 44.66796902333104,
+            "all_queries_mae_ms": 44.731571355920316,
+            "all_steps_mae_ms": 34.46498412088868,
+            "logit_mae_ms": 44.66796902333104,
+            "exact": 0.2279184510975418,
+            "within_1": 0.44084120525858145,
+            "within_2": 0.5839189238665835,
+            "nll": 2.355386174509168,
+            "ece": 0.0380539654713493,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 58.698668146503884
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 56.58333333333333
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 29.772475027746946
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 46.666666666666664
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 48.367327844311376
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 44.384794944151764,
+          "selected_step": 1600,
+          "in_distribution": {
+            "queries_mae_ms": 44.36168873697807,
+            "all_queries_mae_ms": 51.56343389340659,
+            "all_steps_mae_ms": 40.4060500432576,
+            "logit_mae_ms": 44.36168873697807,
+            "exact": 0.22405964104281023,
+            "within_1": 0.438471482526031,
+            "within_2": 0.5691706314465659,
+            "nll": 2.5922618947620357,
+            "ece": 0.023547135719134558,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 70.2531938529902
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 74.89351851851852
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 42.096371042399554
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 75.13837638376384
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 62.197131379072246
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 41.425471526031494,
+            "all_queries_mae_ms": 44.10666279611592,
+            "all_steps_mae_ms": 34.6036788920535,
+            "logit_mae_ms": 41.425471526031494,
+            "exact": 0.24519082441069806,
+            "within_1": 0.4509751416285566,
+            "within_2": 0.5884764649008467,
+            "nll": 2.361532187456127,
+            "ece": 0.034421616087046386,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 54.06492785793563
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 54.486111111111114
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 31.132075471698112
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 45.0
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 46.575598802395206
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 42.791221498941006,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 42.73622500075294,
+            "all_queries_mae_ms": 51.27209002705732,
+            "all_steps_mae_ms": 40.059101914164955,
+            "logit_mae_ms": 42.73622500075294,
+            "exact": 0.2505427452688683,
+            "within_1": 0.4436979582293915,
+            "within_2": 0.5670870173807603,
+            "nll": 2.5645062521870274,
+            "ece": 0.020163038995609773,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 73.5234215885947
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 72.42361111111111
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 40.65682281059063
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 75.96863468634686
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 61.966449061578054
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.17021725012671,
+            "all_queries_mae_ms": 43.313339558782275,
+            "all_steps_mae_ms": 32.955398955407915,
+            "logit_mae_ms": 39.17021725012671,
+            "exact": 0.25900650030910133,
+            "within_1": 0.4717117111985832,
+            "within_2": 0.6078416099031948,
+            "nll": 2.334933053218772,
+            "ece": 0.02640231293537884,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 57.83851276359601
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 51.24999999999999
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 27.136514983351834
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 45.416666666666664
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 45.4060628742515
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M2-deep": {
+      "dev_mae_ms": 40.50564924884869,
+      "selected_step": 1920.0,
+      "in_distribution": {
+        "queries_mae_ms": 40.91847072569249,
+        "all_queries_mae_ms": 49.423816241502045,
+        "all_steps_mae_ms": 37.96326361948266,
+        "logit_mae_ms": 40.91847072569249,
+        "exact": 0.25936040319877757,
+        "within_1": 0.4735863706290024,
+        "within_2": 0.6129219134124362,
+        "nll": 2.534343416830358,
+        "ece": 0.03261600093450121,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 72.21887921989754
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 70.60339506172839
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 37.080324631241126
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 77.18327183271832
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 59.6740108384073
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 36.6643786779199,
+        "all_queries_mae_ms": 40.865000555321735,
+        "all_steps_mae_ms": 30.357861098956604,
+        "logit_mae_ms": 36.6643786779199,
+        "exact": 0.24194648280687084,
+        "within_1": 0.49141902356355116,
+        "within_2": 0.6466829403941748,
+        "nll": 2.292342932037923,
+        "ece": 0.054597145690523964,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 55.19330373658897
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 50.203703703703695
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 21.550129485756568
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 55.0
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 42.17034680638722
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        2.915810287609048,
+        -0.3380339920619235,
+        1.0045021306015443
+      ],
+      "tasks_improved_post_queries": 21,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 41.9279302841398,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 41.80419455511155,
+            "all_queries_mae_ms": 49.95839628195679,
+            "all_steps_mae_ms": 38.60451881107842,
+            "logit_mae_ms": 41.80419455511155,
+            "exact": 0.2707621978473261,
+            "within_1": 0.4784480404377935,
+            "within_2": 0.6087143301128646,
+            "nll": 2.5235023036998245,
+            "ece": 0.027675546397973764,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 72.8244769487132
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 72.71296296296296
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 38.22671727457878
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 75.69188191881919
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 61.00841127361748
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 36.41898592415092,
+            "all_queries_mae_ms": 41.81414185255331,
+            "all_steps_mae_ms": 31.593499610356233,
+            "logit_mae_ms": 36.41898592415092,
+            "exact": 0.24764380600110505,
+            "within_1": 0.4893832613999105,
+            "within_2": 0.6495828506553881,
+            "nll": 2.3068123699009186,
+            "ece": 0.057133376878579674,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 59.46170921198668
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 54.361111111111114
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 23.182574916759158
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 68.33333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 45.41074101796407
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 40.11690416582182,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 40.871866977170704,
+            "all_queries_mae_ms": 49.20003828616637,
+            "all_steps_mae_ms": 38.11058578462263,
+            "logit_mae_ms": 40.871866977170704,
+            "exact": 0.23010492761302737,
+            "within_1": 0.4640335021864182,
+            "within_2": 0.5932516242336057,
+            "nll": 2.576196013149637,
+            "ece": 0.05086435441072606,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 68.40631364562118
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 68.49074074074075
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 37.622662469912974
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 74.81549815498155
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 57.88949218504802
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.354625183161595,
+            "all_queries_mae_ms": 41.60845840598444,
+            "all_steps_mae_ms": 30.44431689045778,
+            "logit_mae_ms": 39.354625183161595,
+            "exact": 0.19959179526368856,
+            "within_1": 0.45129863000312254,
+            "within_2": 0.6043495092038386,
+            "nll": 2.3134157423478903,
+            "ece": 0.06638102764361042,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 55.23029966703663
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 48.291666666666664
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 22.211431742508324
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 50.83333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 41.80857035928144
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 39.47211329658445,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 40.0793506447952,
+            "all_queries_mae_ms": 49.11301415638299,
+            "all_steps_mae_ms": 37.17468626274693,
+            "logit_mae_ms": 40.0793506447952,
+            "exact": 0.2772140841359793,
+            "within_1": 0.4782775692627953,
+            "within_2": 0.6367997858908383,
+            "nll": 2.5033319336416118,
+            "ece": 0.019308101994803817,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 75.42584706535827
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 70.60648148148148
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 35.39159414923162
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 81.04243542435424
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 60.1241290565564
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 34.21952492644717,
+            "all_queries_mae_ms": 39.17240140742745,
+            "all_steps_mae_ms": 29.035766796055796,
+            "logit_mae_ms": 34.21952492644717,
+            "exact": 0.2786038471558189,
+            "within_1": 0.5335751792876205,
+            "within_2": 0.6861164613232978,
+            "nll": 2.2568006838649604,
+            "ece": 0.0402770325493818,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 50.887902330743614
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 47.95833333333333
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 19.25638179800222
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 45.83333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 39.29172904191617
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M3-cosine": {
+      "dev_mae_ms": 45.699485080340935,
+      "selected_step": 1706.6666666666667,
+      "in_distribution": {
+        "queries_mae_ms": 46.350806615713054,
+        "all_queries_mae_ms": 52.99505270313464,
+        "all_steps_mae_ms": 41.85818360416345,
+        "logit_mae_ms": 46.350806615713054,
+        "exact": 0.1795438597855545,
+        "within_1": 0.3777346121960449,
+        "within_2": 0.547675649512429,
+        "nll": 2.6170817257767403,
+        "ece": 0.027415174396531877,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 74.91282478553354
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 74.88117283950618
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 44.39995679812381
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 82.21094710947109
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 64.43333751804657
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 40.44619780737236,
+        "all_queries_mae_ms": 43.57460037711774,
+        "all_steps_mae_ms": 33.80522684393563,
+        "logit_mae_ms": 40.44619780737236,
+        "exact": 0.21319133911476096,
+        "within_1": 0.433382609690417,
+        "within_2": 0.583239067874452,
+        "nll": 2.399133793776887,
+        "ece": 0.024588736143005524,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 57.30669626341103
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 53.29166666666666
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 28.12615612282649
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 48.333333333333336
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 46.21538173652695
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        -3.7064507147838412,
+        -3.697452390095741,
+        -5.310826139033466
+      ],
+      "tasks_improved_post_queries": 5,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 48.612490326199044,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 48.42645555750444,
+            "all_queries_mae_ms": 54.159751291336505,
+            "all_steps_mae_ms": 42.97463085686467,
+            "logit_mae_ms": 48.42645555750444,
+            "exact": 0.1782944782012789,
+            "within_1": 0.36726635903685867,
+            "within_2": 0.5545360022011675,
+            "nll": 2.597844410851015,
+            "ece": 0.02779744160787655,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 82.80642473615997
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 78.69675925925927
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 44.17931864469543
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 78.2749077490775
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 68.39495323582952
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 41.989578368935405,
+            "all_queries_mae_ms": 44.30318406034551,
+            "all_steps_mae_ms": 34.47368141447083,
+            "logit_mae_ms": 41.989578368935405,
+            "exact": 0.22458071318887737,
+            "within_1": 0.4481860013911976,
+            "within_2": 0.6024959724507614,
+            "nll": 2.3934520540012785,
+            "ece": 0.017837673244104756,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 63.4850166481687
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 53.30555555555555
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 27.205882352941174
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 47.083333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 48.00711077844311
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 43.39855931631312,
+          "selected_step": 1600,
+          "in_distribution": {
+            "queries_mae_ms": 44.23128537520452,
+            "all_queries_mae_ms": 51.83941730741986,
+            "all_steps_mae_ms": 40.97647127700986,
+            "logit_mae_ms": 44.23128537520452,
+            "exact": 0.19357473170279282,
+            "within_1": 0.40491619254604905,
+            "within_2": 0.5456619043782888,
+            "nll": 2.623061015522972,
+            "ece": 0.02560828505745405,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 69.61905202740233
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 71.47685185185185
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 44.656082206998704
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 86.20848708487084
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 61.50351515912372
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.38253601918573,
+            "all_queries_mae_ms": 43.04774430816098,
+            "all_steps_mae_ms": 33.203790767582845,
+            "logit_mae_ms": 39.38253601918573,
+            "exact": 0.21743334336518808,
+            "within_1": 0.41756487501860334,
+            "within_2": 0.5596892243879978,
+            "nll": 2.3865190772797793,
+            "ece": 0.018151986196833322,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 56.270810210876796
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 53.02777777777777
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 28.8984461709212
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 52.5
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 45.990830838323355
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 45.08740559851064,
+          "selected_step": 1600,
+          "in_distribution": {
+            "queries_mae_ms": 46.39467891443021,
+            "all_queries_mae_ms": 52.98598951064754,
+            "all_steps_mae_ms": 41.62344867861582,
+            "logit_mae_ms": 46.39467891443021,
+            "exact": 0.1667623694525918,
+            "within_1": 0.3610212850052269,
+            "within_2": 0.5428290419578308,
+            "nll": 2.6303397509562343,
+            "ece": 0.028839796524265035,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 72.31299759303833
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 74.4699074074074
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 44.364469542677284
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 82.14944649446494
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 63.40154415918649
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.96647903399594,
+            "all_queries_mae_ms": 43.37287276284672,
+            "all_steps_mae_ms": 33.7382083497532,
+            "logit_mae_ms": 39.96647903399594,
+            "exact": 0.19755996079021743,
+            "within_1": 0.43439695266145,
+            "within_2": 0.5875320067845968,
+            "nll": 2.4174302500496028,
+            "ece": 0.0377765489880785,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 52.164261931187575
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 53.541666666666664
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 28.274139844617093
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 45.416666666666664
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 44.648203592814376
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M4-bilinear": {
+      "dev_mae_ms": 41.656748363893485,
+      "selected_step": 1920.0,
+      "in_distribution": {
+        "queries_mae_ms": 42.53317426268983,
+        "all_queries_mae_ms": 50.23418907001303,
+        "all_steps_mae_ms": 39.032569964002725,
+        "logit_mae_ms": 42.53317426268983,
+        "exact": 0.2216655093583247,
+        "within_1": 0.4408381680253002,
+        "within_2": 0.5788831058392054,
+        "nll": 2.6046105932392596,
+        "ece": 0.038153628159296876,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 69.24489292106401
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 71.0354938271605
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 40.09211257174597
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 84.64022140221402
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 59.70644236603687
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 39.437895992195045,
+        "all_queries_mae_ms": 42.23231206325824,
+        "all_steps_mae_ms": 32.25545808252701,
+        "logit_mae_ms": 39.437895992195045,
+        "exact": 0.21742757399499177,
+        "within_1": 0.4494241382636391,
+        "within_2": 0.6029425296441921,
+        "nll": 2.416048585218445,
+        "ece": 0.06032506392188314,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 58.27783943766186
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 52.28703703703703
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 24.78264890862005
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 48.19444444444445
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 45.078592814371255
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        1.3900684065112898,
+        -2.6054490499556167,
+        -0.04645154139905827
+      ],
+      "tasks_improved_post_queries": 13,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 42.86696652902761,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 43.32993643620931,
+            "all_queries_mae_ms": 50.520516618987905,
+            "all_steps_mae_ms": 39.99700732990254,
+            "logit_mae_ms": 43.32993643620931,
+            "exact": 0.21758914493548265,
+            "within_1": 0.45357119776042276,
+            "within_2": 0.5814276522923592,
+            "nll": 2.593290410955211,
+            "ece": 0.029845379802327782,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 70.64432512497686
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 72.69907407407408
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 40.06202555082392
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 79.61254612546126
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 60.820099177703845
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 38.735682373079,
+            "all_queries_mae_ms": 42.32969263568222,
+            "all_steps_mae_ms": 33.54956759374961,
+            "logit_mae_ms": 38.735682373079,
+            "exact": 0.22639481640569112,
+            "within_1": 0.47004663372899264,
+            "within_2": 0.6260990142481371,
+            "nll": 2.4385038560958874,
+            "ece": 0.04460287680503719,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 59.85016648168702
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 52.416666666666664
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 25.20810210876804
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 49.583333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 45.78031437125748
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 41.508589674946464,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 43.1392820350644,
+            "all_queries_mae_ms": 50.2506335099585,
+            "all_steps_mae_ms": 39.046617631256126,
+            "logit_mae_ms": 43.1392820350644,
+            "exact": 0.2306207770214338,
+            "within_1": 0.4474219173281654,
+            "within_2": 0.5650327874286427,
+            "nll": 2.601419490830816,
+            "ece": 0.04054643413138968,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 69.93843732642104
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 71.73379629629629
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 38.97889279763007
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 83.02583025830258
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 59.828322139225406
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 40.39970616783868,
+            "all_queries_mae_ms": 42.87377933601891,
+            "all_steps_mae_ms": 32.22866425284506,
+            "logit_mae_ms": 40.39970616783868,
+            "exact": 0.22835041646522716,
+            "within_1": 0.45909131013936233,
+            "within_2": 0.5798265497858693,
+            "nll": 2.4467581553914726,
+            "ece": 0.06867332254600596,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 65.94062153163152
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 53.18055555555555
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 23.473917869034405
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 43.75
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 47.57204341317365
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 40.594688887706376,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 41.1303043167958,
+            "all_queries_mae_ms": 49.93141708109269,
+            "all_steps_mae_ms": 38.05408493084952,
+            "logit_mae_ms": 41.1303043167958,
+            "exact": 0.21678660611805772,
+            "within_1": 0.4215213889873123,
+            "within_2": 0.5901888777966144,
+            "nll": 2.6191218779317524,
+            "ece": 0.04406907054417317,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 67.15191631179411
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 68.67361111111111
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 41.23541936678393
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 91.28228782287823
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 58.47090578118135
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.178299435667434,
+            "all_queries_mae_ms": 41.49346421807359,
+            "all_steps_mae_ms": 30.98814240098636,
+            "logit_mae_ms": 39.178299435667434,
+            "exact": 0.19753748911405697,
+            "within_1": 0.4191344709225624,
+            "within_2": 0.6029020248985701,
+            "nll": 2.3628837441679753,
+            "ece": 0.06769899241460627,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 49.042730299667035
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 51.263888888888886
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 25.665926748057714
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 51.24999999999999
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 41.88342065868264
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M5-spatial": {
+      "dev_mae_ms": 38.26964065218157,
+      "selected_step": 1706.6666666666667,
+      "in_distribution": {
+        "queries_mae_ms": 39.74725447750944,
+        "all_queries_mae_ms": 48.42174981162375,
+        "all_steps_mae_ms": 36.89755672820592,
+        "logit_mae_ms": 39.74725447750944,
+        "exact": 0.2776459740417483,
+        "within_1": 0.49965019669546623,
+        "within_2": 0.6107832831257853,
+        "nll": 2.5391607705423964,
+        "ece": 0.03530215753501667,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 68.72955625501451
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 69.6496913580247
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 36.345121273838174
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 79.96617466174662
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 57.871184064611974
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 37.39573608459275,
+        "all_queries_mae_ms": 40.426976861872696,
+        "all_steps_mae_ms": 30.189755883579412,
+        "logit_mae_ms": 37.39573608459275,
+        "exact": 0.27327581848008314,
+        "within_1": 0.5010318050500439,
+        "within_2": 0.6160285023933021,
+        "nll": 2.276250783317444,
+        "ece": 0.0415247787588788,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 48.84850166481687
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 53.083333333333336
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 20.768590455049946
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 65.1388888888889
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 40.62344061876248
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        1.1086011490832846,
+        2.7169291545122505,
+        3.2703968671022565
+      ],
+      "tasks_improved_post_queries": 25,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 41.64917418665985,
+          "selected_step": 1600,
+          "in_distribution": {
+            "queries_mae_ms": 43.611403693637314,
+            "all_queries_mae_ms": 50.925973539668384,
+            "all_steps_mae_ms": 39.13789288476909,
+            "logit_mae_ms": 43.611403693637314,
+            "exact": 0.25649459845158273,
+            "within_1": 0.5053270925638604,
+            "within_2": 0.5975907424436058,
+            "nll": 2.555017075234023,
+            "ece": 0.04283665136622699,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 77.04360303647474
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 77.14583333333334
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 37.712923532679135
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 87.63837638376384
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 63.563963341912
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 39.1395313652043,
+            "all_queries_mae_ms": 42.1319413129309,
+            "all_steps_mae_ms": 31.39136357394517,
+            "logit_mae_ms": 39.1395313652043,
+            "exact": 0.2576689044972346,
+            "within_1": 0.4986559807212368,
+            "within_2": 0.5930509520404553,
+            "nll": 2.28158186967335,
+            "ece": 0.05984425076568247,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 55.25804661487237
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 54.666666666666664
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 22.4472807991121
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 57.49999999999999
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 43.96987275449102
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 37.2251169988466,
+          "selected_step": 1600,
+          "in_distribution": {
+            "queries_mae_ms": 37.81690383059653,
+            "all_queries_mae_ms": 46.822270121376675,
+            "all_steps_mae_ms": 35.93484039953771,
+            "logit_mae_ms": 37.81690383059653,
+            "exact": 0.27805455703435233,
+            "within_1": 0.49847755855791287,
+            "within_2": 0.6107129703558876,
+            "nll": 2.540769842413934,
+            "ece": 0.03449622913897003,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 62.00472134789854
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 64.97685185185185
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 36.07896685798926
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 69.28044280442805
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 54.09892662105329
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 36.6378127887722,
+            "all_queries_mae_ms": 39.32370267656726,
+            "all_steps_mae_ms": 29.87500061309093,
+            "logit_mae_ms": 36.6378127887722,
+            "exact": 0.2723163292600313,
+            "within_1": 0.4744260643237328,
+            "within_2": 0.6026044651308239,
+            "nll": 2.2418501810339415,
+            "ece": 0.026541952781839177,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 46.392896781354054
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 52.01388888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 18.021642619311876
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 48.333333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 38.69760479041916
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 35.93463077103827,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 37.813455908294486,
+            "all_queries_mae_ms": 47.51700577382617,
+            "all_steps_mae_ms": 35.619936900310954,
+            "logit_mae_ms": 37.813455908294486,
+            "exact": 0.29838876663930974,
+            "within_1": 0.49514593896462544,
+            "within_2": 0.6240461365778627,
+            "nll": 2.5216953939792313,
+            "ece": 0.028573592099852992,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 67.14034438067024
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 66.82638888888889
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 35.24347343084614
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 82.97970479704797
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 55.95066223087063
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 36.40986409980173,
+            "all_queries_mae_ms": 39.82528659611992,
+            "all_steps_mae_ms": 29.30290346370214,
+            "logit_mae_ms": 36.40986409980173,
+            "exact": 0.2898422216829834,
+            "within_1": 0.5300133701051619,
+            "within_2": 0.6524300900086272,
+            "nll": 2.305320299245041,
+            "ece": 0.038188132729114754,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 44.8945615982242
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 52.56944444444444
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 21.83684794672586
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 89.58333333333334
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 39.20284431137724
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M6-contextual": {
+      "dev_mae_ms": 36.431635546817645,
+      "selected_step": 1920.0,
+      "in_distribution": {
+        "queries_mae_ms": 37.825614503512035,
+        "all_queries_mae_ms": 47.78221545602916,
+        "all_steps_mae_ms": 36.29942124538777,
+        "logit_mae_ms": 37.825614503512035,
+        "exact": 0.2927338210514559,
+        "within_1": 0.5024591215529267,
+        "within_2": 0.6332275435809055,
+        "nll": 2.380011271997238,
+        "ece": 0.024797453761988816,
+        "strata": {
+          "slow": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 70.82484725050917
+          },
+          "medium": {
+            "queries": 5400.0,
+            "pooled_mae_ms": 67.71141975308642
+          },
+          "fast": {
+            "queries": 5401.0,
+            "pooled_mae_ms": 33.55165710053694
+          },
+          "revisit": {
+            "queries": 271.0,
+            "pooled_mae_ms": 75.8610086100861
+          },
+          "no_revisit": {
+            "queries": 15931.0,
+            "pooled_mae_ms": 57.04731864498984
+          },
+          "speed_cuts_m_per_step": [
+            0.0005625090367781618,
+            0.0026547512970864773
+          ]
+        }
+      },
+      "heldout_tasks": {
+        "queries_mae_ms": 34.60025337238068,
+        "all_queries_mae_ms": 39.401151374024636,
+        "all_steps_mae_ms": 29.15889477314518,
+        "logit_mae_ms": 34.60025337238068,
+        "exact": 0.2792791033055127,
+        "within_1": 0.5114872182783842,
+        "within_2": 0.6575031600081452,
+        "nll": 2.136098134543289,
+        "ece": 0.048968379453530164,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 54.04180540140584
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 49.180555555555564
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 18.618201997780243
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 59.583333333333336
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 40.397330339321364
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        5.2357609421714955,
+        1.66578779661684,
+        5.959298353901687
+      ],
+      "tasks_improved_post_queries": 28,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 38.640664892970925,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 39.4842439005491,
+            "all_queries_mae_ms": 48.96420182526368,
+            "all_steps_mae_ms": 37.523452710694954,
+            "logit_mae_ms": 39.4842439005491,
+            "exact": 0.28727810641324997,
+            "within_1": 0.48480340244353604,
+            "within_2": 0.6314845311507444,
+            "nll": 2.3619279288031905,
+            "ece": 0.01572910820707852,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 76.4673208665062
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 70.98842592592592
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 34.00064802814294
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 76.4760147601476
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 60.2127926683824
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 33.84677118420394,
+            "all_queries_mae_ms": 39.65821721681096,
+            "all_steps_mae_ms": 29.593874060742554,
+            "logit_mae_ms": 33.84677118420394,
+            "exact": 0.2642050871725512,
+            "within_1": 0.495482481135975,
+            "within_2": 0.6617916744793608,
+            "nll": 2.105119182007717,
+            "ece": 0.030533866942552085,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 54.89733629300777
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 47.263888888888886
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 18.978912319644838
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 51.24999999999999
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 40.25542664670659
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 35.94048670937581,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 38.86804518849194,
+            "all_queries_mae_ms": 48.375042309240236,
+            "all_steps_mae_ms": 36.679128807825954,
+            "logit_mae_ms": 38.86804518849194,
+            "exact": 0.2917481852417013,
+            "within_1": 0.52579701781864,
+            "within_2": 0.6481992388411708,
+            "nll": 2.4062914883954036,
+            "ece": 0.04439415818274369,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 73.34521384928718
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 69.59722222222223
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 33.53082762451398
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 83.85608856088561
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 58.39793484401481
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 36.95068353482923,
+            "all_queries_mae_ms": 39.490340220157925,
+            "all_steps_mae_ms": 29.24572586987347,
+            "logit_mae_ms": 36.95068353482923,
+            "exact": 0.26409134000549733,
+            "within_1": 0.5094363762518989,
+            "within_2": 0.6658115076635766,
+            "nll": 2.1833694628118,
+            "ece": 0.07291097785716832,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 55.31354051054384
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 49.25
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 18.160377358490564
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 57.49999999999999
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 40.7185628742515
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 34.7137550381062,
+          "selected_step": 1920,
+          "in_distribution": {
+            "queries_mae_ms": 35.124554421495056,
+            "all_queries_mae_ms": 46.00740223358356,
+            "all_steps_mae_ms": 34.69568221764239,
+            "logit_mae_ms": 35.124554421495056,
+            "exact": 0.2991751714994164,
+            "within_1": 0.49677694439660436,
+            "within_2": 0.6199988607508011,
+            "nll": 2.3718143987931195,
+            "ece": 0.014269094896144233,
+            "strata": {
+              "slow": {
+                "queries": 5401,
+                "pooled_mae_ms": 62.66200703573412
+              },
+              "medium": {
+                "queries": 5400,
+                "pooled_mae_ms": 62.54861111111111
+              },
+              "fast": {
+                "queries": 5401,
+                "pooled_mae_ms": 33.1234956489539
+              },
+              "revisit": {
+                "queries": 271,
+                "pooled_mae_ms": 67.25092250922509
+              },
+              "no_revisit": {
+                "queries": 15931,
+                "pooled_mae_ms": 52.53122842257234
+              },
+              "speed_cuts_m_per_step": [
+                0.0005625090367781618,
+                0.0026547512970864773
+              ]
+            }
+          },
+          "heldout_tasks": {
+            "queries_mae_ms": 33.00330539810886,
+            "all_queries_mae_ms": 39.054896685105014,
+            "all_steps_mae_ms": 28.637084388819517,
+            "logit_mae_ms": 33.00330539810886,
+            "exact": 0.30954088273848956,
+            "within_1": 0.529542797447279,
+            "within_2": 0.6449062978814984,
+            "nll": 2.11980575881035,
+            "ece": 0.0434602935608701,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 51.91453940066593
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 51.027777777777786
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 18.715316315205328
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 70.0
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 40.21800149700599
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "heldout": {
+    "M0-current": {
+      "dev_mae_ms": 40.584886092023126,
+      "selected_step": 1920.0,
+      "unseen": {
+        "queries_mae_ms": 69.62872434951295,
+        "all_queries_mae_ms": 66.70205381359897,
+        "all_steps_mae_ms": 60.60701970323131,
+        "logit_mae_ms": 69.62872434951295,
+        "exact": 0.10850854202002909,
+        "within_1": 0.2666166768593494,
+        "within_2": 0.3714939364510179,
+        "nll": 4.081106113000749,
+        "ece": 0.20027647602684392,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 93.83092859785422
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 68.06481481481481
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 55.711246762856085
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 67.6388888888889
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 72.59231536926148
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 41.94427120411536,
+        "all_queries_mae_ms": 51.08498584776925,
+        "all_steps_mae_ms": 39.26578601634861,
+        "logit_mae_ms": 41.94427120411536,
+        "exact": 0.2521670247896146,
+        "within_1": 0.48070774004587125,
+        "within_2": 0.5841314806141963,
+        "nll": 2.6288651871252413,
+        "ece": 0.03814419280540541,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 72.78888888888889
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 70.96944444444445
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 43.32962962962963
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 83.50622406639005
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 61.978341755285726
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tasks_improved_post_queries": 0,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 41.299385100324514,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 72.74922727226092,
+            "all_queries_mae_ms": 68.06258016674684,
+            "all_steps_mae_ms": 61.2893310601796,
+            "logit_mae_ms": 72.74922727226092,
+            "exact": 0.10396381363177253,
+            "within_1": 0.27688858684510004,
+            "within_2": 0.3637663836945835,
+            "nll": 4.208845300398456,
+            "ece": 0.21286363809307254,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 94.76970033296337
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 69.51388888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 57.75527192008879
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 43.333333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 74.35909431137725
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 43.4275179436211,
+            "all_queries_mae_ms": 52.17278476494765,
+            "all_steps_mae_ms": 39.98021499229746,
+            "logit_mae_ms": 43.4275179436211,
+            "exact": 0.24945158465638892,
+            "within_1": 0.4718049059044484,
+            "within_2": 0.5863589671535482,
+            "nll": 2.6249194604055712,
+            "ece": 0.02709114414642762,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 74.125
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 73.2611111111111
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 44.605555555555554
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 85.94398340248964
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 63.598310581491816
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 40.39751747272207,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 66.44556613481247,
+            "all_queries_mae_ms": 65.63769703483244,
+            "all_steps_mae_ms": 59.71097993046191,
+            "logit_mae_ms": 66.44556613481247,
+            "exact": 0.10797719625948891,
+            "within_1": 0.25394225832937894,
+            "within_2": 0.3760771406370404,
+            "nll": 4.361455249485612,
+            "ece": 0.18232871709595116,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 89.88623751387348
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 64.88888888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 59.57269700332964
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 69.16666666666667
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 71.47735778443113
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 40.46021286546087,
+            "all_queries_mae_ms": 49.828357518038786,
+            "all_steps_mae_ms": 38.34007144452898,
+            "logit_mae_ms": 40.46021286546087,
+            "exact": 0.25452187578469165,
+            "within_1": 0.47786527988732536,
+            "within_2": 0.579610089388136,
+            "nll": 2.628409855487847,
+            "ece": 0.026868906870331603,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 67.61944444444444
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 67.56666666666666
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 42.87777777777777
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 75.88174273858921
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 59.054227317293915
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 40.05775570302279,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 69.69137964146546,
+            "all_queries_mae_ms": 66.40588423921757,
+            "all_steps_mae_ms": 60.82074811905241,
+            "logit_mae_ms": 69.69137964146546,
+            "exact": 0.11358461616882581,
+            "within_1": 0.2690191854035692,
+            "within_2": 0.3746382850214298,
+            "nll": 3.6730177891181794,
+            "ece": 0.20563707289150804,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 96.83684794672585
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 69.79166666666666
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 49.80577136514983
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 90.41666666666667
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 71.94049401197606
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 41.94508280326412,
+            "all_queries_mae_ms": 51.2538152603213,
+            "all_steps_mae_ms": 39.4770716122194,
+            "logit_mae_ms": 41.94508280326412,
+            "exact": 0.2525276139277632,
+            "within_1": 0.49245303434584,
+            "within_2": 0.5864253853009047,
+            "nll": 2.6332662454823055,
+            "ece": 0.06047252739945701,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 76.62222222222222
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 72.08055555555556
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 42.50555555555556
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 88.69294605809128
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 63.282487367071425
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M1-concat": {
+      "dev_mae_ms": 43.777675426510605,
+      "selected_step": 1706.6666666666667,
+      "unseen": {
+        "queries_mae_ms": 65.9086300451246,
+        "all_queries_mae_ms": 67.70331341273182,
+        "all_steps_mae_ms": 63.82569793761379,
+        "logit_mae_ms": 65.9086300451246,
+        "exact": 0.11913772225718644,
+        "within_1": 0.26325910012330933,
+        "within_2": 0.3742413624059284,
+        "nll": 3.0126180300983116,
+        "ece": 0.12418962647643485,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 96.94321124676286
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 71.31481481481482
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 54.453385127635954
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 64.72222222222221
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 74.34505988023953
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 45.41979832156926,
+        "all_queries_mae_ms": 53.33580323490929,
+        "all_steps_mae_ms": 42.36957100402936,
+        "logit_mae_ms": 45.41979832156926,
+        "exact": 0.19581556376805379,
+        "within_1": 0.42603740992163647,
+        "within_2": 0.5503374801155146,
+        "nll": 2.645925759539058,
+        "ece": 0.03466751523214309,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 72.26944444444445
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 74.75740740740741
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 47.53333333333333
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 75.05186721991701
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 64.66802423511074
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        4.145417695478471,
+        0.6787136237025635,
+        6.336151593984027
+      ],
+      "tasks_improved_post_queries": 10,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 45.1577601366418,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 68.60380957678245,
+            "all_queries_mae_ms": 69.14795399430817,
+            "all_steps_mae_ms": 65.67302718125514,
+            "logit_mae_ms": 68.60380957678245,
+            "exact": 0.13198113469443262,
+            "within_1": 0.25790754997714466,
+            "within_2": 0.355673177386032,
+            "nll": 2.9310688347783342,
+            "ece": 0.11744043250241643,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 116.49556048834629
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 79.43055555555556
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 54.647613762486124
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 74.58333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 83.62649700598801
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 47.14576008805564,
+            "all_queries_mae_ms": 54.38883770206316,
+            "all_steps_mae_ms": 43.63798442990725,
+            "logit_mae_ms": 47.14576008805564,
+            "exact": 0.18177775311175784,
+            "within_1": 0.40859719315316084,
+            "within_2": 0.5158059075360824,
+            "nll": 2.6667023880802327,
+            "ece": 0.03361147733211043,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 75.1111111111111
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 75.34444444444445
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 51.577777777777776
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 69.39834024896265
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 67.30711215023757
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 42.7739999108116,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 65.7668525111099,
+            "all_queries_mae_ms": 67.0014693061568,
+            "all_steps_mae_ms": 63.619627440937386,
+            "logit_mae_ms": 65.7668525111099,
+            "exact": 0.10181917946530367,
+            "within_1": 0.23429550996886653,
+            "within_2": 0.35487609878990095,
+            "nll": 3.1294228837517846,
+            "ece": 0.14674899970030633,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 84.37846836847946
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 68.08333333333333
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 58.01886792452831
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 66.25
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 70.20490269461078
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 45.039856885561946,
+            "all_queries_mae_ms": 53.254086084402196,
+            "all_steps_mae_ms": 42.21505643377524,
+            "logit_mae_ms": 45.039856885561946,
+            "exact": 0.2331557525286746,
+            "within_1": 0.45072154487207616,
+            "within_2": 0.5725779901824002,
+            "nll": 2.6403496982965455,
+            "ece": 0.03410659309698481,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 72.63888888888889
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 75.65833333333333
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 46.013888888888886
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 81.37966804979253
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 64.4684742439098
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 43.40126623207842,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 63.35522804748143,
+            "all_queries_mae_ms": 66.96051693773047,
+            "all_steps_mae_ms": 62.18443919064884,
+            "logit_mae_ms": 63.35522804748143,
+            "exact": 0.12361285261182302,
+            "within_1": 0.29757424042391684,
+            "within_2": 0.41217481104185244,
+            "nll": 2.977362371764816,
+            "ece": 0.10837944722658183,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 89.95560488346281
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 66.43055555555556
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 50.69367369589345
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 53.333333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 69.20377994011976
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 44.0737779910902,
+            "all_queries_mae_ms": 52.36448591826252,
+            "all_steps_mae_ms": 41.255672148405615,
+            "logit_mae_ms": 44.0737779910902,
+            "exact": 0.172513185663729,
+            "within_1": 0.41879349173967245,
+            "within_2": 0.5626285426280614,
+            "nll": 2.630725192240396,
+            "ece": 0.03628447526733403,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 69.05833333333334
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 73.26944444444445
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 45.00833333333333
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 74.37759336099586
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 62.22848631118486
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M2-deep": {
+      "dev_mae_ms": 41.6333022190901,
+      "selected_step": 1813.3333333333333,
+      "unseen": {
+        "queries_mae_ms": 71.68399683729328,
+        "all_queries_mae_ms": 67.35919723441425,
+        "all_steps_mae_ms": 62.613726644236486,
+        "logit_mae_ms": 71.68399683729328,
+        "exact": 0.12971406072781977,
+        "within_1": 0.2649273616296664,
+        "within_2": 0.3720158181135151,
+        "nll": 4.17054029892675,
+        "ece": 0.20485556220981652,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 101.91916389197188
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 69.55092592592592
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 55.48002219755827
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 78.47222222222221
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 75.62063373253493
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 43.67050194316712,
+        "all_queries_mae_ms": 51.964951199861254,
+        "all_steps_mae_ms": 40.626318508072245,
+        "logit_mae_ms": 43.67050194316712,
+        "exact": 0.2051300511667842,
+        "within_1": 0.44663593968476284,
+        "within_2": 0.5693116464193043,
+        "nll": 2.6670968947716687,
+        "ece": 0.052158641095319626,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 72.8287037037037
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 72.72777777777777
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 45.6824074074074
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 80.2731673582296
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 63.44589838348795
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        0.22682607827864842,
+        -13.158591037091014,
+        6.765947495471373
+      ],
+      "tasks_improved_post_queries": 10,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 41.717237011726766,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 72.52240119398228,
+            "all_queries_mae_ms": 67.96006944444446,
+            "all_steps_mae_ms": 63.68239852264224,
+            "logit_mae_ms": 72.52240119398228,
+            "exact": 0.1336048027748248,
+            "within_1": 0.2870303417781307,
+            "within_2": 0.37954572468935005,
+            "nll": 3.9491712498150187,
+            "ece": 0.1745513889770763,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 113.60987791342951
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 73.01388888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 53.77358490566038
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 49.583333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 80.47810628742515
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 42.60262906462612,
+            "all_queries_mae_ms": 51.43188125234311,
+            "all_steps_mae_ms": 40.95299586198849,
+            "logit_mae_ms": 42.60262906462612,
+            "exact": 0.20696661297690094,
+            "within_1": 0.4537200462622125,
+            "within_2": 0.5760948489541384,
+            "nll": 2.645617466586379,
+            "ece": 0.0425552176753635,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 73.73055555555555
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 72.40555555555555
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 46.202777777777776
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 70.22821576763485
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 64.00181009125878
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 43.500213998178864,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 79.60415717190348,
+            "all_queries_mae_ms": 68.80013490560366,
+            "all_steps_mae_ms": 63.95274961993048,
+            "logit_mae_ms": 79.60415717190348,
+            "exact": 0.07808020686354179,
+            "within_1": 0.18977367318310612,
+            "within_2": 0.31993268035188455,
+            "nll": 4.5091643200309095,
+            "ece": 0.23675245661437366,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 92.3418423973363
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 63.48611111111111
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 59.73917869034406
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 58.333333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 72.01066616766467
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 46.11619011370687,
+            "all_queries_mae_ms": 53.51114349622424,
+            "all_steps_mae_ms": 41.983960059003856,
+            "logit_mae_ms": 46.11619011370687,
+            "exact": 0.18922099622375266,
+            "within_1": 0.42911350439584783,
+            "within_2": 0.5782141618182927,
+            "nll": 2.720949742293385,
+            "ece": 0.057683129543139144,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 76.3111111111111
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 76.44722222222222
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 48.294444444444444
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 90.35269709543569
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 66.59344596123388
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 39.68245564736466,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 62.92543214599409,
+            "all_queries_mae_ms": 65.31738735319463,
+            "all_steps_mae_ms": 60.206031790136734,
+            "logit_mae_ms": 62.92543214599409,
+            "exact": 0.17745717254509272,
+            "within_1": 0.31797806992776234,
+            "within_2": 0.41656904929931055,
+            "nll": 4.053285326934322,
+            "ece": 0.20326284103799963,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 99.80577136514984
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 72.15277777777777
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 52.92730299667036
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 127.49999999999999
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 74.37312874251496
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 42.29268665116834,
+            "all_queries_mae_ms": 50.95182885101642,
+            "all_steps_mae_ms": 38.941999603224396,
+            "logit_mae_ms": 42.29268665116834,
+            "exact": 0.21920254429969901,
+            "within_1": 0.4570742683962282,
+            "within_2": 0.553625928485482,
+            "nll": 2.634723475435241,
+            "ece": 0.05623757606745624,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 68.44444444444444
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 69.33055555555555
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 42.55
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 80.23858921161826
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 59.742439097971186
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M3-cosine": {
+      "dev_mae_ms": 42.725192269944216,
+      "selected_step": 1706.6666666666667,
+      "unseen": {
+        "queries_mae_ms": 64.84195529227166,
+        "all_queries_mae_ms": 66.0398222051868,
+        "all_steps_mae_ms": 60.154059903310696,
+        "logit_mae_ms": 64.84195529227166,
+        "exact": 0.11109397095086786,
+        "within_1": 0.25950181135634987,
+        "within_2": 0.3519205492315958,
+        "nll": 3.444438124317676,
+        "ece": 0.09668629300660009,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 91.90714021457639
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 65.54166666666667
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 56.22918978912319
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 56.94444444444445
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 71.38847305389221
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 43.0721322880349,
+        "all_queries_mae_ms": 51.37029131781079,
+        "all_steps_mae_ms": 40.05853546964225,
+        "logit_mae_ms": 43.0721322880349,
+        "exact": 0.17913171458212507,
+        "within_1": 0.4014145814566843,
+        "within_2": 0.5569308481409542,
+        "nll": 2.6478731579568615,
+        "ece": 0.01969487200638056,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 66.00740740740741
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 68.58055555555556
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 47.11666666666667
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 72.66597510373444
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 60.3483168665309
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        5.206829153239326,
+        3.533061048079283,
+        5.620416970405259
+      ],
+      "tasks_improved_post_queries": 10,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 42.4966377325137,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 67.5423981190216,
+            "all_queries_mae_ms": 68.16562919622815,
+            "all_steps_mae_ms": 62.924629281076555,
+            "logit_mae_ms": 67.5423981190216,
+            "exact": 0.09002987026047549,
+            "within_1": 0.2706914757955208,
+            "within_2": 0.35000424324866314,
+            "nll": 3.5298454421044263,
+            "ece": 0.10006325868827183,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 100.16648168701443
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 67.56944444444444
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 59.7669256381798
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 55.41666666666667
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 76.06661676646706
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 42.50670738347529,
+            "all_queries_mae_ms": 51.28306932937317,
+            "all_steps_mae_ms": 40.09201182439462,
+            "logit_mae_ms": 42.50670738347529,
+            "exact": 0.16420007821159086,
+            "within_1": 0.3986375484907472,
+            "within_2": 0.5512305748223552,
+            "nll": 2.651786323275076,
+            "ece": 0.024926445681557278,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 64.84722222222223
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 67.20277777777778
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 48.66111111111111
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 71.93983402489627
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 60.02432310128969
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 41.942346308556075,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 62.912505086733184,
+            "all_queries_mae_ms": 63.58840262746512,
+            "all_steps_mae_ms": 56.68754759411396,
+            "logit_mae_ms": 62.912505086733184,
+            "exact": 0.12865240813534864,
+            "within_1": 0.24196603518276594,
+            "within_2": 0.35556172602678443,
+            "nll": 3.4012646051641444,
+            "ece": 0.10340982632686628,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 83.17147613762486
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 62.763888888888886
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 52.38623751387348
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 53.333333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 66.25187125748504
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 43.22630626993948,
+            "all_queries_mae_ms": 51.097672188351346,
+            "all_steps_mae_ms": 39.59092400910264,
+            "logit_mae_ms": 43.22630626993948,
+            "exact": 0.19066030441902962,
+            "within_1": 0.4145103201070679,
+            "within_2": 0.5641411074624716,
+            "nll": 2.6377498118802065,
+            "ece": 0.015708082460230584,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 67.23055555555555
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 70.01944444444445
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 44.82222222222222
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 76.03734439834025
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 60.41179576136963
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 43.73659276876286,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 64.0709626710602,
+            "all_queries_mae_ms": 66.36543479186709,
+            "all_steps_mae_ms": 60.85000283474158,
+            "logit_mae_ms": 64.0709626710602,
+            "exact": 0.11459963445677944,
+            "within_1": 0.2658479230907628,
+            "within_2": 0.3501956784193401,
+            "nll": 3.402204325684458,
+            "ece": 0.08658579400466214,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 92.3834628190899
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 66.29166666666667
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 56.53440621531631
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 62.083333333333336
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 71.84693113772454
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 43.48338321068995,
+            "all_queries_mae_ms": 51.73013243570786,
+            "all_steps_mae_ms": 40.4926705754295,
+            "logit_mae_ms": 43.48338321068995,
+            "exact": 0.18253476111575473,
+            "within_1": 0.39109587577223776,
+            "within_2": 0.5554208621380355,
+            "nll": 2.654083338715302,
+            "ece": 0.018450087877353822,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 65.94444444444446
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 68.51944444444445
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 47.86666666666667
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 70.0207468879668
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 60.608831736933396
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M4-bilinear": {
+      "dev_mae_ms": 42.52816126221733,
+      "selected_step": 1600.0,
+      "unseen": {
+        "queries_mae_ms": 71.81320371701446,
+        "all_queries_mae_ms": 70.6910271280931,
+        "all_steps_mae_ms": 65.56667721711956,
+        "logit_mae_ms": 71.81320371701446,
+        "exact": 0.10829702493500849,
+        "within_1": 0.24214707215455503,
+        "within_2": 0.34250898736119234,
+        "nll": 4.851094194834004,
+        "ece": 0.21662256445101305,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 119.67721050684425
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 75.56481481481482
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 61.60747317795043
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 69.30555555555556
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 85.80339321357286
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 43.30056568708349,
+        "all_queries_mae_ms": 51.84396017350543,
+        "all_steps_mae_ms": 41.043149929692675,
+        "logit_mae_ms": 43.30056568708349,
+        "exact": 0.20318211482678825,
+        "within_1": 0.4322636936292477,
+        "within_2": 0.5598492671187456,
+        "nll": 2.670120066563842,
+        "ece": 0.042833242456335935,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 72.48055555555555
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 71.42314814814814
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 45.11296296296297
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 66.54564315352697
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 62.9412097443246
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        0.0054593858106528614,
+        -4.127635406389558,
+        -2.431262081925624
+      ],
+      "tasks_improved_post_queries": 9,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 40.674847951456,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 72.74376788645027,
+            "all_queries_mae_ms": 72.11334951699536,
+            "all_steps_mae_ms": 66.84191042463857,
+            "logit_mae_ms": 72.74376788645027,
+            "exact": 0.08245600813062261,
+            "within_1": 0.21633164632789384,
+            "within_2": 0.3182257504397556,
+            "nll": 4.9490840287856805,
+            "ece": 0.21919020076021065,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 124.90288568257493
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 77.26388888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 64.67813540510544
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 77.08333333333334
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 89.08589071856288
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 41.15894682917564,
+            "all_queries_mae_ms": 50.335167558184885,
+            "all_steps_mae_ms": 39.72346185905742,
+            "logit_mae_ms": 41.15894682917564,
+            "exact": 0.17855450768788758,
+            "within_1": 0.4292153734850982,
+            "within_2": 0.5463643410802764,
+            "nll": 2.6836030210588397,
+            "ece": 0.05066987229543376,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 64.86944444444444
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 66.60000000000001
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 43.96944444444444
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 64.05601659751036
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 58.378271362847876
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 47.254006473204576,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 70.57320154120202,
+            "all_queries_mae_ms": 71.37117516935224,
+            "all_steps_mae_ms": 66.19848061415205,
+            "logit_mae_ms": 70.57320154120202,
+            "exact": 0.1395078515606971,
+            "within_1": 0.2570752629866393,
+            "within_2": 0.36109391873103086,
+            "nll": 4.414312624427074,
+            "ece": 0.21157663896865933,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 134.29522752497226
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 82.38888888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 60.05826859045506
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 60.83333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 92.60385479041916
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 46.699752350792146,
+            "all_queries_mae_ms": 54.74937553619933,
+            "all_steps_mae_ms": 44.14862661811774,
+            "logit_mae_ms": 46.699752350792146,
+            "exact": 0.2308448515875379,
+            "within_1": 0.44122366100468324,
+            "within_2": 0.5587556624371716,
+            "nll": 2.6446294679767117,
+            "ece": 0.03368534819885946,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 87.83611111111111
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 80.125
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 48.46388888888889
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 64.83402489626556
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 72.2744927973452
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 39.655629361991394,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 72.12264172339108,
+            "all_queries_mae_ms": 68.58855669793171,
+            "all_steps_mae_ms": 63.65964061256807,
+            "logit_mae_ms": 72.12264172339108,
+            "exact": 0.10292721511370577,
+            "within_1": 0.25303430714913205,
+            "within_2": 0.34820729291279057,
+            "nll": 5.189885931289256,
+            "ece": 0.21910085362416917,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 99.83351831298557
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 67.04166666666667
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 60.086015538290795
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 70.0
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 75.72043413173652
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 42.04299788128269,
+            "all_queries_mae_ms": 50.44733742613207,
+            "all_steps_mae_ms": 39.25736131190285,
+            "logit_mae_ms": 42.04299788128269,
+            "exact": 0.20014698520493923,
+            "within_1": 0.42635204639796176,
+            "within_2": 0.5744277978387888,
+            "nll": 2.682127710655974,
+            "ece": 0.04414450687471458,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 64.73611111111111
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 67.54444444444444
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 42.90555555555556
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 70.74688796680498
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 58.17086507278076
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M5-spatial": {
+      "dev_mae_ms": 37.922682703264506,
+      "selected_step": 1493.3333333333333,
+      "unseen": {
+        "queries_mae_ms": 63.85892698772466,
+        "all_queries_mae_ms": 61.500416178150545,
+        "all_steps_mae_ms": 55.05080703861136,
+        "logit_mae_ms": 63.85892698772466,
+        "exact": 0.1327480115501485,
+        "within_1": 0.29894185879039115,
+        "within_2": 0.40492421519484845,
+        "nll": 3.928842799645554,
+        "ece": 0.14966607545679528,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 76.66481687014429
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 62.73611111111111
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 52.8810580836108
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 55.97222222222222
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 64.18569111776448
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 38.93652727051764,
+        "all_queries_mae_ms": 49.21703321006433,
+        "all_steps_mae_ms": 37.79388618023661,
+        "logit_mae_ms": 38.93652727051764,
+        "exact": 0.2703636421872572,
+        "within_1": 0.4998680089840289,
+        "within_2": 0.6118544003123616,
+        "nll": 2.611491409254568,
+        "ece": 0.026544152105523744,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 67.28611111111111
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 67.4861111111111
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 41.14074074074074
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 74.56777316735823
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 58.34810317520174
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        7.156285201518969,
+        -2.4259118878439097,
+        12.579018771689817
+      ],
+      "tasks_improved_post_queries": 25,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 39.05097510431497,
+          "selected_step": 960,
+          "unseen": {
+            "queries_mae_ms": 65.59294207074196,
+            "all_queries_mae_ms": 63.241130614177486,
+            "all_steps_mae_ms": 57.097404344926105,
+            "logit_mae_ms": 65.59294207074196,
+            "exact": 0.12680688118076125,
+            "within_1": 0.2829281698292663,
+            "within_2": 0.37087170662701996,
+            "nll": 3.592374864972626,
+            "ece": 0.12884832610349164,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 69.33962264150944
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 64.38888888888889
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 56.284683684794665
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 65.83333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 63.309318862275454
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 39.64326116965773,
+            "all_queries_mae_ms": 50.391256882329955,
+            "all_steps_mae_ms": 39.39458152163747,
+            "logit_mae_ms": 39.64326116965773,
+            "exact": 0.24678779322043762,
+            "within_1": 0.4696115155654337,
+            "within_2": 0.5963607851127395,
+            "nll": 2.6327868093247306,
+            "ece": 0.02412390399822478,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 65.43333333333334
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 68.18333333333332
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 43.727777777777774
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 68.7759336099585
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 58.93921110189305
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 37.6964737895797,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 68.87147802265638,
+            "all_queries_mae_ms": 62.603346836419746,
+            "all_steps_mae_ms": 55.467657482140545,
+            "logit_mae_ms": 68.87147802265638,
+            "exact": 0.13587667939138645,
+            "within_1": 0.30590465052271737,
+            "within_2": 0.4096612420031273,
+            "nll": 4.137224163628434,
+            "ece": 0.1714657402297695,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 81.82574916759157
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 64.91666666666667
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 54.05105438401776
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 65.83333333333333
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 66.94423652694611
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 38.69309892580232,
+            "all_queries_mae_ms": 49.00412098867324,
+            "all_steps_mae_ms": 37.480968184763654,
+            "logit_mae_ms": 38.69309892580232,
+            "exact": 0.2940512572353243,
+            "within_1": 0.5332246423442865,
+            "within_2": 0.6352802661277035,
+            "nll": 2.5812035111042793,
+            "ece": 0.012373807122533555,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 71.42777777777778
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 68.55277777777778
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 39.49722222222222
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 81.58713692946058
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 59.43038690700656
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 37.020599215898834,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 57.11236086977564,
+            "all_queries_mae_ms": 58.65677108385441,
+            "all_steps_mae_ms": 52.58735928876742,
+            "logit_mae_ms": 57.11236086977564,
+            "exact": 0.13556047407829788,
+            "within_1": 0.3079927560191898,
+            "within_2": 0.43423969695439807,
+            "nll": 4.056929370335602,
+            "ece": 0.1486841600371247,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 78.82907880133186
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 58.90277777777778
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 48.307436182019984
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 36.25
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 62.30351796407185
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 38.47322171609287,
+            "all_queries_mae_ms": 48.25572175918978,
+            "all_steps_mae_ms": 36.506108834308705,
+            "logit_mae_ms": 38.47322171609287,
+            "exact": 0.27025187610600965,
+            "within_1": 0.49676786904236647,
+            "within_2": 0.6039221496966418,
+            "nll": 2.6204839073346937,
+            "ece": 0.043134745195812896,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 64.99722222222222
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 65.72222222222223
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 40.19722222222222
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 73.3402489626556
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 56.674711516705635
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "M6-contextual": {
+      "dev_mae_ms": 38.1294975179428,
+      "selected_step": 1493.3333333333333,
+      "unseen": {
+        "queries_mae_ms": 59.60383546282652,
+        "all_queries_mae_ms": 59.95445098722009,
+        "all_steps_mae_ms": 53.733019661254104,
+        "logit_mae_ms": 59.60383546282652,
+        "exact": 0.12611291012332906,
+        "within_1": 0.2736526912660713,
+        "within_2": 0.4071479315938998,
+        "nll": 3.492950016910387,
+        "ece": 0.14705430047155768,
+        "strata": {
+          "slow": {
+            "queries": 901.0,
+            "pooled_mae_ms": 80.66962634110247
+          },
+          "medium": {
+            "queries": 900.0,
+            "pooled_mae_ms": 59.175925925925924
+          },
+          "fast": {
+            "queries": 901.0,
+            "pooled_mae_ms": 41.70828708842027
+          },
+          "revisit": {
+            "queries": 30.0,
+            "pooled_mae_ms": 78.05555555555556
+          },
+          "no_revisit": {
+            "queries": 2672.0,
+            "pooled_mae_ms": 60.32154441117765
+          },
+          "speed_cuts_m_per_step": [
+            0.0006386932218447328,
+            0.007475215476006269
+          ]
+        }
+      },
+      "seen": {
+        "queries_mae_ms": 38.87617015606715,
+        "all_queries_mae_ms": 49.628265878110504,
+        "all_steps_mae_ms": 38.2046690075741,
+        "logit_mae_ms": 38.87617015606715,
+        "exact": 0.2500896949107583,
+        "within_1": 0.4831857941685553,
+        "within_2": 0.6070746553121882,
+        "nll": 2.4812114179573035,
+        "ece": 0.03299662348483948,
+        "strata": {
+          "slow": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 69.8851851851852
+          },
+          "medium": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 68.19537037037038
+          },
+          "fast": {
+            "queries": 4500.0,
+            "pooled_mae_ms": 39.640740740740746
+          },
+          "revisit": {
+            "queries": 241.0,
+            "pooled_mae_ms": 74.20470262793914
+          },
+          "no_revisit": {
+            "queries": 13259.0,
+            "pooled_mae_ms": 58.96843653367523
+          },
+          "speed_cuts_m_per_step": [
+            0.0005413457984104751,
+            0.0023951986804604517
+          ]
+        }
+      },
+      "paired_gain_post_queries_ms": [
+        8.239862911104908,
+        10.577182601353378,
+        11.257621147601022
+      ],
+      "tasks_improved_post_queries": 27,
+      "seeds": [
+        {
+          "seed": 1729,
+          "dev_mae_ms": 38.931451779936836,
+          "selected_step": 960,
+          "unseen": {
+            "queries_mae_ms": 64.50936436115602,
+            "all_queries_mae_ms": 63.68331723735369,
+            "all_steps_mae_ms": 58.51614571022848,
+            "logit_mae_ms": 64.50936436115602,
+            "exact": 0.09836766872723736,
+            "within_1": 0.21054981323778707,
+            "within_2": 0.3642473209354485,
+            "nll": 3.1115547669111585,
+            "ece": 0.11107821601040085,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 81.75638179800222
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 58.486111111111114
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 45.65760266370699
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 52.5
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 62.07428892215569
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 40.10116470437725,
+            "all_queries_mae_ms": 50.36915084610233,
+            "all_steps_mae_ms": 39.26112436269277,
+            "logit_mae_ms": 40.10116470437725,
+            "exact": 0.2166164893764336,
+            "within_1": 0.4234929721066875,
+            "within_2": 0.5688076820023671,
+            "nll": 2.5242089525082805,
+            "ece": 0.022858190646498966,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 62.911111111111104
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 66.66388888888889
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 42.486111111111114
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 70.17634854771784
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 57.12063504034995
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "dev_mae_ms": 36.145135476929255,
+          "selected_step": 1920,
+          "unseen": {
+            "queries_mae_ms": 55.86838353345909,
+            "all_queries_mae_ms": 56.67435202721662,
+            "all_steps_mae_ms": 49.74272160454226,
+            "logit_mae_ms": 55.86838353345909,
+            "exact": 0.14335852615672362,
+            "within_1": 0.31379923610484856,
+            "within_2": 0.46440231974931434,
+            "nll": 3.506064448815225,
+            "ece": 0.1529175240129865,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 69.3118756936737
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 55.43055555555556
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 38.74861265260821
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 70.83333333333334
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 54.313248502994014
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 36.95793543427127,
+            "all_queries_mae_ms": 48.24330253960801,
+            "all_steps_mae_ms": 36.45781095750103,
+            "logit_mae_ms": 36.95793543427127,
+            "exact": 0.28368529306561274,
+            "within_1": 0.5219258394054138,
+            "within_2": 0.6452648895603678,
+            "nll": 2.438450267500547,
+            "ece": 0.03384723424199144,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 71.78611111111111
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 67.33055555555556
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 36.10277777777778
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 83.45435684647303
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 57.95120295648238
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "dev_mae_ms": 39.311905296962316,
+          "selected_step": 1600,
+          "unseen": {
+            "queries_mae_ms": 58.43375849386444,
+            "all_queries_mae_ms": 59.50568369708995,
+            "all_steps_mae_ms": 52.94019166899157,
+            "logit_mae_ms": 58.43375849386444,
+            "exact": 0.13661253548602625,
+            "within_1": 0.2966090244555782,
+            "within_2": 0.3927941540969366,
+            "nll": 3.8612308350047764,
+            "ece": 0.1771671613912857,
+            "strata": {
+              "slow": {
+                "queries": 901,
+                "pooled_mae_ms": 90.94062153163152
+              },
+              "medium": {
+                "queries": 900,
+                "pooled_mae_ms": 63.61111111111111
+              },
+              "fast": {
+                "queries": 901,
+                "pooled_mae_ms": 40.718645948945614
+              },
+              "revisit": {
+                "queries": 30,
+                "pooled_mae_ms": 110.83333333333334
+              },
+              "no_revisit": {
+                "queries": 2672,
+                "pooled_mae_ms": 64.57709580838323
+              },
+              "speed_cuts_m_per_step": [
+                0.0006386932218447328,
+                0.007475215476006269
+              ]
+            }
+          },
+          "seen": {
+            "queries_mae_ms": 39.56941032955292,
+            "all_queries_mae_ms": 50.27234424862117,
+            "all_steps_mae_ms": 38.89507170252849,
+            "logit_mae_ms": 39.56941032955292,
+            "exact": 0.2499673022902284,
+            "within_1": 0.5041385709935643,
+            "within_2": 0.6071513943738298,
+            "nll": 2.480975033863083,
+            "ece": 0.042284445566028034,
+            "strata": {
+              "slow": {
+                "queries": 4500,
+                "pooled_mae_ms": 74.95833333333334
+              },
+              "medium": {
+                "queries": 4500,
+                "pooled_mae_ms": 70.59166666666667
+              },
+              "fast": {
+                "queries": 4500,
+                "pooled_mae_ms": 40.33333333333333
+              },
+              "revisit": {
+                "queries": 241,
+                "pooled_mae_ms": 68.98340248962656
+              },
+              "no_revisit": {
+                "queries": 13259,
+                "pooled_mae_ms": 61.83347160419338
+              },
+              "speed_cuts_m_per_step": [
+                0.0005413457984104751,
+                0.0023951986804604517
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
