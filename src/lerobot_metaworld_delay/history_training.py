@@ -12,8 +12,10 @@ from pathlib import Path
 
 import numpy as np
 import torch
+from torch import nn
 from torch.nn import functional as F
 
+from .adopted_stack import StackConfig, build_stack
 from .estimator_data import digest, save_atomic, save_json
 from .estimator_models import VisualFeatures
 from .history_encoder import EncoderConfig, LiveDelayModel, fact_configs, with_name
@@ -202,8 +204,28 @@ def _tie_flags(state: np.ndarray, steps: np.ndarray, age: np.ndarray) -> np.ndar
     return flags
 
 
+def _age_scores(output: torch.Tensor | tuple) -> torch.Tensor:
+    if isinstance(output, tuple):
+        return output[0]
+    return output
+
+
+def _build_model(config: EncoderConfig | StackConfig) -> nn.Module:
+    if isinstance(config, StackConfig):
+        return build_stack(config)
+    return LiveDelayModel(config)
+
+
+def _loss(model: nn.Module, features, rows, mask, age, xyz) -> torch.Tensor:
+    output = model(features, rows, mask)
+    loss = F.cross_entropy(_age_scores(output), age)
+    if isinstance(output, tuple):
+        loss = loss + 0.1 * F.smooth_l1_loss(output[1], xyz)
+    return loss
+
+
 @torch.inference_mode()
-def evaluate(model: LiveDelayModel, data: SplitData, stats: GroupStats, config: EncoderConfig) -> dict:
+def evaluate(model: nn.Module, data: SplitData, stats: GroupStats, config: EncoderConfig | StackConfig) -> dict:
     model.eval()
     errors, hits, tie_errors = [], [], []
     for index, steps in enumerate(data.valid):
@@ -234,11 +256,11 @@ def evaluate(model: LiveDelayModel, data: SplitData, stats: GroupStats, config: 
         age_tensor = torch.tensor(ages, dtype=torch.long)
         for start in range(0, len(steps), BATCH):
             stop = start + BATCH
-            scores, _ = model(
+            scores = _age_scores(model(
                 torch.from_numpy(np.stack(photos[start:stop])).to(DEVICE),
                 torch.from_numpy(np.stack(rows[start:stop])).to(DEVICE),
                 torch.from_numpy(np.stack(masks[start:stop])).to(DEVICE),
-            )
+            ))
             predicted.append(scores.argmax(1).cpu())
         guess = torch.cat(predicted)
         error = (guess - age_tensor).abs().numpy()
@@ -276,24 +298,57 @@ def _save_checkpoint(path: Path, config: EncoderConfig, model, stats: GroupStats
     save_atomic(path, lambda handle: torch.save(payload, handle))
 
 
-def train_config(config: EncoderConfig, dataset: Path, out: Path, cache: Path) -> dict:
-    """Train one config. Development MAE chooses the checkpoint."""
+def train_config(
+    config: EncoderConfig | StackConfig,
+    dataset: Path,
+    out: Path,
+    cache: Path,
+    seed: int = MODEL_SEED,
+    max_steps: int | None = None,
+) -> dict:
+    """Train one config. Development MAE chooses the checkpoint.
+
+    ``max_steps`` runs that many optimizer steps, saves a checkpoint, and
+    leaves ``metrics.json`` unwritten so a later full run is not skipped.
+    """
     out.mkdir(parents=True, exist_ok=True)
     finished = out / "metrics.json"
-    if finished.exists():
+    if max_steps is None and finished.exists():
         stored = json.loads(finished.read_text())
         if stored.get("epochs_completed", 0) >= config.epochs and stored.get("name") == config.name:
             print(f"reuse {config.name} mae {stored['mae_steps']:.3f}", flush=True)
             return stored
     cache_features(dataset, "train", cache)
-    cache_features(dataset, "dev", cache)
+    if max_steps is None:
+        cache_features(dataset, "dev", cache)
     training = load_split(dataset, "train", cache)
-    development = load_split(dataset, "dev", cache)
+    development = None if max_steps is not None else load_split(dataset, "dev", cache)
     stats = fit_training_stats(training)
-    torch.manual_seed(MODEL_SEED)
-    rng = np.random.default_rng(MODEL_SEED)
-    model = LiveDelayModel(config).to(DEVICE)
+    torch.manual_seed(seed)
+    rng = np.random.default_rng(seed)
+    model = _build_model(config).to(DEVICE)
     optimizer = torch.optim.AdamW(model.parameters(), lr=LEARNING_RATE)
+    if max_steps is not None:
+        if max_steps < 1:
+            raise ValueError(f"max_steps must be positive, got {max_steps}")
+        model.train()
+        losses = []
+        for _ in range(max_steps):
+            features, rows, mask, age, xyz = sample_batch(training, stats, config, rng)
+            loss = _loss(model, features, rows, mask, age, xyz)
+            optimizer.zero_grad(set_to_none=True)
+            loss.backward()
+            optimizer.step()
+            losses.append(float(loss.detach()))
+        mean_loss = float(np.mean(losses))
+        _save_checkpoint(out / "model.pt", config, model, stats, 0, mean_loss)
+        loaded, loaded_config, _ = load_checkpoint(out / "model.pt")
+        if loaded_config.name != config.name:
+            raise RuntimeError(f"reloaded {loaded_config.name}, expected {config.name}")
+        if not isinstance(loaded, nn.Module):
+            raise RuntimeError("reloaded checkpoint is not a module")
+        print(f"{config.name} smoke loss {mean_loss:.3f}", flush=True)
+        return {"name": config.name, "loss": mean_loss, "seed": seed, "steps": max_steps}
     best = float("inf")
     best_epoch = 0
     history = []
@@ -302,8 +357,7 @@ def train_config(config: EncoderConfig, dataset: Path, out: Path, cache: Path) -
         losses = []
         for _ in range(BATCHES_PER_EPOCH):
             features, rows, mask, age, xyz = sample_batch(training, stats, config, rng)
-            scores, prediction = model(features, rows, mask)
-            loss = F.cross_entropy(scores, age) + 0.1 * F.smooth_l1_loss(prediction, xyz)
+            loss = _loss(model, features, rows, mask, age, xyz)
             optimizer.zero_grad(set_to_none=True)
             loss.backward()
             optimizer.step()
@@ -323,6 +377,7 @@ def train_config(config: EncoderConfig, dataset: Path, out: Path, cache: Path) -
     chosen = min(history, key=lambda row: row["mae_steps"])
     report = {
         "name": config.name,
+        "seed": seed,
         "epochs_completed": config.epochs,
         "best_epoch": best_epoch,
         **{key: chosen[key] for key in chosen if key not in ("epoch", "loss")},
@@ -359,11 +414,11 @@ def signed_age_error(model: LiveDelayModel, data: SplitData, stats: GroupStats, 
         truth = torch.tensor(ages, dtype=torch.long)
         for start in range(0, len(steps), BATCH):
             stop = start + BATCH
-            scores, _ = model(
+            scores = _age_scores(model(
                 torch.from_numpy(np.stack(photos[start:stop])).to(DEVICE),
                 torch.from_numpy(np.stack(rows[start:stop])).to(DEVICE),
                 torch.from_numpy(np.stack(masks[start:stop])).to(DEVICE),
-            )
+            ))
             guessed.append(scores.argmax(1).cpu())
         error = torch.cat(guessed) - truth
         signed.append(error.numpy())
@@ -379,10 +434,10 @@ def signed_age_error(model: LiveDelayModel, data: SplitData, stats: GroupStats, 
     }
 
 
-def load_trained(path: Path) -> tuple[LiveDelayModel, EncoderConfig, GroupStats]:
-    saved = torch.load(path, map_location=DEVICE, weights_only=False)
-    raw = saved["config"]
-    config = EncoderConfig(
+def _config_from_checkpoint(raw: dict) -> EncoderConfig | StackConfig:
+    if "matcher" in raw:
+        return StackConfig.from_dict(raw)
+    return EncoderConfig(
         name=raw["name"],
         facts=tuple(raw["facts"]),
         direction=raw["direction"],
@@ -391,13 +446,25 @@ def load_trained(path: Path) -> tuple[LiveDelayModel, EncoderConfig, GroupStats]
         relative=raw["relative"],
         epochs=raw["epochs"],
     )
-    model = LiveDelayModel(config).to(DEVICE).eval()
+
+
+def load_checkpoint(path: Path) -> tuple[nn.Module, EncoderConfig | StackConfig, GroupStats]:
+    saved = torch.load(path, map_location=DEVICE, weights_only=False)
+    config = _config_from_checkpoint(saved["config"])
+    model = _build_model(config).to(DEVICE).eval()
     model.load_state_dict(saved["model"])
     return model, config, GroupStats.from_dict(saved["stats"])
 
 
+def load_trained(path: Path) -> tuple[LiveDelayModel, EncoderConfig, GroupStats]:
+    model, config, stats = load_checkpoint(path)
+    if not isinstance(model, LiveDelayModel) or not isinstance(config, EncoderConfig):
+        raise ValueError(f"{path} is a stack checkpoint; load it with load_checkpoint")
+    return model, config, stats
+
+
 def evaluate_split(run: Path, dataset: Path, cache: Path, split: str) -> dict:
-    model, config, stats = load_trained(run / "model.pt")
+    model, config, stats = load_checkpoint(run / "model.pt")
     if split == "test":
         cache_features(dataset, split, cache, allow_test=True)
     data = load_split(dataset, split, cache)
