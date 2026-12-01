@@ -4,13 +4,16 @@ When a camera frame arrives late, the frozen policy is looking at an earlier mom
 
 ## Current result
 
-The trained model uses a frozen ResNet-18 feature, a history encoder on the arm's recent state, and a matcher that scores the possible ages. It is trained on the [10,200-episode dataset](docs/delay-dataset.md). On held-out starts, with the camera 200 ms late, the estimate saved 40 of the 43 episodes that the true age could save. The curves and the other baselines are in the [report](results/adopted_stack/report.md).
+The trained model uses a frozen ResNet-18 feature, a history encoder on the arm's recent state, and a matcher that scores the possible ages. It is trained on the [10,200-episode dataset](docs/delay-dataset.md). On held-out starts, with the camera 200 ms late, the estimate saved 40 of the 43 episodes that the true age could save. The submission is the [report](results/adopted_stack/report.md). The weights for that run are [checkpoints/adopted/1731.pt](checkpoints/adopted/1731.pt).
 
 From the repository root, with `idl-vla-metaworld` active:
 
 ```bash
 export PYTHONPATH="$PWD/src"
-python scripts/train_history_encoder.py --config adopted --seed 1731
+python scripts/eval_delay_control.py --grid \
+  --checkpoint checkpoints/adopted/1731.pt \
+  --control-out artifacts/delay_control/adopted \
+  --cadence 16
 ```
 
 ## Earlier experiments

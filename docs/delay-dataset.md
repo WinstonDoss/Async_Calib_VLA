@@ -80,4 +80,4 @@ About 305 GB was free when this spec was written. One step is about 49 KB at 128
 
 ## Trained model
 
-The adopted stack is trained on this dataset. Its result is the [report](../results/adopted_stack/report.md). Train it from the repository root with `python scripts/train_history_encoder.py --config adopted --seed 1731`.
+The adopted stack is trained on this dataset. The submission is the [report](../results/adopted_stack/report.md), and the checkpoint used there is [checkpoints/adopted/1731.pt](../checkpoints/adopted/1731.pt).
