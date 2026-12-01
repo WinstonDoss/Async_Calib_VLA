@@ -1,0 +1,34 @@
+{
+  "arm": "button",
+  "seed": 1730,
+  "examples": 245760,
+  "train_episodes": 180,
+  "eligible_of": 180,
+  "dev_episodes": 60,
+  "history": [
+    {
+      "step": 320,
+      "dev_mae_ms": 53.35967370864736
+    },
+    {
+      "step": 640,
+      "dev_mae_ms": 52.017775748825095
+    },
+    {
+      "step": 960,
+      "dev_mae_ms": 48.933891841673145
+    },
+    {
+      "step": 1280,
+      "dev_mae_ms": 47.01270864438146
+    },
+    {
+      "step": 1600,
+      "dev_mae_ms": 43.52886712917847
+    },
+    {
+      "step": 1920,
+      "dev_mae_ms": 48.73486760152463
+    }
+  ]
+}
