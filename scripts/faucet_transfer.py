@@ -1,4 +1,8 @@
-"""Zero-shot transfer protocol. Run workers 0, 1 and 2 against disjoint seeds."""
+"""Zero-shot transfer protocol. Run workers 0, 1 and 2 against disjoint seeds.
+
+Set DELAY_ENCODER=siglip-mw to evaluate the SigLIP estimators trained in
+artifacts/estimators/v2-raw; results go to results/faucet_transfer-siglip-mw.
+"""
 
 import argparse
 import fcntl
@@ -10,25 +14,52 @@ from delay_estimators import ROOT, Controller
 
 from lerobot_metaworld_baseline.runner import build_runtime_environment
 from lerobot_metaworld_delay.estimator_data import (
+    ENCODERS,
     PROTOCOL,
     REVISION,
     WEIGHTS,
     K,
+    checkpoint_path,
     digest,
+    encoder_suffix,
     save_json,
 )
 
 TASK = "faucet-open-v3"
 SEEDS = range(11000, 11030)
 DELAYS = (16, 32)
-SOURCE = ROOT / "artifacts/estimators/v1"
-OUTPUT = ROOT / "results/faucet_transfer"
-HASHES = {
-    "matcher": "12e358c6ca3b7aa371e1dc6cc96f78da8466c1515aec03dd1712f0444f462b2b",
-    "position": "b751c47544f426fe6c04a37a299dd7cadbeab7a772e653a53cb933466d3d0f01",
-}
+ENCODER = os.environ.get("DELAY_ENCODER", "resnet18")
+if ENCODER not in ENCODERS:
+    raise ValueError(f"DELAY_ENCODER must be one of {list(ENCODERS)}, got {ENCODER!r}")
+if ENCODER == "resnet18":
+    SOURCE = ROOT / "artifacts/estimators/v1"
+    OUTPUT = ROOT / "results/faucet_transfer"
+    HASHES = {
+        "matcher": "12e358c6ca3b7aa371e1dc6cc96f78da8466c1515aec03dd1712f0444f462b2b",
+        "position": "b751c47544f426fe6c04a37a299dd7cadbeab7a772e653a53cb933466d3d0f01",
+    }
+else:
+    # No published checkpoints yet: pin whatever was trained, and refuse to
+    # resume if the checkpoints change.
+    SOURCE = ROOT / "artifacts/estimators/v2-raw"
+    OUTPUT = ROOT / f"results/faucet_transfer{encoder_suffix(ENCODER)}"
+    HASHES = {
+        name: digest(checkpoint_path(SOURCE, name, ENCODER))
+        if checkpoint_path(SOURCE, name, ENCODER).exists()
+        else None
+        for name in ("matcher", "position")
+    }
+
+
+def checkpoint_hashes():
+    return {
+        name: digest(checkpoint_path(SOURCE, name, ENCODER)) for name in HASHES
+    }
+
+
 SPEC = {
     **PROTOCOL,
+    **({} if ENCODER == "resnet18" else {"encoder": ENCODER}),
     "task": TASK,
     "trained_on": PROTOCOL["task"],
     "seeds": list(SEEDS),
@@ -70,18 +101,20 @@ def run(worker):
     )
 
     torch.set_num_threads(2)
-    assert {name: digest(SOURCE / f"{name}.pt") for name in HASHES} == HASHES
+    assert checkpoint_hashes() == HASHES
     checkpoint = (
         Path(os.environ["HF_HOME"])
         / "hub/models--lerobot--smolvla_metaworld/snapshots"
         / REVISION
     )
-    controller = Controller(checkpoint, TASK)
+    # The sync replay feeds recorded frames to the estimators: SigLIP needs raw ones.
+    controller = Controller(checkpoint, TASK, raw_frames=ENCODERS[ENCODER]["raw_frames"])
     try:
         assert controller.env.task == TASK
-        encoder = visual_encoder()
+        encoder = visual_encoder(ENCODER)
         models = {
-            name: OnlineEstimator(encoder, *load_model(SOURCE, name)) for name in HASHES
+            name: OnlineEstimator(encoder, *load_model(SOURCE, name, ENCODER))
+            for name in HASHES
         }
         cells = [("sync", 0)] + [
             (name, delay)
@@ -117,7 +150,7 @@ def run(worker):
     finally:
         controller.env.close()
         assert digest(controller.weights) == WEIGHTS
-        assert {name: digest(SOURCE / f"{name}.pt") for name in HASHES} == HASHES
+        assert checkpoint_hashes() == HASHES
 
 
 if __name__ == "__main__":

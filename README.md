@@ -2,7 +2,7 @@
 
 When a camera frame arrives late, the robot may already have moved. This branch tests whether a frozen SmolVLA policy can use a single delayed image by estimating its age from the robot's state and action history. A controller pairs the image with the estimated capture-time state, skips ahead by the estimated delay in SmolVLA's action sequence, and executes the next 16 actions. At 80 Hz, those actions cover 200 ms of simulated time.
 
-Two estimators learn from synchronized `button-press-topdown-v3` rollouts. The position baseline predicts the gripper's 3D position from the image and looks for the closest recorded position. The learned matcher scores 35 possible image ages (0–34 steps) using the image, state history, and previously executed actions. Both use a frozen ResNet-18 image encoder.
+Two estimators learn from synchronized `button-press-topdown-v3` rollouts. The position baseline predicts the gripper's 3D position from the image and looks for the closest recorded position. The learned matcher scores 35 possible image ages (0–34 steps) using the image, state history, and previously executed actions. Both use a frozen ResNet-18 image encoder. The [camera path guide](docs/camera-path.md) shows how a received frame becomes the matcher's picture vector, module by module. As an alternative to ResNet-18, the matcher can also use SmolVLA's own frozen SigLIP vision encoder (`--encoder siglip-mw`); see the [SigLIP camera path guide](docs/camera-path-siglip.md) or its [web version](https://claude.ai/artifact/CQfeucQ1QLkZD2tM7BrPS3). It is not trained or evaluated yet.
 
 ## What the experiments found
 

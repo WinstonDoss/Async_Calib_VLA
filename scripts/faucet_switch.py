@@ -1,4 +1,10 @@
-"""Validation-selected fixed offset and paired hidden-delay interventions on faucet-open."""
+"""Validation-selected fixed offset and paired hidden-delay interventions on faucet-open.
+
+With DELAY_ENCODER=siglip-mw, results go to results/faucet_switch/siglip-mw and
+use the same seeds and switch times as the ResNet-18 run, so the matcher arms
+are paired. The fixed and oracle arms do not use the encoder: the ResNet run's
+validation/ and selection.json can be copied in to skip the validation stage.
+"""
 
 import argparse
 import fcntl
@@ -8,19 +14,22 @@ import random
 from pathlib import Path
 
 from delay_estimators import ROOT, Controller
-from faucet_transfer import HASHES, SOURCE, TASK
+from faucet_transfer import ENCODER, HASHES, SOURCE, TASK
 
 from lerobot_metaworld_baseline.runner import build_runtime_environment
 from lerobot_metaworld_delay.estimator_data import (
     REVISION,
     WEIGHTS,
     K,
+    checkpoint_path,
     digest,
     save_json,
 )
 from lerobot_metaworld_delay.protocol import seed_preflight
 
-OUT = ROOT / "results/faucet_switch"
+BASE = ROOT / "results/faucet_switch"
+OUT = BASE if ENCODER == "resnet18" else BASE / ENCODER
+MATCHER = checkpoint_path(SOURCE, "matcher", ENCODER)
 VALID = range(12000, 12008)
 TEST = range(12100, 12130)
 GRID = (0, 8, 16, 20, 24, 28, 32, 34)
@@ -32,6 +41,7 @@ SPEC = {
     "task": TASK,
     "revision": REVISION,
     "matcher_hash": HASHES["matcher"],
+    **({} if ENCODER == "resnet18" else {"encoder": ENCODER, "paired_with": "results/faucet_switch"}),
     "cadence": K,
     "seeds": [*VALID, *TEST],
     "validation_seeds": list(VALID),
@@ -59,7 +69,8 @@ def prepare():
             ROOT / ".worktrees/metaworld-single-camera/artifacts",
         ],
         [*VALID, *TEST],
-        exclude=OUT,
+        # BASE contains OUT; a non-ResNet run deliberately reuses BASE's seeds.
+        exclude=BASE,
     )
     prior.pop("protocols_checked")
     if (OUT / "protocol.json").exists() and read(OUT / "protocol.json") != SPEC:
@@ -115,7 +126,7 @@ def run(stage, worker):
 
     torch.set_num_threads(2)
     assert read(OUT / "protocol.json") == SPEC
-    assert digest(SOURCE / "matcher.pt") == HASHES["matcher"]
+    assert digest(MATCHER) == HASHES["matcher"]
     checkpoint = (
         Path(os.environ["HF_HOME"])
         / "hub/models--lerobot--smolvla_metaworld/snapshots"
@@ -133,7 +144,7 @@ def run(stage, worker):
         ctl.env.close()
         assert (
             digest(ctl.weights) == WEIGHTS
-            and digest(SOURCE / "matcher.pt") == HASHES["matcher"]
+            and digest(MATCHER) == HASHES["matcher"]
         )
 
 

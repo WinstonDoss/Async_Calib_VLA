@@ -8,13 +8,14 @@ from statistics import median
 from .estimator_data import REVISION, save_atomic
 
 
-def write_report(out: Path):
-    offline = json.loads((out / "offline.json").read_text())
-    summary = json.loads((out / "pilot-summary.json").read_text())
+def write_report(out: Path, suffix: str = ""):
+    """``suffix`` selects an encoder's outputs, e.g. "-siglip-mw"; "" is ResNet-18."""
+    offline = json.loads((out / f"offline{suffix}.json").read_text())
+    summary = json.loads((out / f"pilot-summary{suffix}.json").read_text())
     manifest = json.loads((out / "dataset.json").read_text())
     episodes = list(manifest["episodes"].values())
     rows = [
-        json.loads(path.read_text()) for path in sorted((out / "pilot").glob("*.json"))
+        json.loads(path.read_text()) for path in sorted((out / f"pilot{suffix}").glob("*.json"))
     ]
     if len(rows) != 45:
         raise ValueError("expected 45 completed pilot episodes")
@@ -41,7 +42,8 @@ def write_report(out: Path):
                 ):
                     raise ValueError("invalid matcher probability record")
     lines = [
-        "# Hidden camera-delay pilot on button-press-topdown-v3",
+        "# Hidden camera-delay pilot on button-press-topdown-v3"
+        + (f" ({suffix.lstrip('-')} encoder)" if suffix else ""),
         "",
         f"Frozen SmolVLA {REVISION[:7]}, corner2 camera, 80 Hz, 16 actions per query.",
         (
@@ -112,5 +114,5 @@ def write_report(out: Path):
         ]
     )
     save_atomic(
-        out / "report.md", lambda f: f.write(("\n".join(lines) + "\n").encode())
+        out / f"report{suffix}.md", lambda f: f.write(("\n".join(lines) + "\n").encode())
     )
