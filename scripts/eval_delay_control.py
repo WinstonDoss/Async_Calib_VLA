@@ -49,7 +49,9 @@ from lerobot_metaworld_delay.estimator_models import VisualFeatures
 from lerobot_metaworld_delay.history_rows import build_tail
 from lerobot_metaworld_delay.history_training import (
     WEIGHTS,
+    _age_scores,
     cache_features,
+    load_checkpoint,
     load_split,
     load_trained,
     signed_age_error,
@@ -99,11 +101,11 @@ def predict_age(model, visual, stats, config, image: np.ndarray, states: list[np
     frame = torch.from_numpy(np.ascontiguousarray(image)[None]).to("cuda")
     with torch.inference_mode():
         features = visual(frame).float()
-        scores, _ = model(
+        scores = _age_scores(model(
             features,
             torch.from_numpy(rows)[None].to("cuda"),
             torch.from_numpy(mask)[None].to("cuda"),
-        )
+        ))
     return int(scores.argmax(1).item())
 
 
@@ -325,10 +327,20 @@ def load_stored() -> list[dict]:
     return found
 
 
-def write_grid_summary(rows: list[dict], stored: list[dict]) -> dict:
-    summary = summarize_grid(rows, stored, collect.TASKS)
-    path = OUT / "grid_summary.json"
-    partial = OUT / "grid_summary.json.partial"
+def write_grid_summary(
+    rows: list[dict],
+    stored: list[dict],
+    out: Path = OUT,
+    cadences: tuple[int, ...] = collect.KS,
+    baselines: tuple[int, ...] = collect.BASELINES_MS,
+    tasks: tuple[str, ...] = collect.TASKS,
+    positions: tuple[int, ...] = TEST_POSITIONS,
+) -> dict:
+    summary = summarize_grid(
+        rows, stored, tasks, positions=positions, baselines=baselines, cadences=cadences
+    )
+    path = out / "grid_summary.json"
+    partial = out / "grid_summary.json.partial"
     partial.write_text(json.dumps(summary) + "\n")
     os.replace(partial, path)
     return summary
@@ -340,15 +352,22 @@ def read_jsonl(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
 
 
-def run_grid() -> None:
+def run_grid(
+    checkpoint: Path = WINNER,
+    out: Path = OUT,
+    cadences: tuple[int, ...] = collect.KS,
+    baselines: tuple[int, ...] = collect.BASELINES_MS,
+    tasks: tuple[str, ...] = collect.TASKS,
+    positions: tuple[int, ...] = TEST_POSITIONS,
+) -> None:
     signal.signal(signal.SIGHUP, signal.SIG_IGN)
     descriptions = collect.load_descriptions()
     policy, pre, post = collect.load_policy()
-    model, config, stats = load_trained(WINNER)
+    model, config, stats = load_checkpoint(checkpoint)
     model.eval()
     visual = VisualFeatures(WEIGHTS).to("cuda").eval()
-    OUT.mkdir(parents=True, exist_ok=True)
-    stored_path = OUT / "stored_success.json"
+    out.mkdir(parents=True, exist_ok=True)
+    stored_path = out / "stored_success.json"
     if stored_path.exists():
         stored = json.loads(stored_path.read_text())
     else:
@@ -356,21 +375,21 @@ def run_grid() -> None:
         stored = load_stored()
         stored_path.write_text(json.dumps(stored) + "\n")
         print(f"stored uncorrected {len(stored)}", flush=True)
-    dest = OUT / "grid.jsonl"
+    dest = out / "grid.jsonl"
     done = {
         (row["task"], int(row["position"]), int(row["k"]), int(row["baseline_ms"]), row["controller"])
         for row in read_jsonl(dest)
     }
-    expected = len(collect.TASKS) * len(TEST_POSITIONS) * len(collect.KS) * len(collect.BASELINES_MS) * 2
+    expected = len(tasks) * len(positions) * len(cadences) * len(baselines) * 2
     env = None
     try:
-        for task in collect.TASKS:
+        for task in tasks:
             if env is not None:
                 env.close()
             env = collect.make_env(task)
-            for position in TEST_POSITIONS:
-                for cadence in collect.KS:
-                    for ms in collect.BASELINES_MS:
+            for position in positions:
+                for cadence in cadences:
+                    for ms in baselines:
                         for controller in ("estimate", "oracle"):
                             key = (task, position, cadence, ms, controller)
                             if key in done:
@@ -381,7 +400,9 @@ def run_grid() -> None:
                             )
                             _append(dest, row)
                             done.add(key)
-                            summary = write_grid_summary(read_jsonl(dest), stored)
+                            summary = write_grid_summary(
+                                read_jsonl(dest), stored, out, cadences, baselines, tasks, positions
+                            )
                             print(
                                 f"{summary['episodes_done']}/{expected} {task} pos {position} "
                                 f"k={cadence} b={ms} {controller} success={row['success']} "
@@ -402,7 +423,17 @@ def main() -> None:
     parser.add_argument("--decide", action="store_true")
     parser.add_argument("--grid", action="store_true")
     parser.add_argument("--summarize", action="store_true")
+    parser.add_argument("--checkpoint", type=Path, default=WINNER)
+    parser.add_argument("--control-out", type=Path, default=OUT)
+    parser.add_argument("--cadence", type=int, action="append")
+    parser.add_argument("--baseline", type=int, action="append")
+    parser.add_argument("--task", action="append")
+    parser.add_argument("--position", type=int, action="append")
     args = parser.parse_args()
+    cadences = tuple(args.cadence) if args.cadence else collect.KS
+    baselines = tuple(args.baseline) if args.baseline else collect.BASELINES_MS
+    tasks = tuple(args.task) if args.task else collect.TASKS
+    positions = tuple(args.position) if args.position else TEST_POSITIONS
     if not any((args.signed, args.rollout, args.decide, args.grid, args.summarize)):
         raise SystemExit("pass --signed, --rollout, --grid, --summarize, or --decide")
     if args.signed:
@@ -412,11 +443,14 @@ def main() -> None:
     elif args.decide:
         write_decision(OUT / "episodes.jsonl")
     if args.summarize and not args.grid:
-        stored = json.loads((OUT / "stored_success.json").read_text())
-        summary = write_grid_summary(read_jsonl(OUT / "grid.jsonl"), stored)
+        stored = json.loads((args.control_out / "stored_success.json").read_text())
+        summary = write_grid_summary(
+            read_jsonl(args.control_out / "grid.jsonl"), stored, args.control_out,
+            cadences, baselines, tasks, positions,
+        )
         print(json.dumps(summary["labels"]), flush=True)
     if args.grid:
-        run_grid()
+        run_grid(args.checkpoint, args.control_out, cadences, baselines, tasks, positions)
 
 
 if __name__ == "__main__":
